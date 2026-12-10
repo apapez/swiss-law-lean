@@ -65,6 +65,8 @@ def analyse(d):
     agreed = cnt["de"] & cnt["fr"] & cnt["it"]
     refs = sorted({(pidx[p], label_key(lab)) for (p, lab) in agreed if p not in others and p in pidx})
     if not art_keys: refs = []
+    # a reference past the act's first or last article usually means another act
+    if art_keys: refs = [r for r in refs if art_keys[0] <= r[1] <= art_keys[-1]]
     dang = [r for r in refs if r[1] not in set(art_keys)]
     torep = [r for r in refs if r[1] in set(rep_keys)]
 
@@ -168,7 +170,9 @@ def main():
         with open(os.path.join(outdir, grp + ".lean"), "w") as f:
             f.write("import SwissLaw.Basic\n\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\n" + "\n".join(parts))
     with open(os.path.join(ROOT, "SwissLaw.lean"), "w") as f:
-        f.write("import SwissLaw.Basic\n" + "".join(f"import SwissLaw.Acts.{g}\n" for g in sorted(groups)))
+        cant = sorted(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, "SwissLaw", "Cantons", "*.lean")))
+        f.write("import SwissLaw.Basic\n" + "".join(f"import SwissLaw.Acts.{g}\n" for g in sorted(groups))
+                + "".join(f"import SwissLaw.Cantons.{c}\n" for c in cant))
     os.makedirs(os.path.join(ROOT, "results"), exist_ok=True)
     for k, v in findings.items():
         json.dump(v, open(os.path.join(ROOT, "results", k + ".json"), "w"), ensure_ascii=False, indent=1)

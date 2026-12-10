@@ -2,12 +2,12 @@
  "acts": 1784,
  "articles": 68459,
  "paragraphs": 163359,
- "refs": 19011,
+ "refs": 18880,
  "qty": 34495,
  "finding_dangling": 19,
  "finding_to_repealed": 2,
  "finding_structure": 686,
  "finding_numbers": 146,
- "dangling_operative": 10,
+ "dangling_operative": 9,
  "modules": 59
 }
