@@ -1,0 +1,5 @@
+name = "swiss-law-lean"
+defaultTargets = ["SwissLaw"]
+
+[[lean_lib]]
+name = "SwissLaw"

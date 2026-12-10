@@ -1,0 +1,4 @@
+data/xml/
+data/extract/
+.lake/
+__pycache__/
