@@ -42,7 +42,7 @@ REPEALED = re.compile(r"^\s*(aufgehoben|abrogée?s?|abrogat[oaie])\b", re.I)
 # Article labels: 12, 12a, 12bis, 1.01, IV
 SUFFIX = {"bis": 101, "ter": 102, "quater": 103, "quinquies": 104, "sexies": 105,
           "septies": 106, "octies": 107, "novies": 108, "decies": 109}
-LABEL_RE = r"\d+(?:\.\d+)?(?:\s?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)\b|[a-z](?:bis|ter|quater|quinquies|sexies)?(?![a-z]))?"
+LABEL_RE = r"\d+(?:\.\d+)?(?:(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)\b|\s(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)\b(?!\s*(?:\d|Art|§|art))|[a-zA-Z](?:bis|ter|quater|quinquies|sexies)?(?![a-zA-Z]))?"
 
 def norm_label(s):
     s = s.replace(" ", " ").strip()
@@ -71,9 +71,9 @@ QUAL = {
     "fr": r"(?:al\.|alinéas?|let\.|lettres?|ch\.|chiffres?|phrases?|par\.|paragraphes?)",
     "it": r"(?:cpv\.|capovers[oi]|lett\.|letter[ae]|n\.|numer[oi]|period[oi]|par\.|paragraf[oi])",
 }
-LISTSEP = {"de": r"(?:,\s*|\s+und\s+|\s+oder\s+|\s+sowie\s+|\s*[-–]\s*|\s+bis\s+)",
-           "fr": r"(?:,\s*|\s+et\s+|\s+ou\s+|\s*[-–]\s*|\s+à\s+)",
-           "it": r"(?:,\s*|\s+e\s+|\s+o\s+|\s*[-–]\s*|\s+a\s+)"}
+LISTSEP = {"de": r"(?:,\s*|\s+und\s+|\s+oder\s+|\s+sowie\s+|\s*[-–−]\s*|\s+bis\s+)(?:(?:Art\.|§)\s*)?",
+           "fr": r"(?:,\s*|\s+et\s+|\s+ou\s+|\s*[-–−]\s*|\s+à\s+)(?:art\.\s*)?",
+           "it": r"(?:,\s*|\s+e\s+|\s+o\s+|\s*[-–−]\s*|\s+a\s+)(?:art\.\s*)?"}
 ORD = {
     "de": r"(?:erster|zweiter|dritter|vierter|letzter)\s+(?:Satz|Teilsatz|Halbsatz)",
     "fr": r"(?:\d+(?:re|er|e|ème)|première|deuxième|troisième|dernière)\s+phrase",
@@ -94,14 +94,14 @@ INTERNAL = {
     "it": r"^\s*(?:della presente|del presente|di questa|di questo|qui appresso|qui sopra)\b",
 }
 EXTERNAL = {
-    "de": r"^\s*(?:\x01|des\s|der\s|vom\s|zum\s|zur\s|im\s|in\s+Verbindung|i\.\s?V\.\s?m\.|[\w-]*(?:gesetz|gesetzbuch|verordnung|abkommen|recht)\b)",
-    "fr": r"^\s*(?:\x01|de\s+la\s|du\s|de\s+l['’]|des\s|de\s)",
-    "it": r"^\s*(?:\x01|della\s|del\s|dell['’]|dei\s|degli\s|delle\s|di\s)",
+    "de": r"^\s*(?:\x01|des\s|der\s|vom\s|zum\s|zur\s|im\s|in\s+Verbindung|i\.\s?V\.\s?m\.|[\w-]*(?:gesetz|gesetzbuch|verordnung|abkommen|recht|vereinbarung|konkordat)(?![a-zäöü])|(?:Interkantonal|Bundes|Eidg)\w*)",
+    "fr": r"^\s*(?:\x01|de\s+la\s|du\s|de\s+l['’]|des\s|de\s|(?:loi|code|ordonnance|règlement|constitution|Cst)\b)",
+    "it": r"^\s*(?:\x01|della\s|del\s|dell['’]|dei\s|degli\s|delle\s|di\s|(?:legge|codice|ordinanza|regolamento|costituzione|Cost)\b)",
 }
 
-FASSUNG = {"de": r"^\s*(?:in\s+der\s+(?:Fassung|Version)|gemäss\s+(?:der\s+)?Fassung|alt\b|bisherig)",
-           "fr": r"^\s*(?:dans\s+(?:sa|la)\s+(?:teneur|version)|selon\s+(?:la|sa)\s+(?:teneur|version)|ancien)",
-           "it": r"^\s*(?:nella\s+(?:versione|sua\s+versione|formulazione)|secondo\s+la\s+versione|vecchio|previgente)"}
+FASSUNG = {"de": r"^\s*(?:Fassung\b|eingefügt|aufgehoben\s+(?:am|durch)|in\s+der\s+(?:Fassung|Version)|gemäss\s+(?:der\s+)?Fassung|alt\b|bisherig)",
+           "fr": r"^\s*(?:teneur\s+selon|introduit|abrogé\s+par|dans\s+(?:sa|la)\s+(?:teneur|version)|selon\s+(?:la|sa)\s+(?:teneur|version)|ancien)",
+           "it": r"^\s*(?:modificato|introdotto|abrogato\s+(?:da|dal)|nella\s+(?:versione|sua\s+versione|formulazione)|secondo\s+la\s+versione|vecchio|previgente)"}
 BEFORE = {  # "Anhang Ziff. 3 Art. 7a": an article of an act amended in an annex
     "de": r"(?:Anhang\s+(?:\d+\s+)?Ziff\.\s*[\w.]+|Ziff\.\s*[IVX\d]+\s*(?:\d+\s*)?)\s*\(?\s*$",
     "fr": r"(?:annexe\s+(?:\d+\s+)?ch\.\s*[\w.]+|ch\.\s*[IVX\d]+\s*(?:\d+\s*)?)\s*,?\s*\(?\s*$",
@@ -115,31 +115,40 @@ def scan_refs(text, lang, abbrevs, own=frozenset()):
     (internal, said in so many words: "dieses Gesetzes"). Anything that might
     point into another act, or into an older version, counts as external."""
     out = []
-    qual_re = r"\s*,?\s*(?:" + QUAL[lang] + r"\s*[\w.]+(?:" + LISTSEP[lang] + r"(?:\d+(?:bis|ter|quater|quinquies|sexies|septies|octies)?|[a-z]+)\b(?!\s*" + QUAL[lang] + r"))*|" + ORD[lang] + ")"
+    qual_re = r"\s*,?\s*(?:" + QUAL[lang] + r"\s*[\w.]+(?:" + LISTSEP[lang] + r"(?:\d+(?:bis|ter|quater|quinquies|sexies|septies|octies)?|[a-z](?![a-z]))\b(?!\s*" + QUAL[lang] + r"))*|" + ORD[lang] + ")"
     for m in re.finditer(ART[lang] + r"\s*(" + LABEL_RE + ")", text):
         labels = [m.group(1)]
         pos = m.end()
+        qualified = False
         while True:
             q = re.match(qual_re, text[pos:])
             if q:
-                pos += q.end(); continue
-            s = re.match(LISTSEP[lang] + r"(" + LABEL_RE + r")(?!\s*(?:%|Prozent|Fr\.|Franken|francs|franchi|Tage|jours|giorni|Jahre|ans|anni))", text[pos:])
-            if s and not re.match(r"\d{4}\b", s.group(1)):
+                pos += q.end(); qualified = True; continue
+            s = re.match(LISTSEP[lang] + r"(" + LABEL_RE + r")(?![a-zA-Z])(?!\s*(?:%|Prozent|Fr\.|Franken|francs|franchi|Tage|jours|giorni|Jahre|ans|anni))", text[pos:])
+            # after "Absatz 1b" a bare "- 1f" is another paragraph, not an article
+            if s and not re.match(r"\d{4}\b", s.group(1)) and (not qualified or re.search(r"Art|§|art", s.group(0))):
                 labels.append(s.group(1)); pos += s.end(); continue
             break
+        if lang == "de":  # "§ 51 bis spätestens": German "bis" is "until", never a suffix after a space
+            labels = [re.sub(r"\s+(?:bis|ter|quater)$", "", x) for x in labels]
+        if lang == "fr":  # "1er tiret", "2e phrase" are ordinals
+            labels = [x for x in labels if not re.fullmatch(r"\d+(?:e|er)", x)]
         tail = re.sub(r"^\s*[,:;]?\s*\([^)]*\)", "", text[pos:pos + 160])
         if text[:m.start()].count("(") > text[:m.start()].count(")"):
             tail = re.sub(r"^\s*\)", "", tail)  # "(Art. 24–34c) der AkkBV"
-        tail = tail[:80]
-        if re.match(r"\s*(?:ff\.|ss\.?|segg\.)", tail):
-            tail = tail[re.match(r"\s*(?:ff\.|ss\.?|segg\.)", tail).end():]
+        tail = re.sub(r"^[\s,)]+", " ", tail)[:80]  # "alinéa 1, lettre a, de la Constitution"
+        if re.match(r"\s*(?:ff\.|f\.|ss\.?|segg\.|et\s+suivants|e\s+seguenti)", tail):
+            tail = tail[re.match(r"\s*(?:ff\.|f\.|ss\.?|segg\.|et\s+suivants|e\s+seguenti)", tail).end():]
         word = re.match(ABBR, tail)
         before = text[max(0, m.start() - 40):m.start()]
         if re.match(INTERNAL[lang], tail): kind = "explicit"
         elif re.match(FASSUNG[lang], tail): kind = "external"
         elif re.search(BEFORE[lang], before): kind = "external"
+        elif re.search(r"\b(?:loi|legge|Gesetz|G|LPers)\s*,\s*$", before): kind = "external"  # "(loi, art. 6a)"
         elif word and word.group(1).rstrip(".") not in own and word.group(1) not in own: kind = "external"
-        elif re.match(EXTERNAL[lang], tail): kind = "external"
+        elif re.match(r"\s*([\w-]+)", tail) and re.match(r"\s*([\w-]+)", tail).group(1) in abbrevs - own: kind = "external"
+        elif re.search(r"(?:\(|\b)(?:G|V|RG|LG)\s*$", before.strip()[-6:]) or re.search(r"\(\s*(?:G|V)\s*$", before): kind = "external"
+        elif re.match(EXTERNAL[lang], tail, re.I): kind = "external"
         elif re.search(r"\b(?:EU|EG|UE|CE|EWG|CEE)\b", tail[:40]): kind = "external"
         else: kind = "internal"
         labs = [l for l in (norm_label(x) for x in labels) if l]

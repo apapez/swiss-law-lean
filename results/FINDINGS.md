@@ -52,7 +52,8 @@ act is named nearby.
 These still name articles that were removed later. They are harmless but are
 dead text: AsylV 2 (142.312) Art. 82–83 (Art. 9, 41–43), AsylV 1 (142.311)
 Art. 56 Abs. 4 (Art. 10), DZV (910.13) Art. 115 Abs. 8–9 (2014 deadlines for
-the former Art. 62 and 64), SR 641.71 Art. 49a (Art. 10b).
+the former Art. 62 and 64), SR 641.71 Art. 49a (Art. 10b), StromVV (734.71)
+Art. 31c Abs. 2 (tariffs "gemäss Artikel 10" by 1 April 2009).
 
 ## 5. Markup differences between language versions
 
@@ -70,7 +71,6 @@ Chancellery as data-quality reports. Full list: [`structure.json`](structure.jso
 
 ## False positives found in review (kept for honesty)
 
-* AsylV 1 Art. 53 "Artikel 102m": means the Asylum Act, which the text does not name.
 * NHV Art. 9 Abs. 2 "Artikel 14, 14a": the act (NHG) is named only after a long clause.
 * Number check: "reduziert auf 30–50 Prozent" against "réduite de 50 à 70 %"
   (KR-PatGer Art. 6), "weniger als 26" against "entre 14 et 25" (WPEG Art. 15),

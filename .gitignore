@@ -2,3 +2,5 @@ data/xml/
 data/extract/
 .lake/
 __pycache__/
+data/cantons/*
+!data/cantons/index.csv
