@@ -1,0 +1,13 @@
+{
+ "acts": 10620,
+ "articles": 299142,
+ "refs": 28316,
+ "acts_1lang": 8681,
+ "acts_refs_checked": 8996,
+ "acts_2lang": 1939,
+ "finding_dangling": 39,
+ "finding_to_repealed": 3,
+ "finding_structure": 175,
+ "finding_numbers": 545,
+ "cantons": 26
+}

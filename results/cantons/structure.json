@@ -1,0 +1,1752 @@
+[
+ {
+  "canton": "BE",
+  "sr": "124.1",
+  "title": "Gesetz über die Integration der ausländischen Bevölkerung",
+  "abbr": "Integrationsgesetz, IntG",
+  "url": "https://www.belex.sites.be.ch/data/124.1/de",
+  "article": "124",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "141.115",
+  "title": "Verordnung über die Transparenz bei der Finanzierung von Wahl- und Abstimmungskampagnen",
+  "abbr": "TWAV",
+  "url": "https://www.belex.sites.be.ch/data/141.115/de",
+  "article": "49a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "151.211",
+  "title": "Geschäftsordnung des Grossen Rates",
+  "abbr": "GO",
+  "url": "https://www.belex.sites.be.ch/data/151.211/de",
+  "article": "77b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "152.211.2",
+  "title": "Direktionsverordnung über die Delegation von Befugnissen der Staatskanzlei",
+  "abbr": "DelDV STA",
+  "url": "https://www.belex.sites.be.ch/data/152.211.2/de",
+  "article": "153",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "152.221.121",
+  "title": "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion",
+  "abbr": "Organisationsverordnung GSI, OrV GSI",
+  "url": "https://www.belex.sites.be.ch/data/152.221.121/de",
+  "article": "27",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "152.221.141.1",
+  "title": "Direktionsverordnung über die Delegation von Befugnissen der Sicherheitsdirektion",
+  "abbr": "DelDV SID",
+  "url": "https://www.belex.sites.be.ch/data/152.221.141.1/de",
+  "article": "136b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "152.221.171.1",
+  "title": "Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion",
+  "abbr": "DelDV FIN",
+  "url": "https://www.belex.sites.be.ch/data/152.221.171.1/de",
+  "article": "14",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "152.221.191.1",
+  "title": "Direktionsverordnung über die Delegation von Befugnissen der Bau- und Verkehrsdirektion",
+  "abbr": "DelDV BVD",
+  "url": "https://www.belex.sites.be.ch/data/152.221.191.1/de",
+  "article": "19",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "153.011.2",
+  "title": "Stellenvermittlungsverordnung",
+  "abbr": "StvV",
+  "url": "https://www.belex.sites.be.ch/data/153.011.2/de",
+  "article": "35",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "153.012.1",
+  "title": "Verordnung über das Arbeitsverhältnis der Praktikantinnen und Praktikanten",
+  "abbr": "Praktikantenverordnung, PAV",
+  "url": "https://www.belex.sites.be.ch/data/153.012.1/de",
+  "article": "55",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "153.012.1",
+  "title": "Verordnung über das Arbeitsverhältnis der Praktikantinnen und Praktikanten",
+  "abbr": "Praktikantenverordnung, PAV",
+  "url": "https://www.belex.sites.be.ch/data/153.012.1/de",
+  "article": "144",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "162.621.1",
+  "title": "Reglement über die Organisation der Rechtsprechung der sozialversicherungsrechtlichen Abteilung des Verwaltungsgerichts des Kantons Bern",
+  "abbr": "OrR SVA",
+  "url": "https://www.belex.sites.be.ch/data/162.621.1/de",
+  "article": "18",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "162.621.2",
+  "title": "Reglement über die Organisation der Rechtsprechung der verwaltungsrechtlichen Abteilung des Verwaltungsgerichts",
+  "abbr": "OrR VRA",
+  "url": "https://www.belex.sites.be.ch/data/162.621.2/de",
+  "article": "18",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "162.621.3",
+  "title": "Reglement über die Organisation der Rechtsprechung der Abteilung für französischsprachige Geschäfte des Verwaltungsgerichts",
+  "abbr": "OrR CALF",
+  "url": "https://www.belex.sites.be.ch/data/162.621.3/de",
+  "article": "18",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "162.624",
+  "title": "Geschäftsreglement der Steuerrekurskommission",
+  "abbr": "GeschR StRK",
+  "url": "https://www.belex.sites.be.ch/data/162.624/de",
+  "article": "71",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "162.624",
+  "title": "Geschäftsreglement der Steuerrekurskommission",
+  "abbr": "GeschR StRK",
+  "url": "https://www.belex.sites.be.ch/data/162.624/de",
+  "article": "73",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "170.212",
+  "title": "Verordnung über das Geschäftsreglement für die Regionalkonferenzen",
+  "abbr": "RKGV",
+  "url": "https://www.belex.sites.be.ch/data/170.212/de",
+  "article": "153",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "12b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "30",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "268",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "330",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "359",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "482",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "515",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "518",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "550",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "551",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "552",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "553",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "554",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "555",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "588",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "609",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "885",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "211.1",
+  "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches",
+  "abbr": "EG ZGB",
+  "url": "https://www.belex.sites.be.ch/data/211.1/de",
+  "article": "907",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "BE",
+  "sr": "212.121",
+  "title": "Kantonale Zivilstandsverordnung",
+  "abbr": "KZStV",
+  "url": "https://www.belex.sites.be.ch/data/212.121/de",
+  "article": "1a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "213.319",
+  "title": "Gesetz über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf",
+  "abbr": "KFSG",
+  "url": "https://www.belex.sites.be.ch/data/213.319/de",
+  "article": "29b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "215.124.1",
+  "title": "Gesetz über das bäuerliche Boden- und Pachtrecht",
+  "abbr": "BPG",
+  "url": "https://www.belex.sites.be.ch/data/215.124.1/de",
+  "article": "58",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "215.129.1",
+  "title": "Verordnung über die amtliche und ausseramtliche Schätzung von Grundstücken",
+  "abbr": "Schätzungsverordnung, SchV",
+  "url": "https://www.belex.sites.be.ch/data/215.129.1/de",
+  "article": "113",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "215.321.5",
+  "title": "Verordnung über das Grundstückdateninformationssystem",
+  "abbr": "GRUDIS-Verordnung",
+  "url": "https://www.belex.sites.be.ch/data/215.321.5/de",
+  "article": "46",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "215.321.6",
+  "title": "Verordnung über den elektronischen Geschäftsverkehr mit den Grundbuchämtern und dem Handelsregisteramt",
+  "abbr": "EGvV",
+  "url": "https://www.belex.sites.be.ch/data/215.321.6/de",
+  "article": "41",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "215.341.1",
+  "title": "Kantonale Verordnung über die amtliche Vermessung",
+  "abbr": "KVAV",
+  "url": "https://www.belex.sites.be.ch/data/215.341.1/de",
+  "article": "61",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "215.341.2",
+  "title": "Kantonale Geoinformationsverordnung",
+  "abbr": "KGeoIV",
+  "url": "https://www.belex.sites.be.ch/data/215.341.2/de",
+  "article": "44",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "271.1",
+  "title": "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung",
+  "abbr": "EG ZSJ",
+  "url": "https://www.belex.sites.be.ch/data/271.1/de",
+  "article": "158",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "271.1",
+  "title": "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung",
+  "abbr": "EG ZSJ",
+  "url": "https://www.belex.sites.be.ch/data/271.1/de",
+  "article": "356",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "271.1",
+  "title": "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung",
+  "abbr": "EG ZSJ",
+  "url": "https://www.belex.sites.be.ch/data/271.1/de",
+  "article": "382",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "282.321",
+  "title": "Verordnung über die Ernennung und Entschädigung der nebenamtlichen Betreibungsweibelinnen und -weibel",
+  "abbr": "EEV",
+  "url": "https://www.belex.sites.be.ch/data/282.321/de",
+  "article": "67",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "324.111",
+  "title": "Kantonale Ordnungsbussenverordnung",
+  "abbr": "KOBV",
+  "url": "https://www.belex.sites.be.ch/data/324.111/de",
+  "article": "18",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "324.111",
+  "title": "Kantonale Ordnungsbussenverordnung",
+  "abbr": "KOBV",
+  "url": "https://www.belex.sites.be.ch/data/324.111/de",
+  "article": "31",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "341.12",
+  "title": "Verordnung über den Vollzug von Electronic Monitoring",
+  "abbr": "VEMV",
+  "url": "https://www.belex.sites.be.ch/data/341.12/de",
+  "article": "23r",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "423.411.1",
+  "title": "Kantonale Kulturförderungsverordnung",
+  "abbr": "KKFV",
+  "url": "https://www.belex.sites.be.ch/data/423.411.1/de",
+  "article": "29b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "430.250",
+  "title": "Gesetz über die Anstellung der Lehrkräfte",
+  "abbr": "LAG",
+  "url": "https://www.belex.sites.be.ch/data/430.250/de",
+  "article": "27a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "430.251.0",
+  "title": "Verordnung über die Anstellung der Lehrkräfte",
+  "abbr": "LAV",
+  "url": "https://www.belex.sites.be.ch/data/430.251.0/de",
+  "article": "60c",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "430.41",
+  "title": "Verordnung über den schulärztlichen Dienst",
+  "abbr": "SDV",
+  "url": "https://www.belex.sites.be.ch/data/430.41/de",
+  "article": "4a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "430.41",
+  "title": "Verordnung über den schulärztlichen Dienst",
+  "abbr": "SDV",
+  "url": "https://www.belex.sites.be.ch/data/430.41/de",
+  "article": "59",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "432.210",
+  "title": "Volksschulgesetz",
+  "abbr": "VSG",
+  "url": "https://www.belex.sites.be.ch/data/432.210/de",
+  "article": "29b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "432.210",
+  "title": "Volksschulgesetz",
+  "abbr": "VSG",
+  "url": "https://www.belex.sites.be.ch/data/432.210/de",
+  "article": "80",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "432.211.1",
+  "title": "Volksschulverordnung",
+  "abbr": "VSV",
+  "url": "https://www.belex.sites.be.ch/data/432.211.1/de",
+  "article": "51",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "436.111.1",
+  "title": "Verordnung über die Universität",
+  "abbr": "UniV",
+  "url": "https://www.belex.sites.be.ch/data/436.111.1/de",
+  "article": "16a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "436.111.1",
+  "title": "Verordnung über die Universität",
+  "abbr": "UniV",
+  "url": "https://www.belex.sites.be.ch/data/436.111.1/de",
+  "article": "29c",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "436.811",
+  "title": "Verordnung über die Berner Fachhochschule",
+  "abbr": "Fachhochschulverordnung, FaV",
+  "url": "https://www.belex.sites.be.ch/data/436.811/de",
+  "article": "16a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "436.911",
+  "title": "Verordnung über die deutschsprachige Pädagogische Hochschule",
+  "abbr": "PHV",
+  "url": "https://www.belex.sites.be.ch/data/436.911/de",
+  "article": "16a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "551.111",
+  "title": "Polizeiverordnung",
+  "abbr": "PolV",
+  "url": "https://www.belex.sites.be.ch/data/551.111/de",
+  "article": "259",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "631.1",
+  "title": "Gesetz über den Finanz- und Lastenausgleich",
+  "abbr": "FILAG",
+  "url": "https://www.belex.sites.be.ch/data/631.1/de",
+  "article": "21o",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "631.1",
+  "title": "Gesetz über den Finanz- und Lastenausgleich",
+  "abbr": "FILAG",
+  "url": "https://www.belex.sites.be.ch/data/631.1/de",
+  "article": "82",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "721.1",
+  "title": "Bauverordnung",
+  "abbr": "BauV",
+  "url": "https://www.belex.sites.be.ch/data/721.1/de",
+  "article": "98b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "731.2",
+  "title": "Gesetz über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
+  "abbr": "IVöBG",
+  "url": "https://www.belex.sites.be.ch/data/731.2/de",
+  "article": "42",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "731.21",
+  "title": "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
+  "abbr": "IVöBV",
+  "url": "https://www.belex.sites.be.ch/data/731.21/de",
+  "article": "13b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "731.21",
+  "title": "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
+  "abbr": "IVöBV",
+  "url": "https://www.belex.sites.be.ch/data/731.21/de",
+  "article": "64",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "741.11",
+  "title": "Einführungsverordnung zum eidgenössischen Energiegesetz und zur eidgenössischen Energieverordnung betreffend Photovoltaik-Grossanlagen",
+  "abbr": "EV Photovoltaik-Grossanlagen",
+  "url": "https://www.belex.sites.be.ch/data/741.11/de",
+  "article": "71a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "741.11",
+  "title": "Einführungsverordnung zum eidgenössischen Energiegesetz und zur eidgenössischen Energieverordnung betreffend Photovoltaik-Grossanlagen",
+  "abbr": "EV Photovoltaik-Grossanlagen",
+  "url": "https://www.belex.sites.be.ch/data/741.11/de",
+  "article": "74",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "811.111",
+  "title": "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen",
+  "abbr": "Gesundheitsverordnung, GesV",
+  "url": "https://www.belex.sites.be.ch/data/811.111/de",
+  "article": "30a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "811.111",
+  "title": "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen",
+  "abbr": "Gesundheitsverordnung, GesV",
+  "url": "https://www.belex.sites.be.ch/data/811.111/de",
+  "article": "30b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "811.111",
+  "title": "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen",
+  "abbr": "Gesundheitsverordnung, GesV",
+  "url": "https://www.belex.sites.be.ch/data/811.111/de",
+  "article": "30c",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "811.111",
+  "title": "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen",
+  "abbr": "Gesundheitsverordnung, GesV",
+  "url": "https://www.belex.sites.be.ch/data/811.111/de",
+  "article": "30d",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "812.112",
+  "title": "Spitalversorgungsverordnung",
+  "abbr": "SpVV",
+  "url": "https://www.belex.sites.be.ch/data/812.112/de",
+  "article": "105b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "821.1",
+  "title": "Kantonale Gewässerschutzverordnung",
+  "abbr": "KGV",
+  "url": "https://www.belex.sites.be.ch/data/821.1/de",
+  "article": "32a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "48",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "49",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "50",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "51",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "52",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "53",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "54",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "55",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "56",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "57",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "58",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "59",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "60",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "61",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "62",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.1",
+  "title": "Kantonale Krankenversicherungsverordnung",
+  "abbr": "KKVV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.1/de",
+  "article": "63",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "842.111.5",
+  "title": "Verordnung über die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung",
+  "abbr": "ZulaV",
+  "url": "https://www.belex.sites.be.ch/data/842.111.5/de",
+  "article": "55a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "910.112",
+  "title": "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft",
+  "abbr": "ELKV",
+  "url": "https://www.belex.sites.be.ch/data/910.112/de",
+  "article": "61",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "BE",
+  "sr": "910.112",
+  "title": "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft",
+  "abbr": "ELKV",
+  "url": "https://www.belex.sites.be.ch/data/910.112/de",
+  "article": "62",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "112.7",
+  "title": "Gesetz über die Aufnahme der bernischen Einwohnergemeinde Clavaleyres durch den Kanton Freiburg und ihren Zusammenschluss mit der Gemeinde Murten",
+  "abbr": "ClaZG",
+  "url": "https://bdlf.fr.ch/data/112.7/de",
+  "article": "137",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "115.5",
+  "title": "Gesetz über die Politikfinanzierung",
+  "abbr": "PolFiG",
+  "url": "https://bdlf.fr.ch/data/115.5/de",
+  "article": "54",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "122.70.19",
+  "title": "Verordnung über das Schlichtungs- und Schiedsorgan bei kollektiven Streitigkeiten mit dem Staatspersonal",
+  "abbr": "SSOV",
+  "url": "https://bdlf.fr.ch/data/122.70.19/de",
+  "article": "128",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "122.72.18",
+  "title": "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/122.72.18/de",
+  "article": "36",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "130.11",
+  "title": "Justizreglement",
+  "abbr": "JR",
+  "url": "https://bdlf.fr.ch/data/130.11/de",
+  "article": "422",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "140.11",
+  "title": "Ausführungsreglement zum Gesetz über die Gemeinden",
+  "abbr": "ARGG",
+  "url": "https://bdlf.fr.ch/data/140.11/de",
+  "article": "84bis",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "184.16",
+  "title": "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/184.16/de",
+  "article": "18",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "33.11",
+  "title": "Verordnung über kantons- und bundesrechtliche Ordnungsbussen",
+  "abbr": "KOBV",
+  "url": "https://bdlf.fr.ch/data/33.11/de",
+  "article": "38",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "33.11",
+  "title": "Verordnung über kantons- und bundesrechtliche Ordnungsbussen",
+  "abbr": "KOBV",
+  "url": "https://bdlf.fr.ch/data/33.11/de",
+  "article": "72",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "33.11",
+  "title": "Verordnung über kantons- und bundesrechtliche Ordnungsbussen",
+  "abbr": "KOBV",
+  "url": "https://bdlf.fr.ch/data/33.11/de",
+  "article": "73",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "33.11",
+  "title": "Verordnung über kantons- und bundesrechtliche Ordnungsbussen",
+  "abbr": "KOBV",
+  "url": "https://bdlf.fr.ch/data/33.11/de",
+  "article": "74",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "411.5.11",
+  "title": "Reglement über die Sonderpädagogik",
+  "abbr": "SPR",
+  "url": "https://bdlf.fr.ch/data/411.5.11/de",
+  "article": "77",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "415.0.11",
+  "title": "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht",
+  "abbr": "LPR",
+  "url": "https://bdlf.fr.ch/data/415.0.11/de",
+  "article": "62",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "420.24",
+  "title": "Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht",
+  "abbr": "LPR VWBD",
+  "url": "https://bdlf.fr.ch/data/420.24/de",
+  "article": "62",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "420.82",
+  "title": "Reglement über die Beiträge an die von der Vereinigung des Kantonalen Berufsbildungszentrums finanzierte Infrastruktur der betrieblich organisierten Grundbildung und Weiterbildung",
+  "abbr": "VKBZ-IBR",
+  "url": "https://bdlf.fr.ch/data/420.82/de",
+  "article": "41",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "420.82",
+  "title": "Reglement über die Beiträge an die von der Vereinigung des Kantonalen Berufsbildungszentrums finanzierte Infrastruktur der betrieblich organisierten Grundbildung und Weiterbildung",
+  "abbr": "VKBZ-IBR",
+  "url": "https://bdlf.fr.ch/data/420.82/de",
+  "article": "49",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "631.32",
+  "title": "Verordnung über die Quellensteuer",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/631.32/de",
+  "article": "73b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "710.11",
+  "title": "Ausführungsreglement zum Raumplanungs- und Baugesetz",
+  "abbr": "RPBR",
+  "url": "https://bdlf.fr.ch/data/710.11/de",
+  "article": "79a",
+  "present_in": "fr",
+  "missing_in": "de"
+ },
+ {
+  "canton": "FR",
+  "sr": "710.61",
+  "title": "Verordnung über die finanziellen Sicherheiten für Materialausbeutungen und Deponien",
+  "abbr": "FSV",
+  "url": "https://bdlf.fr.ch/data/710.61/de",
+  "article": "155",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "741.22",
+  "title": "Verordnung über das Strassenunterhaltspersonal",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/741.22/de",
+  "article": "126",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "786.12",
+  "title": "Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 kg",
+  "abbr": "LfzV",
+  "url": "https://bdlf.fr.ch/data/786.12/de",
+  "article": "14b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "821.0.16",
+  "title": "Verordnung über die Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/821.0.16/de",
+  "article": "127h",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "821.0.81",
+  "title": "Verordnung über die schulärztliche Betreuung",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/821.0.81/de",
+  "article": "30",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "821.31.16",
+  "title": "Verordnung über Gebühren und Auslagen für die Schlachttier- und Fleischuntersuchungen",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/821.31.16/de",
+  "article": "63",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "822.0.1",
+  "title": "Gesetz über das freiburger spital",
+  "abbr": "HFRG",
+  "url": "https://bdlf.fr.ch/data/822.0.1/de",
+  "article": "779",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "822.2.12",
+  "title": "Verordnung über die Ärztinnen und Ärzte des Kantonalen Psychiatrischen Spitals und der kantonalen Dienste für psychiatrische Pflege",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/822.2.12/de",
+  "article": "91",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "842.1.23",
+  "title": "Verordnung zur Festsetzung des Rahmentarifs gemäss Artikel 48 KVG für die Einkaufsgemeinschaft HSK AG",
+  "abbr": "",
+  "url": "https://bdlf.fr.ch/data/842.1.23/de",
+  "article": "48",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "866.1.1",
+  "title": "Gesetz über die Beschäftigung und den Arbeitsmarkt",
+  "abbr": "BAMG",
+  "url": "https://bdlf.fr.ch/data/866.1.1/de",
+  "article": "335d",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "866.1.11",
+  "title": "Reglement über die Beschäftigung und den Arbeitsmarkt",
+  "abbr": "BAMR",
+  "url": "https://bdlf.fr.ch/data/866.1.11/de",
+  "article": "86",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "FR",
+  "sr": "922.111",
+  "title": "Verordnung ILFD über die Planung der Jagd für die Saison 2026",
+  "abbr": "PlanV 2026",
+  "url": "https://bdlf.fr.ch/data/922.111/de",
+  "article": "62",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "GR",
+  "sr": "130.100",
+  "title": "Bürgerrechtsgesetz des Kantons Graubünden",
+  "abbr": "KBüG",
+  "url": "https://www.gr-lex.gr.ch/data/130.100/de",
+  "article": "86",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "170.410",
+  "title": "Personalverordnung",
+  "abbr": "PV",
+  "url": "https://www.gr-lex.gr.ch/data/170.410/de",
+  "article": "47a",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "215.050",
+  "title": "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder",
+  "abbr": "",
+  "url": "https://www.gr-lex.gr.ch/data/215.050/de",
+  "article": "37",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "350.210",
+  "title": "Verordnung über die Gerichtsgebühren in Strafverfahren",
+  "abbr": "VGS",
+  "url": "https://www.gr-lex.gr.ch/data/350.210/de",
+  "article": "365",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "506.060",
+  "title": "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen",
+  "abbr": "Verordnung zum Krankenpflegegesetz, VOzKPG",
+  "url": "https://www.gr-lex.gr.ch/data/506.060/de",
+  "article": "727a",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "720.000",
+  "title": "Steuergesetz für den Kanton Graubünden",
+  "abbr": "",
+  "url": "https://www.gr-lex.gr.ch/data/720.000/de",
+  "article": "958f",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "760.180",
+  "title": "Verordnung über die Fischereipatentgebühren",
+  "abbr": "PGbV",
+  "url": "https://www.gr-lex.gr.ch/data/760.180/de",
+  "article": "9",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "801.110",
+  "title": "Raumplanungsverordnung für den Kanton Graubünden",
+  "abbr": "KRVO",
+  "url": "https://www.gr-lex.gr.ch/data/801.110/de",
+  "article": "19j",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "801.110",
+  "title": "Raumplanungsverordnung für den Kanton Graubünden",
+  "abbr": "KRVO",
+  "url": "https://www.gr-lex.gr.ch/data/801.110/de",
+  "article": "107",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "803.110",
+  "title": "Enteignungsverordnung des Kantons Graubünden",
+  "abbr": "EntV",
+  "url": "https://www.gr-lex.gr.ch/data/803.110/de",
+  "article": "26",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "810.110",
+  "title": "Verordnung zum Wasserrechtsgesetz des Kantons Graubünden",
+  "abbr": "BWRV",
+  "url": "https://www.gr-lex.gr.ch/data/810.110/de",
+  "article": "34",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "810.110",
+  "title": "Verordnung zum Wasserrechtsgesetz des Kantons Graubünden",
+  "abbr": "BWRV",
+  "url": "https://www.gr-lex.gr.ch/data/810.110/de",
+  "article": "35",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "812.100",
+  "title": "Stromversorgungsgesetz des Kantons Graubünden",
+  "abbr": "StromVG GR",
+  "url": "https://www.gr-lex.gr.ch/data/812.100/de",
+  "article": "31",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "815.200",
+  "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
+  "abbr": "Kantonale Gewässerschutzverordnung, KGSchV",
+  "url": "https://www.gr-lex.gr.ch/data/815.200/de",
+  "article": "80",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "815.350",
+  "title": "Gebührenverordnung für den Umweltschutz",
+  "abbr": "",
+  "url": "https://www.gr-lex.gr.ch/data/815.350/de",
+  "article": "32",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "815.350",
+  "title": "Gebührenverordnung für den Umweltschutz",
+  "abbr": "",
+  "url": "https://www.gr-lex.gr.ch/data/815.350/de",
+  "article": "113",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "815.500",
+  "title": "Verordnung über den Schadendienst",
+  "abbr": "Schadendienstverordnung",
+  "url": "https://www.gr-lex.gr.ch/data/815.500/de",
+  "article": "59",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "820.110",
+  "title": "Kantonale Umweltschutzverordnung",
+  "abbr": "KUSV",
+  "url": "https://www.gr-lex.gr.ch/data/820.110/de",
+  "article": "48",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "820.110",
+  "title": "Kantonale Umweltschutzverordnung",
+  "abbr": "KUSV",
+  "url": "https://www.gr-lex.gr.ch/data/820.110/de",
+  "article": "59b",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "820.150",
+  "title": "Kantonale Verordnung über die Umweltverträglichkeitsprüfung",
+  "abbr": "KVUVP",
+  "url": "https://www.gr-lex.gr.ch/data/820.150/de",
+  "article": "14",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "820.150",
+  "title": "Kantonale Verordnung über die Umweltverträglichkeitsprüfung",
+  "abbr": "KVUVP",
+  "url": "https://www.gr-lex.gr.ch/data/820.150/de",
+  "article": "20",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "GR",
+  "sr": "820.400",
+  "title": "Gesetz über die Förderung und Finanzierung von Massnahmen zu Klimaschutz und Innovation in Graubünden",
+  "abbr": "Bündner Klima- und Innovationsgesetz, BKIG",
+  "url": "https://www.gr-lex.gr.ch/data/820.400/de",
+  "article": "23a",
+  "present_in": "de",
+  "missing_in": "it"
+ },
+ {
+  "canton": "VS",
+  "sr": "160.5",
+  "title": "Gesetz über die Unvereinbarkeiten",
+  "abbr": "GU",
+  "url": "https://lex.vs.ch/data/160.5/de",
+  "article": "34",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "160.5",
+  "title": "Gesetz über die Unvereinbarkeiten",
+  "abbr": "GU",
+  "url": "https://lex.vs.ch/data/160.5/de",
+  "article": "46",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "170.2",
+  "title": "Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung",
+  "abbr": "GIDA",
+  "url": "https://lex.vs.ch/data/170.2/de",
+  "article": "292",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "172.51",
+  "title": "Gesetz über die Pensionskasse des Kantons Wallis (PKWAL)",
+  "abbr": "GPKWAL",
+  "url": "https://lex.vs.ch/data/172.51/de",
+  "article": "72c",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "173.400",
+  "title": "Verfahrensreglement des kantonalen Versicherungsgerichtes",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/173.400/de",
+  "article": "61a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "211.1",
+  "title": "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch",
+  "abbr": "EGZGB",
+  "url": "https://lex.vs.ch/data/211.1/de",
+  "article": "432",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "211.610",
+  "title": "Verordnung betreffend die Grundbucheinführung im Kanton Wallis",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/211.610/de",
+  "article": "292",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "270.1",
+  "title": "Einführungsgesetz zur Schweizerischen Zivilprozessordnung",
+  "abbr": "EGZPO",
+  "url": "https://lex.vs.ch/data/270.1/de",
+  "article": "22",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "281.100",
+  "title": "Ausführungsverordnung zur Gesetzgebung über Schuldbetreibung und Konkurs",
+  "abbr": "AusVSchKG",
+  "url": "https://lex.vs.ch/data/281.100/de",
+  "article": "37",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "501.20",
+  "title": "Dekret zur Bewältigung der Folgen der Naturereignisse im Lötschental",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/501.20/de",
+  "article": "30",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "611.6",
+  "title": "Dekret über die Obergrenze und Einlage des Kompensationsfonds für Ertragsschwankungen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/611.6/de",
+  "article": "22b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "701.105",
+  "title": "Reglement betreffend die Förderungsmassnahmen und die Ausgleichsregelung in Sachen Raumplanung",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/701.105/de",
+  "article": "10g",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "726.1",
+  "title": "Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019",
+  "abbr": "kGIVöB",
+  "url": "https://lex.vs.ch/data/726.1/de",
+  "article": "15a",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "741.1",
+  "title": "Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr",
+  "abbr": "AGSVG",
+  "url": "https://lex.vs.ch/data/741.1/de",
+  "article": "28",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "800.100",
+  "title": "Verordnung über das Spital Wallis",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/800.100/de",
+  "article": "41",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "810.12",
+  "title": "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/810.12/de",
+  "article": "154",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "810.12",
+  "title": "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/810.12/de",
+  "article": "155",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "810.12",
+  "title": "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/810.12/de",
+  "article": "156",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "810.12",
+  "title": "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/810.12/de",
+  "article": "157",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "810.12",
+  "title": "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/810.12/de",
+  "article": "158",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "810.12",
+  "title": "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/810.12/de",
+  "article": "159",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "814.100",
+  "title": "Reglement über die Umweltverträglichkeitsprüfung",
+  "abbr": "RUVP",
+  "url": "https://lex.vs.ch/data/814.100/de",
+  "article": "21",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "817.1",
+  "title": "Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände",
+  "abbr": "",
+  "url": "https://lex.vs.ch/data/817.1/de",
+  "article": "45",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "823.102",
+  "title": "Verordnung über das individuelle Kontrollinstrument",
+  "abbr": "VIKI",
+  "url": "https://lex.vs.ch/data/823.102/de",
+  "article": "4b",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "831.3",
+  "title": "Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV",
+  "abbr": "AGELG",
+  "url": "https://lex.vs.ch/data/831.3/de",
+  "article": "31",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "832.105",
+  "title": "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen",
+  "abbr": "VüIPV",
+  "url": "https://lex.vs.ch/data/832.105/de",
+  "article": "105g",
+  "present_in": "de",
+  "missing_in": "fr"
+ },
+ {
+  "canton": "VS",
+  "sr": "850.4",
+  "title": "Jugendgesetz",
+  "abbr": "JG",
+  "url": "https://lex.vs.ch/data/850.4/de",
+  "article": "314d",
+  "present_in": "de",
+  "missing_in": "fr"
+ }
+]

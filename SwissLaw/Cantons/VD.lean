@@ -1,0 +1,8872 @@
+import SwissLaw.Basic
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+namespace SwissLaw.Cantons.VD
+
+-- VD 101.01: CONSTITUTION du Canton de Vaud
+namespace T18476
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 52000220, 52000240, 53000000, 54000000, 55000000, 56000000, 56000220, 57000000,
+    58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 63000220, 64000000, 65000000, 65000220, 66000000, 67000000,
+    68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000,
+    80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000,
+    92000000, 93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000,
+    104000000, 105000000, 106000000, 107000000, 108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000,
+    116000000, 117000000, 118000000, 119000000, 120000000, 121000000, 122000000, 123000000, 124000000, 125000000, 125000220, 126000000,
+    127000000, 128000000, 129000000, 129000220, 130000000, 131000000, 132000000, 133000000, 134000000, 135000000, 136000000, 136000220,
+    136000240, 136000260, 136000280, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000, 145000000,
+    146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000, 157000000,
+    158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000, 167000000, 168000000, 169000000,
+    170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000, 179000000, 179000220, 179000240,
+    179000260, 180000000]
+def repealed : List Nat := []
+def refs : List Ref := [(51000000, 50000000), (83000000, 165000000), (106000000, 131000000), (106000000, 166000000), (136000260, 131000000), (144000000, 93000000), (179000240, 52000240), (179000260, 52000240),
+    (179000260, 162000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18476
+
+-- VD 105.111: DÉCRET Sceau et couleurs du Canton de Vaud
+namespace T18348
+open SwissLaw
+
+def arts : List Nat := [1000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18348
+
+-- VD 111.20.1: RÈGLEMENT du Fonds cantonal Interreg
+namespace T34261
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34261
+
+-- VD 120.15: RÈGLEMENT d'application de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure
+namespace T24165
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24165
+
+-- VD 125.15: LOI d'application du concordat du 15 novembre 2007 instituant des mesures contre la violence lors de manifestations sportives
+namespace T24234
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24234
+
+-- VD 132.15: LOI sur le découpage territorial
+namespace T23776
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(19000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23776
+
+-- VD 132.211: DÉCRET ratifiant le traité avec la France concernant la vallée des Dappes
+namespace T22833
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22833
+
+-- VD 133.05: LOI sur l'organisation policière vaudoise
+namespace T24279
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 43000220, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000]
+def repealed : List Nat := []
+def refs : List Ref := [(27000000, 6000000), (27000000, 12000000), (28000000, 10000000), (28000000, 13000000), (30000000, 12000000), (30000000, 13000000), (34000000, 43000000), (46000000, 13000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24279
+
+-- VD 133.05.2: RÈGLEMENT d'organisation de la conduite de l'organisation policière vaudoise
+namespace T24278
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24278
+
+-- VD 133.05.3: RÈGLEMENT sur les compétences, l'organisation et les moyens des assistants de sécurité publique
+namespace T24281
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 8000000), (12000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24281
+
+-- VD 133.055: DÉCRET sur le financement de la réforme policière
+namespace T24282
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24282
+
+-- VD 133.11: LOI sur la police cantonale
+namespace T21548
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 1000240, 1000260, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000240, 8000000,
+    9000000, 9000220, 10000000, 11000000, 12000000, 13000000, 14000000, 14000220, 15000000, 16000000, 17000000, 18000000,
+    18000220, 18000240, 18000260, 18000280, 18000300, 18000320, 18000340, 18000360, 19000000, 20000000, 21000000, 21000220,
+    21000240, 22000000, 23000000, 24000000, 25000000, 26000000, 26000220, 27000000, 28000000, 29000000, 30000000, 31000000,
+    32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000,
+    44000000, 44000220, 45000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000340, 18000000), (34000000, 4000000), (44000220, 1000240)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21548
+
+-- VD 133.11.1: RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale
+namespace T18970
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 23000220,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 39000220, 40000000, 40000220, 41000000, 41000220, 41000240, 41000260, 42000000,
+    43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 52000220, 62000000,
+    63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000,
+    75000000, 76000000, 77000000, 78000000, 79000000, 80000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18970
+
+-- VD 133.12.1: RÈGLEMENT fixant les frais dus pour certaines interventions de la police cantonale
+namespace T18945
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18945
+
+-- VD 133.13.1: RÈGLEMENT édictant des dispositions relevant du droit du travail pour les personnes participant à une investigation secrète
+namespace T18985
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18985
+
+-- VD 133.15: LOI sur la police judiciaire
+namespace T18609
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 3000000), (12000000, 2000000), (14000000, 18000000), (16000000, 18000000), (18000000, 14000000), (18000000, 15000000), (18000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18609
+
+-- VD 133.17: LOI sur les dossiers de police judiciaire
+namespace T19101
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 8000220, 8000240, 8000260, 8000280,
+    8000300, 8000320, 8000340, 9000000, 10000000, 11000000, 12000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19101
+
+-- VD 133.75: LOI sur la police des chiens
+namespace T24158
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 33000220, 34000000,
+    35000000, 36000000, 37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 25000000), (10000000, 32000000), (17000000, 26000000), (35000000, 12000000), (36000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24158
+
+-- VD 133.75.1: RÈGLEMENT d'application de la loi du 31 octobre 2006 sur la police des chiens
+namespace T24169
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 9000000), (11000000, 9000000), (13000000, 9000000), (28000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24169
+
+-- VD 141.11: LOI sur le droit de cité vaudois
+namespace T19878
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 3000000), (9000000, 32000000), (14000000, 12000000), (14000000, 13000000), (34000000, 33000000), (56000000, 50000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19878
+
+-- VD 141.11.1: RÈGLEMENT d'application de la loi du 19 décembre 2017 sur le droit de cité vaudois
+namespace T24368
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000]
+def repealed : List Nat := []
+def refs : List Ref := [(20000000, 21000000), (25000000, 24000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24368
+
+-- VD 142.01: LOI sur le contrôle des habitants
+namespace T21348
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    22000220, 23000000, 24000000, 25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21348
+
+-- VD 142.01.1: RÈGLEMENT d'application de la loi du 9 mai 1983 sur le contrôle des habitants
+namespace T22007
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    11000220, 12000000, 12000220, 12000240, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000,
+    21000000, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22007
+
+-- VD 142.11: LOI d'application dans le Canton de Vaud de la loi fédérale sur les étrangers et l'intégration
+namespace T23433
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 16000220, 17000000, 18000000, 19000000, 20000000, 21000000,
+    22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000,
+    34000000, 34000220, 35000000, 36000000, 37000000, 37000220, 38000000, 39000000, 40000000, 41000000, 42000000, 42000220,
+    43000000, 44000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 24000000), (12000000, 25000000), (30000000, 13000000), (38000000, 36000000), (42000220, 34000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23433
+
+-- VD 142.11.1: RÈGLEMENT fixant les émoluments en matière de police des étrangers et d'asile
+namespace T21118
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21118
+
+-- VD 142.15.1: RÈGLEMENT concernant la Fondation romande de détention administrative LMC
+namespace T23627
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23627
+
+-- VD 142.21: LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
+namespace T23805
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 18000220, 19000000, 20000000, 21000000, 22000000, 22000220,
+    22000240, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 51000220, 52000000, 53000000, 54000000, 55000000, 56000000,
+    57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000,
+    68000220, 68000240, 68000260, 68000280, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000,
+    77000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000240, 38000000), (22000240, 39000000), (22000240, 69000000), (51000000, 49000000), (51000220, 22000000), (51000220, 27000000), (59000000, 56000000), (60000000, 56000000),
+    (61000000, 56000000), (68000260, 68000220), (68000260, 68000240), (75000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23805
+
+-- VD 142.21.1: RÈGLEMENT d'application de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
+namespace T18641
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18641
+
+-- VD 142.21.5: RÈGLEMENT sur la Commission consultative en matière d'asile
+namespace T24162
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24162
+
+-- VD 142.23.1: RÈGLEMENT sur le fonds pour le renforcement du financement cantonal en matière d'asile
+namespace T20369
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20369
+
+-- VD 142.52: LOI sur l'intégration des étrangers et sur la prévention du racisme
+namespace T24157
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24157
+
+-- VD 142.52.1: RÈGLEMENT d’application de la loi du 23 janvier 2007 sur l’intégration des étrangers et la prévention du racisme
+namespace T24175
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24175
+
+-- VD 160.01: LOI sur l'exercice des droits politiques
+namespace T20601
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000,
+    133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000,
+    157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000, 167000000, 168000000,
+    169000000, 170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000, 179000000, 180000000,
+    181000000, 182000000, 183000000, 184000000, 185000000, 186000000, 187000000, 188000000, 189000000, 190000000, 191000000, 192000000,
+    193000000, 194000000, 195000000, 196000000, 197000000, 198000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 194000000), (7000000, 172000000), (18000000, 19000000), (18000000, 20000000), (26000000, 25000000), (28000000, 25000000), (28000000, 26000000), (28000000, 27000000),
+    (47000000, 34000000), (56000000, 55000000), (58000000, 57000000), (66000000, 65000000), (78000000, 74000000), (79000000, 56000000), (81000000, 84000000), (81000000, 85000000),
+    (84000000, 59000000), (85000000, 84000000), (87000000, 29000000), (87000000, 59000000), (88000000, 60000000), (90000000, 64000000), (94000000, 87000000), (94000000, 91000000),
+    (104000000, 95000000), (108000000, 84000000), (108000000, 85000000), (118000000, 116000000), (119000000, 118000000), (134000000, 111000000), (134000000, 122000000), (139000000, 141000000),
+    (140000000, 113000000), (141000000, 139000000), (141000000, 140000000), (144000000, 141000000), (145000000, 143000000), (148000000, 132000000), (150000000, 125000000), (158000000, 137000000),
+    (158000000, 138000000), (158000000, 139000000), (158000000, 140000000), (158000000, 144000000), (158000000, 145000000), (158000000, 147000000), (158000000, 150000000), (159000000, 155000000),
+    (159000000, 158000000), (163000000, 162000000), (164000000, 134000000), (164000000, 163000000), (166000000, 160000000), (168000000, 134000000), (168000000, 167000000), (169000000, 119000000),
+    (169000000, 120000000), (171000000, 166000000), (171000000, 170000000), (174000000, 7000000), (182000000, 172000000), (182000000, 181000000), (183000000, 173000000), (185000000, 176000000),
+    (186000000, 179000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20601
+
+-- VD 160.01.1: RÈGLEMENT d'application de la loi du 5 octobre 2021 sur l'exercice des droits politiques
+namespace T22447
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 13000000), (2000000, 1000000), (5000000, 4000000), (20000000, 12000000), (26000000, 12000000), (32000000, 31000000), (49000000, 48000000), (50000000, 48000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22447
+
+-- VD 170.11: LOI sur la responsabilité de l'Etat, des communes et de leurs agents
+namespace T22115
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 30000000,
+    31000000, 32000000, 101000000, 102000000, 136000000, 182000000, 491000000, 492000000, 493000000, 494000000, 495000000, 496000000,
+    497000000, 498000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22115
+
+-- VD 170.21: LOI sur l'information
+namespace T20678
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 27000220, 27000240, 28000000, 29000000, 30000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 2000000), (27000220, 21000000), (27000240, 21000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20678
+
+-- VD 170.21.1: RÈGLEMENT d'application de la loi du 24 septembre 2002 sur l'information
+namespace T22476
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 18000220, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(34000000, 31000000), (37000000, 13000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22476
+
+-- VD 170.21.2: RÈGLEMENT de l'ordre judiciaire sur l'information
+namespace T18675
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18675
+
+-- VD 170.31: LOI sur la médiation administrative
+namespace T24218
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000), (11000000, 7000000), (33000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24218
+
+-- VD 170.51: LOI sur la législation vaudoise
+namespace T21943
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21943
+
+-- VD 170.52: LOI sur la forme des lois et décrets
+namespace T19490
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19490
+
+-- VD 170.53: LOI sur la promulgation des lois, décrets et arrêtés
+namespace T19889
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19889
+
+-- VD 170.54.1: RÈGLEMENT fixant les émoluments concernant la transmission de données juridiques sur support électronique
+namespace T22236
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22236
+
+-- VD 170.551: DÉCRET réglant les questions relatives à la publication de la Feuille des avis officiels du Canton de Vaud
+namespace T20181
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20181
+
+-- VD 171.01: LOI sur le Grand Conseil
+namespace T19728
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 32000220, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 39000220, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 49000000, 49000220, 49000240, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000,
+    56000000, 56000220, 57000000, 58000000, 58000220, 59000000, 59000220, 59000240, 59000260, 60000000, 61000000, 62000000,
+    63000000, 63000220, 63000240, 63000260, 63000280, 63000300, 63000320, 63000340, 63000360, 63000380, 63000400, 63000420,
+    64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000,
+    76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000,
+    88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 99000000,
+    100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000, 109000000, 110000000, 111000000,
+    112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000, 120000220, 121000000, 122000000,
+    123000000, 124000000, 125000000, 126000000, 126000220, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000, 133000000,
+    134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000, 145000000,
+    146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000, 156000220,
+    157000000, 158000000, 159000000, 159000220, 160000000, 160000220, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000,
+    167000000, 167000220, 168000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 8000000), (19000000, 18000000), (38000000, 126000220), (45000000, 84000000), (58000000, 55000000), (63000000, 61000000), (63000000, 62000000), (63000340, 63000320),
+    (63000360, 63000400), (67000000, 68000000), (67000000, 72000000), (67000000, 73000000), (67000000, 76000000), (67000000, 79000000), (68000000, 32000220), (76000000, 12000000),
+    (79000000, 77000000), (93000000, 92000000), (119000000, 120000220), (119000000, 122000000), (119000000, 124000000), (119000000, 125000000), (126000000, 132000000), (128000000, 120000220),
+    (128000000, 122000000), (128000000, 124000000), (128000000, 125000000), (136000000, 117000000), (157000000, 154000000), (157000000, 156000000), (159000220, 154000000), (159000220, 156000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19728
+
+-- VD 171.01.1: RÈGLEMENT d'application de la loi du 8 mai 2007 sur le Grand Conseil
+namespace T21159
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21159
+
+-- VD 171.013: DÉCRET arrêtant la liste des commissions thématiques pour la législature 2022-2027
+namespace T24287
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24287
+
+-- VD 171.015: DÉCRET fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2023-2027
+namespace T24216
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24216
+
+-- VD 171.017: DÉCRET fixant le montant des indemnités des membres du Grand Conseil pour la législature 2022-2027
+namespace T24285
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24285
+
+-- VD 172.115: LOI sur l'organisation du Conseil d'Etat
+namespace T21232
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 21000240,
+    21000260, 22000000, 23000000, 24000000, 24000220, 24000240, 25000000, 26000000, 26000220, 26000240, 26000260, 27000000,
+    28000000, 28000220, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000,
+    39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000,
+    51000000, 52000000, 53000000, 54000000, 54000220, 55000000, 56000000, 57000000, 57000220, 57000240, 57000260, 57000280,
+    58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 64000220, 65000000, 66000000, 67000000, 68000000,
+    69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000,
+    81000000, 82000000, 83000000, 84000000, 85000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 8000000), (10000000, 9000000), (15000000, 14000000), (28000000, 27000000), (28000000, 61000000), (35000000, 8000000), (35000000, 10000000), (57000240, 54000220),
+    (57000240, 56000000), (57000240, 57000000), (57000240, 57000220), (58000000, 54000000), (58000000, 56000000), (68000000, 67000000), (82000000, 79000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21232
+
+-- VD 172.117: DÉCRET ratifiant la composition de la Commission de prospective pour la période 2022-2027
+namespace T35408
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35408
+
+-- VD 172.117.1: RÈGLEMENT sur la Commission de prospective
+namespace T24190
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24190
+
+-- VD 172.117_2020: DÉCRET ratifiant la composition de la Commission de prospective
+namespace T32578
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32578
+
+-- VD 172.125: LOI sur la rémunération et les pensions des membres du Conseil d'Etat
+namespace T19470
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 2000240, 3000000, 4000000, 4000220, 5000000, 6000000, 6000220, 6000240, 7000000,
+    7000220, 8000000, 9000000, 10000000, 11000000, 11000220, 12000000, 13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 1000000), (4000000, 3000000), (4000220, 3000000), (6000220, 6000000), (9000000, 3000000), (9000000, 7000000), (14000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19470
+
+-- VD 172.165: LOI sur les préfets et les préfectures
+namespace T22286
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22286
+
+-- VD 172.165.1: RÈGLEMENT d'application de la loi du 27 mars 2007 sur les préfets et les préfectures
+namespace T20094
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(26000000, 23000000), (27000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20094
+
+-- VD 172.215.1: RÈGLEMENT sur les départements de l'administration
+namespace T20068
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20068
+
+-- VD 172.31: LOI sur le personnel de l'Etat de Vaud
+namespace T23321
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 37000220, 37000240, 37000260, 37000280, 37000300, 38000000, 39000000, 40000000, 41000000, 42000000,
+    43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000,
+    55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000,
+    67000000, 68000000, 69000000, 70000000]
+def repealed : List Nat := []
+def refs : List Ref := [(21000000, 62000000), (22000000, 21000000), (57000000, 59000000), (59000000, 61000000), (59000000, 63000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23321
+
+-- VD 172.31.1: RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud
+namespace T22180
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 35000220,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000,
+    108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 118000220,
+    118000240, 118000260, 118000280, 118000300, 119000000, 120000000, 121000000, 122000000, 123000000, 124000000, 125000000, 126000000,
+    127000000, 128000000, 129000000, 130000000, 131000000, 132000000, 133000000, 134000000, 135000000, 136000000, 137000000, 138000000,
+    139000000, 140000000, 141000000, 142000000, 143000000, 144000000, 145000000, 146000000, 147000000, 148000000, 149000000, 150000000,
+    151000000, 152000000, 153000000, 154000000, 155000000, 156000000, 157000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000), (7000000, 5000000), (18000000, 13000000), (20000000, 14000000), (28000000, 17000000), (29000000, 17000000), (30000000, 17000000), (33000000, 19000000),
+    (34000000, 19000000), (35000000, 20000000), (39000000, 24000000), (42000000, 15000000), (42000000, 23000000), (52000000, 28000000), (53000000, 28000000), (56000000, 28000000),
+    (59000000, 33000000), (59000000, 58000000), (64000000, 34000000), (65000000, 34000000), (66000000, 35000000), (73000000, 35000000), (75000000, 35000000), (77000000, 35000000),
+    (79000000, 35000000), (82000000, 81000000), (85000000, 36000000), (86000000, 36000000), (87000000, 36000000), (89000000, 40000000), (91000000, 40000000), (91000000, 90000000),
+    (92000000, 43000000), (95000000, 45000000), (105000000, 45000000), (113000000, 47000000), (114000000, 48000000), (115000000, 48000000), (119000000, 48000000), (119000000, 115000000),
+    (120000000, 48000000), (122000000, 48000000), (124000000, 50000000), (126000000, 50000000), (127000000, 51000000), (143000000, 58000000), (143000000, 59000000), (143000000, 61000000),
+    (145000000, 59000000), (154000000, 80000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22180
+
+-- VD 172.31.2: RÈGLEMENT sur la formation continue
+namespace T19673
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 15000000), (14000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19673
+
+-- VD 172.31.3: RÈGLEMENT sur la Commission paritaire
+namespace T18943
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18943
+
+-- VD 172.31.4: RÈGLEMENT sur les commissions du personnel
+namespace T18511
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18511
+
+-- VD 172.31.5: RÈGLEMENT sur l'organe de conciliation et d'arbitrage
+namespace T21637
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21637
+
+-- VD 172.31.6: RÈGLEMENT sur le Tribunal de prud'hommes de l'Administration cantonale
+namespace T18628
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18628
+
+-- VD 172.31.7: RÈGLEMENT relatif à la protection de la personnalité, à la gestion des conflits et à la lutte contre le harcèlement dans les relations de travail au sein de l'Etat de Vaud
+namespace T23072
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 4000000), (16000000, 3000000), (25000000, 2000000), (31000000, 25000000), (41000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23072
+
+-- VD 172.31.8: RÈGLEMENT relatif à la protection de la santé et de la sécurité des collaborateurs au travail de l'Administration cantonale
+namespace T23262
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 11000000), (11000000, 18000000), (12000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23262
+
+-- VD 172.315.1: RÈGLEMENT relatif à la classification des fonctions
+namespace T24199
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24199
+
+-- VD 172.315.2: RÈGLEMENT relatif au système de rétribution des collaborateurs de l'Etat de Vaud
+namespace T24198
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 3000260, 4000000, 5000000, 6000000, 7000000, 7000220, 7000240,
+    7000260, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24198
+
+-- VD 172.315.3: RÈGLEMENT relatif à la rémunération de certains collaborateurs et magistrats de l'Etat de Vaud
+namespace T24201
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000), (12000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24201
+
+-- VD 172.315.5: RÈGLEMENT sur la Commission d'évaluation des fonctions
+namespace T24308
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24308
+
+-- VD 172.320: DÉCRET relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud
+namespace T24215
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24215
+
+-- VD 172.41.1: RÈGLEMENT sur l'assurance-accidents du personnel de l'Etat de Vaud
+namespace T20342
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20342
+
+-- VD 172.43: LOI sur la Caisse de pensions de l'Etat de Vaud
+namespace T18805
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000000, 26000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18805
+
+-- VD 172.432: DÉCRET accordant au Conseil d'Etat un crédit de CHF 1'440'000'000.- pour diverses mesures permettant la recapitalisation de la Caisse de pensions de l'Etat de Vaud et fixant le montant annuel disponible pour la prise en charge du coût de la rente-pont AVS
+namespace T24306
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24306
+
+-- VD 172.45: LOI sur la prévoyance professionnelle de certaines catégories de personnel
+namespace T18470
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 4000000, 5000000, 6000000, 7000000, 7000220, 7000240, 7000260,
+    7000280, 7000300, 7000320, 7000340, 7000360, 8000000, 9000000, 10000000, 10000220, 11000000, 12000000, 13000000,
+    14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000240, 7000240), (3000240, 7000260), (7000280, 7000220), (16000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18470
+
+-- VD 172.55: LOI chargeant le Conseil d'Etat de fixer, par voie d'arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d'Etat ou de ses départements
+namespace T22805
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22805
+
+-- VD 172.55.1: RÈGLEMENT fixant les émoluments en matière administrative
+namespace T19961
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 4000240, 4000260, 4000280, 4000300, 4000320, 4000340, 4000360,
+    4000380, 4000400, 4000420, 4000440, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 11000220,
+    11000240, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 13000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19961
+
+-- VD 172.56: LOI sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations
+namespace T24300
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24300
+
+-- VD 172.57.1: RÈGLEMENT relatif aux achats de l'Administration cantonale vaudoise
+namespace T32961
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 9000000), (5000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32961
+
+-- VD 172.62.1: RÈGLEMENT relatif à l'informatique cantonale
+namespace T24208
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 11000220,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24208
+
+-- VD 172.65: LOI sur la protection des données personnelles
+namespace T21923
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 22000000, 22000220,
+    22000240, 22000260, 23000000, 23000220, 23000240, 23000260, 23000280, 23000300, 23000320, 23000340, 23000360, 24000000,
+    25000000, 26000000, 26000220, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 43000220, 44000000, 45000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000), (16000000, 15000000), (23000240, 18000000), (23000240, 22000220), (23000240, 22000240), (23000260, 3000000), (23000340, 22000220), (30000000, 25000000),
+    (30000000, 29000000), (32000000, 38000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21923
+
+-- VD 172.65.1: RÈGLEMENT d'application de la loi du 11 septembre 2007 sur la protection des données personnelles
+namespace T24196
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24196
+
+-- VD 172.67: LOI sur les moyens d’identification électronique et le portail sécurisé des prestations en ligne de l’Etat
+namespace T33065
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 13000000), (5000000, 4000000), (6000000, 4000000), (7000000, 4000000), (9000000, 4000000), (12000000, 4000000), (13000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33065
+
+-- VD 172.67.1: RÈGLEMENT d'application de la loi du 6 novembre 2018 sur les moyens d'identification électronique et le portail sécurisé des prestations en ligne de l'Etat
+namespace T33066
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33066
+
+-- VD 172.68: LOI sur la protection des données personnelles dans le cadre de l'application de l'acquis de Schengen dans le domaine pénal
+namespace T34391
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34391
+
+-- VD 172.71.1: RÈGLEMENT sur l'utilisation de la Cathédrale de Lausanne
+namespace T22585
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22585
+
+-- VD 172.73.1: RÈGLEMENT d'utilisation de l’amphithéâtre d'Avenches et autres monuments du site romain d'Aventicum
+namespace T20536
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20536
+
+-- VD 172.751: DÉCRET créant un fonds de roulement "Véhicules à moteur de l'administration cantonale"
+namespace T19028
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19028
+
+-- VD 172.752: DÉCRET créant le compte spécial intitulé "Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics"
+namespace T21150
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21150
+
+-- VD 172.753: DÉCRET créant le compte spécial intitulé "Matériel d'entretien des routes nationales"
+namespace T24178
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24178
+
+-- VD 172.754: DÉCRET pour la création d'un compte spécial intitulé "Crédit d'inventaire" pour les investissements des Hospices cantonaux
+namespace T24179
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 4000220, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24179
+
+-- VD 172.771: DÉCRET concernant l'octroi d'un droit de superficie à la Caisse de pensions de l'Etat de Vaud pour le bâtiment place de la Cathédrale 5, à Lausanne
+namespace T20105
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20105
+
+-- VD 172.773: DÉCRET créant un fonds pour l'acquisition de droits réels et d'immeubles de réserve
+namespace T23171
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23171
+
+-- VD 172.774: DÉCRET créant un fonds d'études préalables aux constructions ou corrections de routes cantonales
+namespace T24206
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24206
+
+-- VD 172.775: DÉCRET portant à quarante millions de francs le plafond du compte spécial destiné à l'acquisition d'immeubles ou de droits réels restreints en corrélation avec des plans d'extension
+namespace T23161
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23161
+
+-- VD 173.01: LOI d'organisation judiciaire
+namespace T19064
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 18000220, 19000000, 20000000, 21000000, 22000000,
+    23000000, 23000220, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 31000221,
+    31000240, 31000260, 32000000, 32000220, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000,
+    41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000,
+    53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000,
+    65000000, 66000000, 67000000, 68000000, 68000220, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000,
+    76000000, 76000220, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 83000220, 83000240, 83000260,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 96000220, 96000240, 96000260, 96000280, 96000300, 96000320, 96000340, 97000000, 98000000, 99000000, 100000000,
+    101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 107000220, 108000000, 108000220, 108000240, 109000000,
+    109000220, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 117000220, 117000240, 118000000,
+    119000000, 120000000, 121000000, 122000000, 123000000, 123000220, 124000000, 124000220, 124000240, 124000260, 125000000, 125000220,
+    125000240, 125000260, 126000000, 127000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 108000240), (28000000, 17000000), (62000000, 19000000), (62000000, 20000000), (109000220, 95000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19064
+
+-- VD 173.01.1: RÈGLEMENT sur les offices judiciaires
+namespace T18517
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18517
+
+-- VD 173.01.3: RÈGLEMENT d'administration de l'ordre judiciaire
+namespace T21790
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 96000220, 96000240, 97000000]
+def repealed : List Nat := []
+def refs : List Ref := [(28000000, 24000000), (28000000, 89000000), (42000000, 20000000), (55000000, 54000000), (55000000, 89000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21790
+
+-- VD 173.01.4: RÈGLEMENT sur les autres activités lucratives des magistrats professionnels de l'ordre judiciaire
+namespace T20077
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20077
+
+-- VD 173.01.6: RÈGLEMENT sur la promesse solennelle des magistrats et collaborateurs de l'ordre judiciaire
+namespace T18416
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18416
+
+-- VD 173.01.7: RÈGLEMENT sur le port de la robe judiciaire
+namespace T21057
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21057
+
+-- VD 173.05: LOI sur la computation des délais comprenant un samedi
+namespace T22750
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22750
+
+-- VD 173.07: LOI sur le Conseil de la magistrature
+namespace T34147
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 5000000), (55000000, 56000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34147
+
+-- VD 173.07.1: RÈGLEMENT du Conseil de la magistrature
+namespace T34260
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(29000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34260
+
+-- VD 173.07.2: RÈGLEMENT sur les émoluments, les frais et les dépens pour les procédures disciplinaires devant le Conseil de la magistrature
+namespace T34806
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34806
+
+-- VD 173.071: DÉCRET fixant les traitements de certains magistrats de l'ordre judiciaire
+namespace T20581
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20581
+
+-- VD 173.072: DÉCRET fixant le montant des indemnités des membres du Conseil de la magistrature
+namespace T34231
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34231
+
+-- VD 173.21: LOI sur le Ministère public
+namespace T22060
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 16000220, 17000000, 18000000, 19000000, 20000000, 20000220, 21000000, 22000000,
+    22000220, 23000000, 23000220, 24000000, 24000220, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000,
+    32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(32000000, 31000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22060
+
+-- VD 173.21.1: RÈGLEMENT d'organisation et de fonctionnement du Ministère public
+namespace T34807
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 23000000), (15000000, 24000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34807
+
+-- VD 173.21.3: RÈGLEMENT sur la promesse solennelle des collaborateurs du Ministère public
+namespace T34185
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34185
+
+-- VD 173.21.4: RÈGLEMENT sur l'indemnisation des procureurs extraordinaires et de leurs collaborateurs
+namespace T34186
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34186
+
+-- VD 173.21.5: RÈGLEMENT sur les frais de procédure pour le Ministère public en matière administrative
+namespace T24247
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24247
+
+-- VD 173.215: DÉCRET fixant les salaires du Procureur général et des Procureurs généraux adjoints
+namespace T22046
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22046
+
+-- VD 173.31.1: RÈGLEMENT organique du Tribunal cantonal
+namespace T19576
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 26000101, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000,
+    59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 66000220, 67000000, 68000000, 69000000,
+    70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000,
+    81000220, 82000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 14000000), (32000000, 31000000), (32000000, 33000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19576
+
+-- VD 173.32: LOI sur la juridiction constitutionnelle
+namespace T20361
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20361
+
+-- VD 173.33: LOI sur la rémunération et les pensions des juges cantonaux
+namespace T19250
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 2000240, 3000000, 4000000, 4000220, 5000000, 6000000, 6000220, 6000240, 7000000,
+    7000220, 8000000, 9000000, 10000000, 11000000, 11000220, 12000000, 13000000, 14000000, 15000000, 15000220, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19250
+
+-- VD 173.36: LOI sur la procédure administrative
+namespace T19203
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 27000220, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 44000220, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000,
+    59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000,
+    71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000,
+    83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000,
+    95000000, 96000000, 97000000, 98000000, 98000220, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000,
+    106000000, 107000000, 108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000,
+    118000000, 119000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 13000000), (34000000, 36000000), (47000000, 29000000), (54000000, 50000000), (57000000, 51000000), (65000000, 64000000), (70000000, 62000000), (70000000, 63000000),
+    (79000000, 27000220), (87000000, 86000000), (101000000, 100000000), (107000000, 94000000), (108000000, 89000000), (111000000, 94000000), (112000000, 49000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19203
+
+-- VD 173.36.1: RÈGLEMENT sur la communication par voie électronique en procédure administrative
+namespace T33070
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 7000000), (5000000, 4000000), (7000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33070
+
+-- VD 173.38.1: RÈGLEMENT organique du Tribunal neutre
+namespace T23478
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23478
+
+-- VD 173.61: LOI sur la juridiction du travail
+namespace T20724
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20724
+
+-- VD 173.63: LOI d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes
+namespace T23665
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 4000240, 4000260, 4000280, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23665
+
+-- VD 173.63.1: RÈGLEMENT d'application de la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes
+namespace T19273
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 8000220, 8000240, 8000260, 9000000,
+    10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19273
+
+-- VD 173.655: LOI sur la juridiction en matière de bail
+namespace T18895
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 4000000), (14000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18895
+
+-- VD 173.655.310821.1: DÉCRET instaurant temporairement la gratuité des procédures devant le Tribunal des baux pour les litiges impliquant des baux commerciaux
+namespace T33660
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33660
+
+-- VD 173.71.1: RÈGLEMENT du Tribunal des mineurs
+namespace T18451
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18451
+
+-- VD 175.11: LOI sur les communes
+namespace T21448
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 2000220, 2000240, 3000000, 3000220, 3000240, 4000000, 5000000, 6000000, 7000000,
+    8000000, 9000000, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 15000220, 16000000, 17000000, 18000000,
+    19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000,
+    31000000, 32000000, 33000000, 34000000, 34000220, 34000240, 34000260, 34000280, 34000300, 35000000, 35000220, 35000240,
+    36000000, 37000000, 38000000, 39000000, 40000000, 40000220, 40000240, 40000260, 40000280, 40000300, 40000320, 40000340,
+    40000360, 40000380, 40000400, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000,
+    50000000, 51000000, 52000000, 52000220, 52000240, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 65000220, 65000240, 66000000, 67000000, 68000000, 68000220,
+    69000000, 70000000, 71000000, 71000220, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000,
+    80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000,
+    92000000, 93000000, 93000220, 93000240, 93000260, 93000280, 93000300, 93000320, 93000340, 93000360, 93000380, 94000000,
+    95000000, 96000000, 97000000, 98000000, 99000000, 100000000, 100000220, 101000000, 102000000, 103000000, 104000000, 104000220,
+    104000240, 104000260, 104000280, 104000300, 104000320, 104000340, 104000360, 104000380, 105000000, 106000000, 107000000, 107000220,
+    107000240, 108000000, 109000000, 109000220, 110000000, 110000220, 110000240, 110000260, 110000280, 111000000, 112000000, 113000000,
+    114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000, 120000220, 121000000, 122000000, 123000000, 124000000,
+    125000000, 125000220, 125000240, 125000260, 126000000, 126000220, 127000000, 128000000, 128000220, 128000240, 128000260, 128000280,
+    128000300, 128000320, 128000340, 128000360, 128000380, 128000400, 128000420, 129000000, 130000000, 131000000, 132000000, 133000000,
+    134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 139000220, 139000240, 140000000, 140000220, 140000240, 140000260,
+    141000000, 142000000, 143000000, 144000000, 145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000,
+    153000000, 154000000, 155000000, 156000000, 157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000,
+    165000000, 166000000, 167000000, 168000000, 169000000, 170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000,
+    177000000, 178000000, 179000000, 180000000, 181000000, 182000000, 183000000, 183000101, 183000102, 184000000, 185000000, 186000000,
+    187000000, 188000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000220, 2000000), (7000000, 5000000), (12000000, 10000000), (22000000, 9000000), (23000000, 10000000), (23000000, 11000000), (23000000, 12000000), (34000220, 34000000),
+    (40000260, 145000000), (40000360, 40000260), (40000380, 40000280), (42000000, 4000000), (42000000, 44000000), (62000000, 9000000), (65000220, 139000220), (65000240, 65000220),
+    (87000000, 48000000), (88000000, 9000000), (88000000, 62000000), (93000300, 40000260), (93000300, 93000220), (93000300, 93000260), (96000000, 12000000), (104000260, 104000220),
+    (104000260, 110000000), (104000260, 111000000), (104000300, 104000320), (104000340, 104000360), (110000260, 127000000), (116000000, 89000000), (116000000, 93000000), (128000000, 110000000),
+    (128000000, 112000000), (128000000, 127000000), (128000380, 128000240), (146000000, 145000000), (158000000, 159000000), (158000000, 162000000), (161000000, 159000000), (161000000, 160000000),
+    (165000000, 150000000), (167000000, 165000000), (176000000, 173000000), (176000000, 175000000), (181000000, 158000000), (181000000, 172000000), (183000102, 116000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21448
+
+-- VD 175.31.1: RÈGLEMENT sur la comptabilité des communes
+namespace T19683
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    35000220, 35000240, 35000260, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000,
+    45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19683
+
+-- VD 175.51: LOI sur la péréquation intercommunale
+namespace T18568
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 14000000), (18000000, 15000000), (19000000, 11000000), (19000000, 12000000), (19000000, 13000000), (19000000, 15000000), (23000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18568
+
+-- VD 175.51.1: RÈGLEMENT d'application de la loi sur la péréquation intercommunale
+namespace T34958
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(20000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34958
+
+-- VD 175.516: RÈGLEMENT sur les modalités de répartition de la compensation fédérale visant à atténuer les effets de la mise en oeuvre de la RFFA
+namespace T33362
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33362
+
+-- VD 175.517: DÉCRET réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale
+namespace T24292
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24292
+
+-- VD 175.575: DÉCRET octroyant une compensation transitoire aux communes désavantagées par le nouveau système péréquatif
+namespace T34910
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34910
+
+-- VD 175.61: LOI sur les fusions de communes
+namespace T21331
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    24000220, 24000240, 24000260, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 31000240,
+    32000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 12000000), (13000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21331
+
+-- VD 175.611: DÉCRET sur l'incitation financière aux fusions de communes
+namespace T32878
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32878
+
+-- VD 177.11: LOI sur la profession d'avocat
+namespace T22025
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22025
+
+-- VD 177.11.2: RÈGLEMENT sur les examens d'avocat
+namespace T18405
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18405
+
+-- VD 177.11.3: RÈGLEMENT sur le déroulement du stage d'avocat
+namespace T19947
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19947
+
+-- VD 177.11.4: RÈGLEMENT sur les émoluments perçus par la Chambre des avocats ou son président, par délégation
+namespace T24180
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24180
+
+-- VD 178.11: LOI sur le notariat
+namespace T18692
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 14000220, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000,
+    108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000,
+    120000000, 121000000, 122000000, 123000000, 124000000, 125000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 47000000), (18000000, 17000000), (18000000, 19000000), (18000000, 22000000), (30000000, 28000000), (30000000, 29000000), (31000000, 28000000), (31000000, 30000000),
+    (32000000, 29000000), (34000000, 107000000), (50000000, 49000000), (50000000, 51000000), (59000000, 53000000), (61000000, 58000000), (65000000, 64000000), (65000000, 83000000),
+    (74000000, 79000000), (79000000, 77000000), (82000000, 102000000), (96000000, 29000000), (96000000, 30000000), (103000000, 30000000), (120000000, 90000000), (120000000, 91000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18692
+
+-- VD 178.11.1: RÈGLEMENT d'application de la loi du 29 juin 2004 sur le notariat
+namespace T19355
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 8000220, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 30000000, 31000000, 32000000, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19355
+
+-- VD 179.11: LOI sur la profession d'agent d'affaires breveté
+namespace T20780
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    11000220, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 41000220, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 48000220, 49000000, 50000000, 50000220, 51000000, 52000000, 53000000, 54000000, 55000000,
+    56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 64000220, 65000000, 66000000,
+    67000000, 67000220, 67000240, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 75000220,
+    75000240, 75000260, 76000000, 77000000]
+def repealed : List Nat := []
+def refs : List Ref := [(27000000, 22000000), (27000000, 66000000), (30000000, 11000000), (30000000, 22000000), (33000000, 22000000), (38000000, 19000000), (40000000, 37000000), (53000000, 64000000),
+    (67000000, 34000000), (74000000, 34000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20780
+
+-- VD 179.11.1: RÈGLEMENT d'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté
+namespace T20717
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20717
+
+-- VD 179.11.4: RÈGLEMENT concernant les épreuves pour l'obtention du brevet de capacité d'agent d'affaires breveté
+namespace T21964
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21964
+
+-- VD 180.05: LOI sur les relations entre l'Etat et les Eglises reconnues de droit public
+namespace T24154
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 7000000), (15000000, 7000000), (15000000, 8000000), (18000000, 29000000), (21000000, 22000000), (21000000, 24000000), (30000000, 16000000), (32000000, 31000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24154
+
+-- VD 180.11: LOI sur l'Eglise évangélique réformée du Canton de Vaud
+namespace T19480
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19480
+
+-- VD 180.11.3: RÈGLEMENT sur les conditions de logement dans les cures propriété de l'Etat
+namespace T19374
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 7000000), (14000000, 18000000), (22000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19374
+
+-- VD 180.12: LOI portant reconnaissance de la Fédération des Eglises anglicanes et catholique chrétienne dans le Canton de Vaud
+namespace T35525
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35525
+
+-- VD 180.135: DÉCRET relatif à l'affiliation du personnel de l'Eglise évangélique réformée du Canton de Vaud à une institution de prévoyance professionnelle
+namespace T24258
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24258
+
+-- VD 180.21: LOI sur la Fédération ecclésiastique catholique romaine du Canton de Vaud
+namespace T22387
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22387
+
+-- VD 180.41: LOI sur la Communauté israélite de Lausanne et du Canton de Vaud
+namespace T24155
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 9000000), (13000000, 12000000), (19000000, 18000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24155
+
+-- VD 180.51: LOI sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses reconnues d'intérêt public
+namespace T24156
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 30000220, 30000240, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := [(27000000, 23000000), (27000000, 24000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24156
+
+-- VD 180.51.1: RÈGLEMENT d'application de la loi du 9 janvier 2007 sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses reconnues d'intérêt public
+namespace T24328
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 10000000), (6000000, 10000000), (7000000, 10000000), (8000000, 10000000), (9000000, 10000000), (10000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24328
+
+-- VD 180.51.5: RÈGLEMENT sur la Commission consultative en matière religieuse
+namespace T24336
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24336
+
+-- VD 180.911: DÉCRET ratifiant une convention avec la commune de l'Abbaye pour la restauration du temple
+namespace T18388
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18388
+
+-- VD 211.01.4: RÈGLEMENT sur les médiateurs civils agréés
+namespace T24259
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 12000220, 13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24259
+
+-- VD 211.02: CODE de droit privé judiciaire vaudois
+namespace T24246
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 8000220, 8000240, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 39000220, 39000240, 39000260, 40000000, 41000000, 42000000, 43000000,
+    44000000, 44000220, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 51000220, 52000000, 53000000,
+    54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000,
+    66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000,
+    78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000,
+    90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 99000000, 100000000, 101000000,
+    102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000, 109000000, 110000000, 111000000, 112000000, 113000000,
+    114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000, 121000000, 122000000, 123000000, 124000000, 125000000,
+    126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000, 133000000, 134000000, 135000000, 136000000, 137000000,
+    138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000, 145000000, 146000000, 147000000, 148000000, 149000000,
+    150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000, 157000000, 158000000, 159000000, 160000000, 161000000,
+    162000000, 163000000, 164000000, 165000000, 166000000, 167000000, 168000000, 169000000, 170000000, 171000000, 172000000, 173000000,
+    174000000, 174000220, 175000000]
+def repealed : List Nat := []
+def refs : List Ref := [(26000000, 109000000), (71000000, 66000000), (119000000, 113000000), (137000000, 135000000), (146000000, 117000000), (150000000, 133000000), (150000000, 135000000), (150000000, 136000000),
+    (150000000, 137000000), (150000000, 140000000), (155000000, 144000000), (155000000, 148000000), (174000220, 51000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24246
+
+-- VD 211.02.3: RÈGLEMENT sur l'assistance judiciaire en matière civile
+namespace T24254
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000101, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24254
+
+-- VD 211.02.4: RÈGLEMENT sur la surveillance électronique en matière civile
+namespace T33866
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33866
+
+-- VD 211.11: LOI sur l'état civil
+namespace T18356
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18356
+
+-- VD 211.11.1: RÈGLEMENT d'application de la loi du 25 novembre 1987 sur l'état civil
+namespace T20418
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 22000000,
+    23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20418
+
+-- VD 211.12: LOI d'organisation de la prévention et de la lutte contre la violence domestique
+namespace T24375
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24375
+
+-- VD 211.12.1: RÈGLEMENT d'application de la loi du 26 septembre 2017 d'organisation de la prévention et de la lutte contre la violence domestique
+namespace T24376
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 13000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24376
+
+-- VD 211.22: LOI sur l'accueil de jour des enfants
+namespace T23890
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 4000220, 5000000, 6000000, 6000220, 6000240, 6000260, 6000280,
+    6000300, 7000000, 7000220, 8000000, 9000000, 10000000, 11000000, 11000220, 12000000, 13000000, 14000000, 15000000,
+    16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000,
+    28000000, 29000000, 30000000, 31000000, 32000000, 32000220, 32000240, 33000000, 34000000, 35000000, 36000000, 37000000,
+    38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 45000220, 45000240, 45000260, 45000280,
+    46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 52000220, 53000000, 54000000, 55000000, 56000000,
+    57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 62000220, 62000240, 62000260, 62000280, 62000300, 62000320,
+    62000340, 63000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 10000000), (13000000, 11000000), (21000000, 6000000), (21000000, 22000000), (25000000, 7000000), (27000000, 4000220), (58000000, 17000000), (59000000, 44000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23890
+
+-- VD 211.22.1: RÈGLEMENT d'application de la loi du 20 juin 2006 sur l'accueil de jour des enfants
+namespace T24105
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000]
+def repealed : List Nat := []
+def refs : List Ref := [(28000000, 23000000), (37000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24105
+
+-- VD 211.23: LOI d'application dans le Canton de Vaud de la loi fédérale sur le partenariat
+namespace T24151
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24151
+
+-- VD 211.255: LOI d'application du droit fédéral de la protection de l'adulte et de l'enfant
+namespace T24298
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 11000220,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000]
+def repealed : List Nat := []
+def refs : List Ref := [(19000000, 27000000), (19000000, 38000000), (29000000, 9000000), (41000000, 11000000), (42000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24298
+
+-- VD 211.255.1: RÈGLEMENT concernant l'administration des mandats de protection
+namespace T22015
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22015
+
+-- VD 211.255.2: RÈGLEMENT sur la rémunération des curateurs
+namespace T21584
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21584
+
+-- VD 211.255.4: RÈGLEMENT sur le registre des mesures de protection
+namespace T18821
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18821
+
+-- VD 211.41: CODE rural et foncier
+namespace T19517
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 62000220, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000,
+    108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000,
+    120000000, 121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000,
+    132000000, 133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000,
+    144000000, 145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000,
+    156000000, 157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 40000000), (3000000, 41000000), (3000000, 57000000), (3000000, 59000000), (3000000, 61000000), (3000000, 63000000), (3000000, 64000000), (3000000, 71000000),
+    (4000000, 3000000), (5000000, 2000000), (9000000, 7000000), (9000000, 8000000), (12000000, 29000000), (16000000, 14000000), (16000000, 15000000), (17000000, 14000000),
+    (17000000, 15000000), (19000000, 4000000), (19000000, 5000000), (19000000, 14000000), (19000000, 15000000), (29000000, 24000000), (29000000, 26000000), (29000000, 43000000),
+    (30000000, 6000000), (30000000, 12000000), (32000000, 26000000), (33000000, 106000000), (34000000, 21000000), (39000000, 31000000), (39000000, 33000000), (39000000, 37000000),
+    (39000000, 38000000), (40000000, 32000000), (40000000, 34000000), (40000000, 36000000), (40000000, 39000000), (41000000, 57000000), (41000000, 64000000), (46000000, 37000000),
+    (46000000, 38000000), (53000000, 38000000), (53000000, 52000000), (53000000, 55000000), (56000000, 37000000), (56000000, 38000000), (56000000, 52000000), (56000000, 53000000),
+    (56000000, 55000000), (57000000, 37000000), (57000000, 38000000), (57000000, 52000000), (57000000, 53000000), (57000000, 54000000), (57000000, 56000000), (61000000, 50000000),
+    (61000000, 57000000), (61000000, 59000000), (66000000, 61000000), (66000000, 65000000), (67000000, 65000000), (67000000, 66000000), (77000000, 75000000), (77000000, 76000000),
+    (80000000, 78000000), (80000000, 79000000), (87000000, 86000000), (98000000, 21000000), (100000000, 21000000), (100000000, 34000000), (117000000, 142000000), (134000000, 68000000),
+    (136000000, 127000000), (142000000, 31000000), (144000000, 143000000), (160000000, 61000000), (160000000, 62000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19517
+
+-- VD 211.42: LOI d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural
+namespace T24195
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24195
+
+-- VD 211.42.1: RÈGLEMENT concernant l'exécution de la loi du 13 septembre 1993 d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural
+namespace T24194
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24194
+
+-- VD 211.45.1: RÈGLEMENT concernant l'engagement du bétail et la tenue des registres
+namespace T23582
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 12000240, 12000260, 13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23582
+
+-- VD 211.51: LOI d'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger
+namespace T19663
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19663
+
+-- VD 211.51.1: RÈGLEMENT d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger
+namespace T23718
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23718
+
+-- VD 211.61: LOI sur le registre foncier
+namespace T21073
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 30000000, 31000000, 32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21073
+
+-- VD 211.61.1: RÈGLEMENT fixant le tarif des émoluments du registre foncier
+namespace T23683
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23683
+
+-- VD 211.61.3: RÈGLEMENT sur la tenue informatique du registre foncier
+namespace T24224
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24224
+
+-- VD 211.65: LOI sur le cadastre géologique
+namespace T24186
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 5000000), (4000000, 2000000), (6000000, 4000000), (6000000, 5000000), (7000000, 4000000), (7000000, 6000000), (9000000, 10000000), (9000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24186
+
+-- VD 221.307: LOI sur les garanties en matière de baux à loyer
+namespace T22430
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22430
+
+-- VD 221.313: LOI d'application de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole
+namespace T22796
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 36000220, 37000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 4000000), (33000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22796
+
+-- VD 221.315: LOI sur l'utilisation d'une formule officielle au changement de locataire
+namespace T20176
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20176
+
+-- VD 221.317: LOI d'application de la loi fédérale du 23 juin 1995 sur les contrats-cadres de baux à loyer et leur déclaration de force obligatoire générale
+namespace T19386
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19386
+
+-- VD 221.41: LOI sur le registre du commerce
+namespace T22393
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22393
+
+-- VD 280.05: LOI d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite
+namespace T18396
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 39000220, 40000000, 41000000, 42000000, 42000220, 42000240, 42000260, 43000000, 44000000,
+    44000220, 44000240, 44000260, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000,
+    54000000, 54000220, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000,
+    65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000,
+    77000000, 78000000, 79000000, 80000000, 81000000]
+def repealed : List Nat := []
+def refs : List Ref := [(33000000, 20000000), (33000000, 21000000), (71000000, 43000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18396
+
+-- VD 280.05.2: RÈGLEMENT concernant les épreuves pour l'obtention du brevet de capacité de préposé aux poursuites et aux faillites
+namespace T21845
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000220, 10000000), (5000220, 12000000), (15000000, 6000000), (15000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21845
+
+-- VD 280.05.3: RÈGLEMENT concernant les autorités et organes extraordinaires chargés d'ordonner et d'exécuter un séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires
+namespace T19221
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19221
+
+-- VD 280.21: LOI concernant l'application dans le Canton de Vaud de la loi fédérale du 4 décembre 1947 réglant la poursuite pour dettes contre les communes et autres collectivités de droit public cantonal
+namespace T19398
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19398
+
+-- VD 280.231: DÉCRET donnant aux préposés aux poursuites et aux préposés aux faillites qualité pour dresser les actes de protêt des effets de change
+namespace T22208
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22208
+
+-- VD 311.15: LOI pénale vaudoise
+namespace T19239
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 23000101,
+    23000220, 23000240, 23000260, 23000280, 24000000, 25000000]
+def repealed : List Nat := []
+def refs : List Ref := [(23000101, 22000000), (23000101, 23000000), (23000280, 23000240), (23000280, 23000260)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19239
+
+-- VD 312.01: LOI d'introduction du Code de procédure pénale suisse
+namespace T21370
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 15000220, 15000240, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000,
+    22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21370
+
+-- VD 312.01.5: RÈGLEMENT du Tribunal des mesures de contrainte et d'application des peines
+namespace T24268
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24268
+
+-- VD 312.05: LOI d'introduction de la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs
+namespace T19784
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000]
+def repealed : List Nat := []
+def refs : List Ref := [(57000000, 58000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19784
+
+-- VD 312.05.5: RÈGLEMENT sur la médiation dans le cadre de la procédure pénale applicable aux mineurs
+namespace T24166
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 3000000), (14000000, 5000000), (14000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24166
+
+-- VD 312.07: LOI sur l'exécution de la détention avant jugement
+namespace T24138
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 6000240, 6000260, 6000280, 6000300, 6000320,
+    7000000, 8000000, 9000000, 10000000, 11000000, 12000000, 12000220, 12000240, 13000000, 14000000, 15000000, 16000000,
+    17000000, 17000220, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24138
+
+-- VD 312.11: LOI sur les contraventions
+namespace T23004
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    23000220, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 66000000, 67000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23004
+
+-- VD 312.15: LOI sur les amendes d'ordre communales
+namespace T32876
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 3000000), (2000000, 3000000), (7000000, 3000000), (12000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32876
+
+-- VD 312.25.1: RÈGLEMENT fixant les indemnités pour les prestations et expertises médico-légales requises par les autorités administratives
+namespace T19155
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19155
+
+-- VD 312.41: LOI d'application de la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions
+namespace T22535
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 16000220, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 5000000), (18000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22535
+
+-- VD 322.51.1: RÈGLEMENT sur l'attribution du pouvoir disciplinaire militaire
+namespace T22633
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22633
+
+-- VD 340.01: LOI sur l'exécution des condamnations pénales
+namespace T18439
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 4000240, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000,
+    10000000, 11000000, 12000000, 13000000, 14000000, 14000220, 14000240, 14000260, 14000280, 14000300, 15000000, 16000000,
+    17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 22000000, 23000000, 23000220, 23000240, 24000000, 25000000,
+    26000000, 27000000, 28000000, 28000220, 29000000, 30000000, 31000000, 32000000, 33000000, 33000220, 33000240, 33000260,
+    33000280, 33000300, 33000320, 33000340, 33000360, 34000000, 35000000, 36000000, 37000000, 38000000, 38000220, 39000000,
+    39000220, 40000000, 41000000, 91000000, 92000000, 92000220, 92000240, 92000260, 92000280, 92000300, 93000000, 94000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18439
+
+-- VD 340.01.1: RÈGLEMENT sur le statut des personnes condamnées exécutant une peine privative de liberté ou une mesure
+namespace T22894
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000,
+    133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000,
+    157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000, 167000000, 168000000,
+    169000000, 170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000, 179000000, 180000000,
+    181000000, 182000000, 183000000, 184000000, 185000000, 186000000, 187000000, 188000000, 189000000, 190000000, 191000000, 192000000,
+    193000000, 194000000, 195000000, 196000000, 197000000, 198000000, 199000000, 200000000, 201000000, 202000000, 203000000, 204000000,
+    205000000, 206000000, 207000000, 208000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 10000000), (9000000, 105000000), (37000000, 33000000), (37000000, 34000000), (43000000, 26000000), (52000000, 44000000), (71000000, 72000000), (84000000, 78000000),
+    (86000000, 78000000), (87000000, 78000000), (95000000, 85000000), (106000000, 9000000), (107000000, 9000000), (108000000, 105000000), (109000000, 91000000), (117000000, 3000000),
+    (170000000, 61000000), (171000000, 165000000), (193000000, 187000000), (194000000, 61000000), (201000000, 1000000), (201000000, 7000000), (201000000, 8000000), (201000000, 12000000),
+    (201000000, 13000000), (201000000, 15000000), (201000000, 29000000), (201000000, 37000000), (201000000, 44000000), (201000000, 50000000), (201000000, 75000000), (201000000, 92000000),
+    (201000000, 96000000), (201000000, 97000000), (202000000, 20000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22894
+
+-- VD 340.01.2: RÈGLEMENT sur la Commission interdisciplinaire consultative concernant les délinquants dangereux
+namespace T20089
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20089
+
+-- VD 340.01.4: RÈGLEMENT pour le Comité des visiteurs de prisons et des lieux de privation de liberté
+namespace T19292
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19292
+
+-- VD 340.01.8: RÈGLEMENT sur les tâches et compétences de l'autorité de probation
+namespace T18386
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000), (7000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18386
+
+-- VD 340.02.5: RÈGLEMENT sur le statut des personnes détenues placées en établissement de détention avant jugement
+namespace T24181
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 92000000), (10000000, 11000000), (31000000, 24000000), (32000000, 48000000), (39000000, 24000000), (47000000, 48000000), (49000000, 41000000), (49000000, 47000000),
+    (56000000, 55000000), (58000000, 55000000), (59000000, 55000000), (67000000, 65000000), (67000000, 66000000), (80000000, 77000000), (81000000, 63000000), (89000000, 4000000),
+    (110000000, 63000000), (110000000, 100000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24181
+
+-- VD 340.07.1: RÈGLEMENT sur le droit disciplinaire applicable aux personnes détenues avant jugement et condamnées
+namespace T24168
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 8000000), (5000000, 22000000), (5000000, 38000000), (5000000, 39000000), (5000000, 45000000), (7000000, 11000000), (7000000, 39000000), (7000000, 45000000),
+    (11000000, 2000000), (12000000, 3000000), (19000000, 40000000), (19000000, 42000000), (47000000, 22000000), (47000000, 38000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24168
+
+-- VD 340.07.2: RÈGLEMENT sur le droit disciplinaire applicable aux personnes mineures et aux jeunes adultes détenus provisoirement ou faisant l'objet d'une condamnation prononcée en vertu du droit pénal des mineurs et détenues dans l'Etablissement de détention concordataire du Canton de Vaud
+namespace T24320
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 23000000), (5000000, 40000000), (5000000, 41000000), (5000000, 45000000), (18000000, 21000000), (18000000, 22000000), (48000000, 30000000), (48000000, 47000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24320
+
+-- VD 340.07.3: RÈGLEMENT sur le statut des personnes détenues placées dans un établissement de détention pour mineurs
+namespace T24321
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 3000000), (2000000, 12000000), (2000000, 21000000), (2000000, 22000000), (2000000, 23000000), (33000000, 27000000), (53000000, 51000000), (53000000, 52000000),
+    (54000000, 51000000), (54000000, 52000000), (55000000, 51000000), (55000000, 52000000), (56000000, 51000000), (56000000, 52000000), (57000000, 51000000), (57000000, 52000000),
+    (73000000, 7000000), (77000000, 10000000), (78000000, 10000000), (79000000, 75000000), (80000000, 61000000), (85000000, 9000000), (88000000, 4000000), (93000000, 9000000),
+    (93000000, 16000000), (93000000, 18000000), (93000000, 29000000), (93000000, 40000000), (93000000, 46000000), (93000000, 49000000), (93000000, 53000000), (93000000, 61000000),
+    (93000000, 65000000), (93000000, 90000000), (98000000, 9000000), (98000000, 16000000), (98000000, 18000000), (98000000, 29000000), (98000000, 40000000), (98000000, 46000000),
+    (98000000, 49000000), (98000000, 53000000), (98000000, 60000000), (98000000, 65000000), (98000000, 90000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24321
+
+-- VD 340.11.1: RÈGLEMENT des Etablissements de la plaine de l'Orbe
+namespace T23300
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000,
+    133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000,
+    157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000, 167000000, 168000000,
+    169000000, 170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000, 179000000, 180000000,
+    181000000, 182000000, 183000000, 184000000, 185000000, 186000000, 187000000, 188000000, 189000000, 190000000, 191000000, 192000000,
+    193000000, 194000000, 195000000, 196000000, 197000000, 198000000, 199000000, 200000000, 201000000, 202000000, 203000000, 330000000,
+    331000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23300
+
+-- VD 340.11.2: RÈGLEMENT de la prison du Bois-Mermet à Lausanne
+namespace T20230
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000,
+    133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 256000000, 257000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20230
+
+-- VD 340.11.3: RÈGLEMENT des maisons d'arrêts et de détention préventive d'Echallens, Morges, Orbe, Vevey et des salles d'arrêts de Lausanne
+namespace T21244
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 204000000, 205000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21244
+
+-- VD 340.11.4: RÈGLEMENT sur le régime intérieur et le statut des personnes incarcérées dans la prison de La Tuilière
+namespace T22580
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 111000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22580
+
+-- VD 340.11.5: RÈGLEMENT sur l'organisation et le personnel de la prison de La Tuilière
+namespace T20521
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20521
+
+-- VD 340.11.6: RÈGLEMENT sur les agents de sécurité privée intervenant dans les établissements pénitentiaires
+namespace T34980
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34980
+
+-- VD 400.01: LOI scolaire
+namespace T20638
+open SwissLaw
+
+def arts : List Nat := [40000300, 41000000, 42000000, 43000000, 43000220, 43000240, 43000260, 44000000, 45000000, 46000000, 51000000, 52000000,
+    53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 62000220, 62000240,
+    72000000, 73000000, 74000000, 74000220, 74000240, 75000000, 75000220, 75000240, 75000260, 76000000, 76000220, 77000000,
+    78000000, 79000000, 79000220, 79000240, 80000000, 81000000, 82000000, 82000220, 83000000, 83000220, 83000260, 83000280,
+    83000300, 83000320, 83000340, 84000000, 85000000, 86000000, 87000000, 87000220, 88000000, 88000220, 89000000, 90000000,
+    91000000, 92000000, 93000000, 94000000, 95000000, 96000000, 97000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20638
+
+-- VD 400.01.1: RÈGLEMENT d'application de la loi scolaire du 12 juin 1984
+namespace T20211
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 8000220, 9000000, 9000220,
+    10000000, 11000000, 12000000, 12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000,
+    21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000,
+    33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000,
+    45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000,
+    57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 64000220, 65000000, 66000000, 66000220,
+    66000240, 67000000, 67000220, 67000240, 68000000, 68000220, 68000240, 68000260, 68000280, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 84000220, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 100000000, 101000000,
+    102000000, 103000000, 103000220, 104000000, 105000000, 106000000, 107000000, 108000000, 109000000, 109000220, 110000000, 111000000,
+    111000220, 111000240, 112000000, 113000000, 114000000, 115000000, 115000220, 116000000, 117000000, 117000220, 117000240, 117000260,
+    118000000, 119000000, 120000000, 121000000, 121000220, 121000240, 121000260, 121000280, 122000000, 123000000, 124000000, 125000000,
+    126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000, 133000000, 134000000, 135000000, 136000000, 137000000,
+    137000220, 137000240, 137000260, 137000280, 137000300, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000, 155000000, 156000000,
+    157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000, 167000000, 168000000,
+    169000000, 170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000, 179000000, 180000000,
+    181000000, 182000000, 183000000, 184000000, 185000000, 186000000, 187000000, 188000000, 189000000, 190000000, 191000000, 192000000,
+    193000000, 194000000, 195000000, 196000000, 197000000, 198000000, 199000000]
+def repealed : List Nat := []
+def refs : List Ref := [(115000000, 115000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20211
+
+-- VD 400.01.1.3: RÈGLEMENT concernant les indemnités pour frais de transport et de pension des élèves de la scolarité obligatoire
+namespace T19423
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 11000000), (19000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19423
+
+-- VD 400.01.1.4: RÈGLEMENT sur les transports scolaires
+namespace T24289
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24289
+
+-- VD 400.01.2: RÈGLEMENT sur la promotion de la santé et la prévention en milieu scolaire
+namespace T23101
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 6000000), (5000000, 9000000), (13000000, 12000000), (25000000, 30000000), (46000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23101
+
+-- VD 400.01.3: RÈGLEMENT sur les constructions scolaires primaires et secondaires
+namespace T18740
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 18000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18740
+
+-- VD 400.02: LOI sur l'enseignement obligatoire
+namespace T24290
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000,
+    133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 137000000), (29000000, 73000000), (32000000, 34000000), (32000000, 35000000), (35000000, 34000000), (38000000, 63000000), (83000000, 61000000), (83000000, 86000000),
+    (87000000, 104000000), (92000000, 94000000), (99000000, 108000000), (105000000, 99000000), (105000000, 101000000), (105000000, 102000000), (130000000, 131000000), (130000000, 134000000),
+    (130000000, 136000000), (134000000, 132000000), (135000000, 27000000), (140000000, 17000000), (148000000, 53000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24290
+
+-- VD 400.02.1: RÈGLEMENT d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire
+namespace T24291
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 54000220, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000,
+    108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24291
+
+-- VD 400.455: LOI sur l'enseignement privé
+namespace T19159
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19159
+
+-- VD 400.455.1: RÈGLEMENT d'application de la loi du 12 juin 1984 sur l'enseignement privé
+namespace T18437
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18437
+
+-- VD 400.941: DÉCRET d'application de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études
+namespace T34911
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000), (5000000, 2000000), (5000000, 3000000), (6000000, 2000000), (8000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34911
+
+-- VD 400.961: DÉCRET autorisant le Conseil d'Etat à adhérer à la convention entre le Canton de Fribourg et le Canton de Vaud concernant la collaboration scolaire intercantonale
+namespace T34218
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34218
+
+-- VD 400.97.3: RÈGLEMENT de la Commission de construction et du Comité de projet pour la réalisation de l'adaptation et l'extension du Gymnase intercantonal de la Broye (GYB)
+namespace T24381
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24381
+
+-- VD 405.31.2: RÈGLEMENT relatif aux congés sabbatiques du corps enseignant et à leur financement
+namespace T20897
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20897
+
+-- VD 412.11: LOI sur l'enseignement secondaire supérieur
+namespace T18455
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 14000220, 15000000, 16000000, 17000000, 17000220, 17000240, 17000260, 17000280, 17000300,
+    17000320, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000,
+    29000000, 29000220, 30000000, 31000000, 32000000, 32000220, 33000000, 33000220, 34000000, 34000220, 35000000, 35000220,
+    36000000, 36000220, 37000000, 38000000, 39000000, 39000220, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18455
+
+-- VD 412.11.1: RÈGLEMENT des gymnases
+namespace T18423
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000]
+def repealed : List Nat := []
+def refs : List Ref := [(69000000, 67000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18423
+
+-- VD 412.11.2.1: RÈGLEMENT du fonds des taxes d'inscription de l'Office de perfectionnement scolaire, de transition et d'insertion professionnelle
+namespace T18364
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18364
+
+-- VD 412.11.3: RÈGLEMENT des fonds des élèves des gymnases
+namespace T18932
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18932
+
+-- VD 412.11.4: RÈGLEMENT du fonds des taxes d'inscription des gymnases
+namespace T22084
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22084
+
+-- VD 412.12.1: RÈGLEMENT de l'École de maturité
+namespace T34004
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 14000000), (7000000, 15000000), (20000000, 19000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34004
+
+-- VD 413.01: LOI sur la formation professionnelle
+namespace T21987
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000,
+    133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000]
+def repealed : List Nat := []
+def refs : List Ref := [(90000000, 15000000), (90000000, 93000000), (99000000, 38000000), (99000000, 39000000), (102000000, 93000000), (119000000, 118000000), (137000000, 139000000), (142000000, 141000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21987
+
+-- VD 413.01.1: RÈGLEMENT d'application de la loi du 9 juin 2009 sur la formation professionnelle
+namespace T19342
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 122000220, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000,
+    132000000, 133000000, 134000000, 134000220, 135000000, 135000220, 136000000, 136000220, 136000240, 136000260, 136000280, 136000300,
+    136000320, 136000340, 136000360, 136000380, 136000400, 136000420, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000,
+    143000000, 144000000, 145000000, 146000000, 147000000, 148000000, 149000000, 150000000, 151000000, 152000000, 153000000, 154000000,
+    155000000, 156000000, 157000000, 158000000, 159000000, 160000000, 161000000, 162000000, 163000000, 164000000, 165000000, 166000000,
+    167000000, 168000000, 169000000, 170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000,
+    179000000, 180000000, 181000000, 182000000, 183000000, 184000000, 185000000, 186000000, 187000000, 188000000, 189000000, 190000000,
+    191000000, 192000000, 193000000, 194000000, 195000000, 196000000, 197000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 13000000), (94000000, 61000000), (94000000, 63000000), (189000000, 179000000), (195000000, 48000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19342
+
+-- VD 413.01.3: RÈGLEMENT sur la formation d'employé(e) en économie familiale
+namespace T20352
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 7000000), (5000000, 7000000), (5000000, 8000000), (12000000, 8000000), (12000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20352
+
+-- VD 413.03: LOI sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie
+namespace T21273
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21273
+
+-- VD 413.03.1: RÈGLEMENT d'application de la loi du 24 novembre 2003 sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (MEM)
+namespace T21156
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(21000000, 19000000), (21000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21156
+
+-- VD 413.04.1: RÈGLEMENT de l'École de commerce
+namespace T34005
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34005
+
+-- VD 413.05.1: RÈGLEMENT de l'École de culture générale
+namespace T34006
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 25000220, 25000240, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := [(20000000, 19000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34006
+
+-- VD 413.073.1: RÈGLEMENT instituant un fonds d'encouragement de l'Ecole supérieure de la santé (ESSanté)
+namespace T24348
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24348
+
+-- VD 413.074.1: RÈGLEMENT création d'un fonds "Joseph et Berthe Eschbach Autier" pour l'attribution de bourses non remboursable à des étudiants et apprentis destinées à l'apprentissage des langues
+namespace T34410
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34410
+
+-- VD 413.61: LOI sur l'orientation professionnelle
+namespace T21140
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 26000000), (11000000, 13000000), (20000000, 19000000), (23000000, 1000000), (23000000, 24000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21140
+
+-- VD 414.11: LOI sur l'Université de Lausanne
+namespace T19311
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 38000220, 38000240, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 47000220, 47000240, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000,
+    57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000,
+    69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 74000220, 75000000, 75000220, 76000000, 77000000, 78000000,
+    79000000, 80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000,
+    91000000, 92000000, 93000000]
+def repealed : List Nat := []
+def refs : List Ref := [(28000000, 21000000), (49000000, 14000000), (50000000, 53000000), (50000000, 58000000), (72000000, 68000000), (72000000, 70000000), (72000000, 71000000), (93000000, 24000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19311
+
+-- VD 414.11.1: RÈGLEMENT d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne
+namespace T18682
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 69000220, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 77000220, 78000000, 78000220, 79000000, 80000000, 81000000,
+    82000000, 82000220, 82000240, 82000260, 83000000, 83000220, 83000240, 84000000, 85000000, 86000000, 87000000, 88000000,
+    89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 99000000, 99000220,
+    100000000, 100000220, 101000000, 102000000, 103000000, 104000000, 104000220, 104000240, 105000000, 106000000, 107000000, 107000220,
+    108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000]
+def repealed : List Nat := []
+def refs : List Ref := [(17000000, 14000000), (17000000, 15000000), (47000000, 51000000), (47000000, 52000000), (65000000, 64000000), (104000240, 104000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18682
+
+-- VD 414.11.1.1: RÈGLEMENT sur les assistants à l'Université de Lausanne
+namespace T18983
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18983
+
+-- VD 414.11.1.2: RÈGLEMENT fixant la rémunération des assistants à l'Université de Lausanne
+namespace T20397
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20397
+
+-- VD 414.11.1.3: RÈGLEMENT sur les taxes d'immatriculation, d'inscription aux cours et aux examens perçues par l'Université de Lausanne
+namespace T24330
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000), (6000000, 1000000), (6000000, 5000000), (9000000, 3000000), (9000000, 4000000), (9000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24330
+
+-- VD 414.11.2: RÈGLEMENT sur la valorisation des résultats de recherche au sein de l'Université de Lausanne et des Hospices cantonaux
+namespace T20516
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 5000000), (7000000, 2000000), (9000000, 4000000), (10000000, 5000000), (10000000, 11000000), (11000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20516
+
+-- VD 414.11.3: RÈGLEMENT d'application des dispositions financières de la loi du 6 juillet 2004 sur l'Université de Lausanne
+namespace T18624
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 20000000), (11000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18624
+
+-- VD 414.11.4: RÈGLEMENT sur l'admission des candidats étrangers aux études de médecine à l'Université de Lausanne
+namespace T24262
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24262
+
+-- VD 414.11.5: RÈGLEMENT sur la construction, l'entretien et la gestion des immeubles et infrastructures mis à la disposition de l'Université de Lausanne
+namespace T24325
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 8000000), (5000000, 10000000), (10000000, 2000000), (15000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24325
+
+-- VD 414.11.6: RÈGLEMENT concernant le Fonds des acquisitions pour l'Université de Lausanne
+namespace T24356
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24356
+
+-- VD 414.115: DÉCRET relatif à la subvention à la Fondation Jean Monnet pour l'Europe
+namespace T24337
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 4000000), (3000000, 10000000), (15000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24337
+
+-- VD 415.01: LOI sur l'éducation physique et le sport
+namespace T20527
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := [(26000000, 25000000), (34000000, 39000000), (34000000, 43000000), (40000000, 41000000), (40000000, 42000000), (45000000, 1000000), (45000000, 8000000), (45000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20527
+
+-- VD 415.01.1: RÈGLEMENT d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport
+namespace T19896
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 61000220, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19896
+
+-- VD 416.11: LOI sur l'aide aux études et à la formation professionnelle
+namespace T23727
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 28000000), (18000000, 10000000), (18000000, 13000000), (18000000, 15000000), (18000000, 19000000), (19000000, 17000000), (29000000, 28000000), (33000000, 20000000),
+    (33000000, 34000000), (35000000, 41000000), (48000000, 13000000), (48000000, 15000000), (48000000, 17000000), (48000000, 19000000), (48000000, 24000000), (48000000, 26000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23727
+
+-- VD 416.11.1: RÈGLEMENT d'application de la loi du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle
+namespace T18960
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 55000220, 55000240, 55000260, 56000000, 57000000]
+def repealed : List Nat := []
+def refs : List Ref := [(21000000, 6000000), (21000000, 34000000), (24000000, 21000000), (24000000, 34000000), (25000000, 24000000), (25000000, 34000000), (29000000, 20000000), (29000000, 22000000),
+    (39000000, 38000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18960
+
+-- VD 417.31: LOI sur la pédagogie spécialisée
+namespace T20673
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 5000000), (3000000, 36000000), (3000000, 59000000), (10000000, 9000000), (11000000, 9000000), (13000000, 9000000), (14000000, 9000000), (15000000, 9000000),
+    (15000000, 24000000), (23000000, 9000000), (30000000, 28000000), (34000000, 9000000), (40000000, 32000000), (41000000, 45000000), (45000000, 9000000), (62000000, 61000000),
+    (66000000, 18000000), (66000000, 43000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20673
+
+-- VD 417.31.1: RÈGLEMENT d'application de la loi du 1er septembre 2015 sur la pédagogie spécialisée
+namespace T19360
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 17000000), (7000000, 15000000), (12000000, 13000000), (14000000, 9000000), (15000000, 25000000), (18000000, 29000000), (19000000, 32000000), (21000000, 33000000),
+    (27000000, 21000000), (27000000, 24000000), (27000000, 34000000), (34000000, 18000000), (35000000, 19000000), (35000000, 34000000), (38000000, 31000000), (38000000, 45000000),
+    (39000000, 6000000), (45000000, 21000000), (47000000, 22000000), (48000000, 6000000), (49000000, 52000000), (50000000, 52000000), (55000000, 49000000), (56000000, 56000000),
+    (62000000, 6000000), (62000000, 23000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19360
+
+-- VD 417.411: DÉCRET autorisant le Conseil d'Etat à adhérer, au nom de l'Etat de Vaud, à l'Association pour le Gymnase du soir
+namespace T23164
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23164
+
+-- VD 417.42.1: RÈGLEMENT relatif aux formations gymnasiales pour adultes
+namespace T34007
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 22000000, 23000000,
+    23000220, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    34000220, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 48000220, 49000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34007
+
+-- VD 419.01: LOI sur les hautes écoles vaudoises de type HES
+namespace T24307
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 37000220, 38000000, 38000220, 38000240, 39000000, 39000220, 40000000, 41000000, 42000000, 42000220, 43000000,
+    44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 51000220, 52000000, 53000000, 54000000,
+    55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000,
+    67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000,
+    79000000, 80000000, 81000000, 82000000, 83000000, 84000000, 85000000]
+def repealed : List Nat := []
+def refs : List Ref := [(29000000, 15000000), (48000000, 42000000), (51000000, 19000000), (71000000, 15000000), (84000000, 36000000), (84000000, 37000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24307
+
+-- VD 419.01.2: RÈGLEMENT d’application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES
+namespace T24315
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    36000220, 36000240, 37000000, 38000000, 39000000, 40000000, 41000000, 41000220, 42000000, 43000000, 43000220, 44000000,
+    44000220, 45000000, 46000000, 47000000, 48000000, 49000000, 49000220, 49000240, 49000260, 49000280, 50000000, 51000000,
+    52000000, 53000000, 53000220, 53000240, 54000000, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := [(24000000, 22000000), (39000000, 40000000), (44000000, 43000000), (49000240, 49000220), (53000240, 43000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24315
+
+-- VD 419.01.3: RÈGLEMENT sur la gestion financière et les normes comptables des hautes écoles cantonales de type HES
+namespace T24327
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24327
+
+-- VD 419.01.4: RÈGLEMENT sur la participation aux bénéfices générés par la valorisation des résultats de la recherche appliquée au sein des hautes écoles cantonales de type HES
+namespace T24329
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24329
+
+-- VD 419.01.5: RÈGLEMENT sur les assistants des hautes écoles cantonales vaudoises de type HES
+namespace T24316
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220, 23000000,
+    24000000, 25000000, 25000220, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 6000000), (8000000, 7000000), (16000000, 14000000), (22000000, 14000000), (22000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24316
+
+-- VD 419.01.6: RÈGLEMENT sur les cours préparatoires organisés par les hautes écoles vaudoises de type HES
+namespace T24317
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 66000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000), (12000000, 10000000), (13000000, 10000000), (17000000, 10000000), (24000000, 10000000), (26000000, 10000000), (33000000, 10000000), (37000000, 10000000),
+    (38000000, 10000000), (39000000, 10000000), (48000000, 10000000), (49000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24317
+
+-- VD 419.11: LOI sur la Haute école pédagogique
+namespace T24191
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 23000220,
+    23000240, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 30000000, 30000220, 30000240, 30000260,
+    30000280, 31000000, 31000220, 32000000, 32000220, 33000000, 34000000, 35000000, 35000220, 36000000, 36000220, 37000000,
+    38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 46000220, 47000000, 48000000,
+    48000220, 48000240, 48000260, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 54000220, 55000000, 55000220,
+    55000240, 56000000, 56000220, 57000000, 57000220, 58000000, 58000220, 59000000, 60000000, 61000000, 61000220, 61000240,
+    62000000, 63000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 13000000), (39000000, 61000220), (48000000, 7000000), (55000240, 55000220), (58000220, 57000220), (58000220, 58000000), (61000240, 59000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24191
+
+-- VD 419.11.1: RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique
+namespace T24217
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220, 10000240,
+    10000260, 10000280, 10000300, 11000000, 11000220, 11000240, 11000260, 11000280, 11000300, 12000000, 13000000, 14000000,
+    15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220, 22000240, 22000260, 22000280,
+    22000300, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 40000220, 41000000, 41000220, 42000000, 43000000,
+    44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000,
+    56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000,
+    68000000, 68000220, 69000000, 70000000, 70000220, 70000240, 71000000, 71000220, 72000000, 73000000, 74000000, 74000220,
+    75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000,
+    87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000]
+def repealed : List Nat := []
+def refs : List Ref := [(35000000, 34000000), (41000220, 61000220), (42000000, 48000000), (59000000, 53000000), (59000000, 58000000), (59000000, 61000000), (59000000, 71000220), (64000000, 60000000),
+    (70000220, 64000000), (70000240, 64000000), (71000000, 75000000)]
+theorem dangling_refs : dangling arts refs = [(41000220, 61000220)] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24217
+
+-- VD 419.11.2: RÈGLEMENT d'application des dispositions financières de la loi du 12 décembre 2007 sur la Haute école pédagogique
+namespace T24220
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 20000240, 20000260, 21000000,
+    22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24220
+
+-- VD 419.11.3: RÈGLEMENT sur les assistants à la Haute école pédagogique
+namespace T24242
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24242
+
+-- VD 419.11.4: RÈGLEMENT sur la participation aux bénéfices générés par la valorisation des résultats de la recherche appliquée au sein de la Haute école pédagogique
+namespace T24370
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24370
+
+-- VD 419.15.6: RÈGLEMENT sur le fonds pour le soutien des activités culturelles, sociales ou sportives de la Haute école pédagogique
+namespace T24222
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24222
+
+-- VD 420.25.1: RÈGLEMENT sur la gestion du domaine de l'enseignement et de la recherche en biologie et en médecine par l'Université de Lausanne, le Centre hospitalier universitaire vaudois et la Policlinique médicale universitaire
+namespace T21109
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 1000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21109
+
+-- VD 431.01: LOI sur la statistique cantonale
+namespace T19627
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 19000240, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 3000000), (2000000, 19000000), (2000000, 20000000), (2000000, 21000000), (2000000, 22000000), (10000000, 2000000), (10000000, 9000000), (11000000, 22000000),
+    (13000000, 2000000), (14000000, 2000000), (16000000, 2000000), (22000000, 19000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19627
+
+-- VD 431.01.1: RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale
+namespace T21895
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21895
+
+-- VD 431.01.2: RÈGLEMENT fixant les tarifs pour les prestations du Service cantonal de recherche et d'information statistiques (SCRIS)
+namespace T19295
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 3000000), (6000000, 4000000), (6000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19295
+
+-- VD 431.02: LOI d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes
+namespace T24237
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24237
+
+-- VD 431.02.1: RÈGLEMENT relatif à la loi du 2 février 2010 d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes
+namespace T24324
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24324
+
+-- VD 431.021: DÉCRET permettant le déploiement de la prestation de déménagement par voie électronique
+namespace T34036
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34036
+
+-- VD 432.11: LOI sur l'archivage
+namespace T24275
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 2000000), (3000000, 2000000), (8000000, 2000000), (9000000, 5000000), (11000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24275
+
+-- VD 432.11.1: RÈGLEMENT d'application de la loi du 14 juin 2011 sur l'archivage
+namespace T18716
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18716
+
+-- VD 433.11.1: RÈGLEMENT de la Bibliothèque cantonale et universitaire - Lausanne
+namespace T20100
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20100
+
+-- VD 433.11.3: RÈGLEMENT concernant le Fonds de la Bibliothèque cantonale et universitaire
+namespace T18565
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18565
+
+-- VD 433.11.4: RÈGLEMENT instituant un Fonds de coordination du réseau vaudois des bibliothèques affiliées au Réseau des bibliothèques romandes et tessinoises (RERO)
+namespace T19506
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000), (5000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19506
+
+-- VD 433.21.1: RÈGLEMENT concernant le Fonds Thérèse Frisch
+namespace T19304
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19304
+
+-- VD 433.31.1: RÈGLEMENT concernant le Fonds Pierre Christin
+namespace T21663
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21663
+
+-- VD 434.01.1: RÈGLEMENT d'application de la loi du 18 mars 2014 pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a)
+namespace T24365
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24365
+
+-- VD 434.02: LOI sur la fondation de droit public PLATEFORME 10
+namespace T32565
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 4000000), (6000000, 5000000), (12000000, 13000000), (12000000, 34000000), (22000000, 7000000), (30000000, 31000000), (30000000, 32000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32565
+
+-- VD 434.02.1: RÈGLEMENT d'application de la loi du 26 novembre 2019 sur la Fondation de droit public PLATEFORME 10
+namespace T32643
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 3000000), (14000000, 3000000), (26000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32643
+
+-- VD 434.02.2: RÈGLEMENT de rémunération et indemnisation des membres du Conseil de la fondation de droit public PLATEFORME 10
+namespace T33408
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 1000000), (5000000, 2000000), (5000000, 3000000), (5000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33408
+
+-- VD 434.11.1: RÈGLEMENT concernant le Fonds des musées cantonaux d'archéologie et des sciences naturelles
+namespace T22825
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22825
+
+-- VD 434.21.1: RÈGLEMENT du Château de Morges et ses musées
+namespace T18449
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 3000000), (7000000, 4000000), (7000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18449
+
+-- VD 442.11.1: RÈGLEMENT concernant le Fonds David
+namespace T19166
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19166
+
+-- VD 442.21.1: RÈGLEMENT concernant le Fonds des estampes du Professeur Decker
+namespace T18723
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18723
+
+-- VD 442.41.1: RÈGLEMENT relatif à l'Atelier vaudois du 700e, à la Cité internationale des arts, à Paris
+namespace T19613
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19613
+
+-- VD 443.11: LOI sur le cinéma, les vidéogrammes et les logiciels de loisirs
+namespace T21192
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21192
+
+-- VD 443.11.1: RÈGLEMENT d'application de la loi du 27 juin 2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs
+namespace T22649
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22649
+
+-- VD 444.01: LOI sur les écoles de musique
+namespace T24277
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 12000000), (6000000, 16000000), (7000000, 13000000), (7000000, 18000000), (9000000, 32000000), (12000000, 10000000), (14000000, 23000000), (15000000, 10000000),
+    (15000000, 24000000), (18000000, 24000000), (23000000, 13000000), (23000000, 22000000), (23000000, 24000000), (23000000, 33000000), (24000000, 13000000), (28000000, 29000000),
+    (31000000, 9000000), (33000000, 24000000), (36000000, 14000000), (37000000, 14000000), (37000000, 15000000), (39000000, 23000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24277
+
+-- VD 444.01.1: RÈGLEMENT d'application de la loi du 3 mai 2011 sur les écoles de musique
+namespace T24280
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24280
+
+-- VD 446.11: LOI sur la vie culturelle et la création artistique
+namespace T18390
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 5000000), (7000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18390
+
+-- VD 446.11.1: RÈGLEMENT concernant le Fonds cantonal des activités culturelles
+namespace T20114
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20114
+
+-- VD 446.11.2: RÈGLEMENT concernant le Fonds cantonal des arts de la scène
+namespace T18948
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18948
+
+-- VD 446.11.3: RÈGLEMENT concernant le Fonds cantonal de sensibilisation à la culture
+namespace T19508
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19508
+
+-- VD 446.11.4: RÈGLEMENT concernant l'aide à l'équipement de lieux culturels
+namespace T18540
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18540
+
+-- VD 446.11.5: RÈGLEMENT concernant l'intervention artistique sur les bâtiments de l'Etat
+namespace T24332
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000), (6000000, 7000000), (10000000, 2000000), (10000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24332
+
+-- VD 446.12: LOI sur le patrimoine mobilier et immatériel
+namespace T24334
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 47000220,
+    48000000, 49000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 29000000), (21000000, 11000000), (24000000, 13000000), (32000000, 30000000), (39000000, 40000000), (41000000, 23000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24334
+
+-- VD 446.12.1: RÈGLEMENT d'application de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel
+namespace T24333
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24333
+
+-- VD 446.15.1: RÈGLEMENT concernant le Fonds pour la promotion culturelle de la Cathédrale de Lausanne
+namespace T23068
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23068
+
+-- VD 449.11: LOI sur la presse
+namespace T23499
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000101, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 25000220, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000,
+    59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 31000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23499
+
+-- VD 449.12: DÉCRET instituant des mesures de soutien à la diversité des médias
+namespace T33483
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33483
+
+-- VD 449.12.1: RÈGLEMENT d'application du décret du 9 mars 2021 instituant des mesures de soutien à la diversité des médias
+namespace T34606
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34606
+
+-- VD 450.11: LOI sur la protection du patrimoine naturel et paysager
+namespace T23025
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 33000220, 33000240, 33000260,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000,
+    58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000,
+    70000000, 71000000, 72000000, 73000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 6000000), (15000000, 14000000), (15000000, 16000000), (15000000, 23000000), (26000000, 23000000), (26000000, 25000000), (29000000, 19000000), (29000000, 24000000),
+    (29000000, 27000000), (33000260, 56000000), (51000000, 48000000), (51000000, 50000000), (56000000, 43000000), (56000000, 45000000), (56000000, 51000000), (56000000, 53000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23025
+
+-- VD 450.11.1: RÈGLEMENT d'application de la loi du 30 août 2022 sur la protection du patrimoine naturel et paysager
+namespace T21132
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 64000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21132
+
+-- VD 451.15: LOI d'application sur les parcs d'importance nationale
+namespace T24209
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24209
+
+-- VD 451.16: LOI sur la protection du patrimoine culturel immobilier
+namespace T33933
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 9000000), (24000000, 16000000), (24000000, 17000000), (25000000, 3000000), (35000000, 9000000), (35000000, 11000000), (36000000, 26000000), (36000000, 30000000),
+    (47000000, 48000000), (47000000, 49000000), (48000000, 47000000), (49000000, 47000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33933
+
+-- VD 451.16.1: RÈGLEMENT sur la protection du patrimoine culturel immobilier
+namespace T33934
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33934
+
+-- VD 502.11: LOI sur les armes, les accessoires d'armes, les munitions et les substances explosibles
+namespace T18770
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18770
+
+-- VD 503.11.1: RÈGLEMENT sur les tirs
+namespace T18734
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000]
+def repealed : List Nat := []
+def refs : List Ref := [(25000000, 8000000), (25000000, 15000000), (25000000, 16000000), (25000000, 18000000), (25000000, 20000000), (25000000, 23000000), (25000000, 34000000), (25000000, 36000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18734
+
+-- VD 510.11: LOI sur la protection de la population
+namespace T22526
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 9000000), (7000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22526
+
+-- VD 510.21.1: RÈGLEMENT sur l'organisation et la coordination des secours en cas d'accident majeur ou de catastrophe
+namespace T21873
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21873
+
+-- VD 510.21.5: RÈGLEMENT sur le service sanitaire en cas de situation particulière, d'accident majeur ou de catastrophe
+namespace T24184
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 8000000), (14000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24184
+
+-- VD 510.62: LOI sur la géoinformation
+namespace T24299
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 7000000), (12000000, 7000000), (13000000, 7000000), (14000000, 7000000), (36000000, 30000000), (54000000, 45000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24299
+
+-- VD 510.62.1: RÈGLEMENT d'application de la loi du 8 mai 2012 sur la géoinformation
+namespace T24297
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 27000220, 27000240, 27000260, 27000280, 27000300, 27000320, 28000000, 29000000, 30000000,
+    31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000,
+    43000000, 43000220, 44000000, 45000000, 46000000, 47000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000), (40000000, 16000000), (40000000, 17000000), (40000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24297
+
+-- VD 520.11: LOI d'exécution de la législation fédérale sur la protection civile
+namespace T18666
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 13000220, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 20000000,
+    21000000, 22000000, 23000000, 24000000, 24000220, 24000240, 24000260, 24000280, 24000300, 24000320, 24000340, 24000360,
+    24000380, 24000400, 24000420, 24000440, 24000460, 24000480, 24000500, 24000520, 25000000, 26000000, 27000000, 28000000,
+    29000000, 30000000, 30000220, 30000240, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 7000000), (19000000, 19000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18666
+
+-- VD 520.11.1: RÈGLEMENT sur l'organisation et l'administration de la protection civile vaudoise
+namespace T19792
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 18000000), (14000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19792
+
+-- VD 520.21.1: RÈGLEMENT sur les ouvrages de protection
+namespace T18827
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18827
+
+-- VD 520.21.2: RÈGLEMENT sur les interventions et l'instruction de la protection civile vaudoise
+namespace T21653
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000]
+def repealed : List Nat := []
+def refs : List Ref := [(54000000, 53000000), (59000000, 58000000), (66000000, 54000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21653
+
+-- VD 524.11: LOI d'application de la loi fédérale du 6 octobre 1966 sur la protection des biens culturels en cas de conflit armé
+namespace T21904
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000000, 13000000), (23000000, 8000000), (23000000, 9000000), (23000000, 10000000), (23000000, 12000000), (24000000, 8000000), (24000000, 9000000), (24000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21904
+
+-- VD 610.11: LOI sur les finances
+namespace T19329
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 49000220, 50000000, 51000000, 52000000, 53000000, 54000000, 63000000, 64000000, 65000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19329
+
+-- VD 610.15: LOI sur les subventions
+namespace T18761
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 33000000), (19000000, 34000000), (29000000, 33000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18761
+
+-- VD 610.15.1: RÈGLEMENT d'application de la loi du 22 février 2005 sur les subventions
+namespace T24075
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24075
+
+-- VD 610.20: LOI sur les participations de l'Etat et des communes à des personnes morales
+namespace T18993
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 8000000), (7000000, 10000000), (23000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18993
+
+-- VD 610.31: LOI sur les receveurs
+namespace T24260
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 3000000), (6000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24260
+
+-- VD 612.50: LOI sur l'assainissement financier au sens de l'article 165 de la Constitution du Canton de Vaud du 14 avril 2003
+namespace T24241
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24241
+
+-- VD 614.05: LOI sur la Cour des comptes
+namespace T24149
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24149
+
+-- VD 614.05.1: RÈGLEMENT de la Cour des comptes
+namespace T24229
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24229
+
+-- VD 614.055: DÉCRET fixant le traitement des membres de la Cour des comptes
+namespace T24182
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24182
+
+-- VD 614.11: LOI sur le Contrôle cantonal des finances
+namespace T24301
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24301
+
+-- VD 614.11.1: RÈGLEMENT d'application de la loi du 12 mars 2013 sur le Contrôle cantonal des finances
+namespace T20795
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 6000000), (8000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20795
+
+-- VD 641.11.1: RÈGLEMENT sur l'imposition à la source
+namespace T18798
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 15000220, 15000240, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(25000000, 24000000), (25000000, 28000000), (27000000, 26000000), (28000000, 26000000), (29000000, 26000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18798
+
+-- VD 642.00.011024.1: LOI sur l'impôt 2025
+namespace T34912
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34912
+
+-- VD 642.00.011024.2: LOI sur l'impôt 2026
+namespace T35333
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35333
+
+-- VD 642.11: LOI sur les impôts directs cantonaux
+namespace T20913
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 20000240, 20000260,
+    20000280, 21000000, 21000220, 21000240, 21000260, 22000000, 23000000, 23000220, 24000000, 25000000, 26000000, 27000000,
+    28000000, 29000000, 30000000, 31000000, 31000220, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000,
+    39000000, 40000000, 41000000, 42000000, 42000220, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 48000220,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 57000220, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 94000220,
+    94000240, 95000000, 95000220, 95000240, 96000000, 97000000, 98000000, 98000220, 98000240, 99000000, 100000000, 101000000,
+    102000000, 103000000, 103000220, 104000000, 105000000, 106000000, 107000000, 108000000, 109000000, 110000000, 111000000, 112000000,
+    113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 118000220, 119000000, 120000000, 121000000, 122000000, 123000000,
+    124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000, 133000000, 134000000, 135000000,
+    136000000, 137000000, 137000220, 137000240, 137000260, 138000000, 139000000, 140000000, 141000000, 142000000, 143000000, 143000220,
+    144000000, 144000220, 145000000, 146000000, 146000220, 146000240, 147000000, 147000220, 148000000, 149000000, 150000000, 151000000,
+    152000000, 153000000, 154000000, 155000000, 156000000, 157000000, 158000000, 159000000, 159000220, 160000000, 161000000, 162000000,
+    163000000, 164000000, 165000000, 166000000, 167000000, 168000000, 169000000, 170000000, 171000000, 172000000, 173000000, 174000000,
+    175000000, 176000000, 176000220, 177000000, 178000000, 179000000, 180000000, 181000000, 182000000, 183000000, 184000000, 185000000,
+    186000000, 187000000, 188000000, 189000000, 190000000, 191000000, 192000000, 193000000, 194000000, 195000000, 196000000, 197000000,
+    198000000, 198000220, 199000000, 200000000, 201000000, 202000000, 203000000, 204000000, 205000000, 206000000, 207000000, 208000000,
+    209000000, 209000220, 210000000, 211000000, 212000000, 213000000, 214000000, 215000000, 216000000, 217000000, 217000220, 218000000,
+    219000000, 220000000, 221000000, 222000000, 223000000, 224000000, 225000000, 226000000, 227000000, 228000000, 229000000, 230000000,
+    231000000, 232000000, 233000000, 234000000, 235000000, 236000000, 237000000, 238000000, 239000000, 240000000, 241000000, 242000000,
+    243000000, 244000000, 245000000, 246000000, 247000000, 248000000, 248000220, 249000000, 250000000, 251000000, 252000000, 253000000,
+    254000000, 255000000, 256000000, 257000000, 258000000, 259000000, 260000000, 261000000, 262000000, 263000000, 264000000, 265000000,
+    266000000, 267000000, 268000000, 269000000, 270000000, 271000000, 272000000, 273000000, 274000000, 275000000, 275000220, 276000000,
+    277000000, 277000220, 277000240, 277000260, 277000280, 277000300, 277000320, 277000340, 277000360, 277000380, 277000420, 277000440,
+    277000460, 278000000, 279000000, 280000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 84000000), (20000000, 49000000), (20000280, 20000240), (21000260, 94000220), (21000260, 94000240), (23000220, 23000000), (23000220, 207000000), (27000000, 10000000),
+    (29000000, 30000000), (29000000, 37000000), (30000000, 37000000), (31000220, 95000220), (35000000, 6000000), (35000000, 76000000), (39000000, 9000000), (39000000, 10000000),
+    (39000000, 11000000), (42000000, 37000000), (42000000, 43000000), (42000000, 45000000), (42000220, 29000000), (42000220, 37000000), (42000220, 43000000), (42000220, 60000000),
+    (48000220, 37000000), (48000220, 49000000), (49000000, 14000000), (49000000, 20000000), (49000000, 37000000), (49000000, 43000000), (49000000, 47000000), (55000000, 21000260),
+    (57000220, 20000240), (60000000, 15000000), (60000000, 47000000), (60000000, 59000000), (63000000, 9000000), (67000000, 61000000), (67000000, 64000000), (68000000, 65000000),
+    (68000000, 67000000), (70000000, 65000000), (75000000, 23000000), (76000000, 79000000), (80000000, 10000000), (82000000, 8000000), (83000000, 49000000), (92000000, 123000000),
+    (95000240, 94000240), (95000240, 106000000), (95000240, 107000000), (98000220, 90000000), (123000000, 92000000), (126000000, 277000280), (130000000, 137000240), (138000000, 130000000),
+    (138000000, 131000000), (138000000, 132000000), (138000000, 133000000), (138000000, 137000240), (142000000, 49000000), (143000000, 49000000), (144000000, 130000000), (144000000, 131000000),
+    (144000000, 132000000), (144000000, 133000000), (144000000, 137000240), (144000220, 20000240), (144000220, 20000280), (145000000, 139000000), (145000000, 144000220), (147000000, 135000000),
+    (147000220, 146000220), (147000220, 168000000), (166000000, 163000000), (170000000, 208000000), (170000000, 254000000), (173000000, 8000000), (181000000, 163000000), (189000000, 17000000),
+    (189000000, 90000000), (189000000, 91000000), (189000000, 185000000), (190000000, 172000000), (190000000, 179000000), (193000000, 194000000), (195000000, 185000000), (195000000, 188000000),
+    (195000000, 191000000), (198000000, 61000000), (198000000, 62000000), (217000000, 222000000), (217000000, 223000000), (217000220, 218000000), (219000000, 220000000), (222000000, 218000000),
+    (222000000, 221000000), (223000000, 218000000), (223000000, 221000000), (223000000, 222000000), (224000000, 216000000), (224000000, 217000220), (224000000, 218000000), (224000000, 221000000),
+    (225000000, 216000000), (225000000, 217000220), (225000000, 221000000), (225000000, 226000000), (227000000, 226000000), (238000000, 170000000), (239000000, 185000000), (239000000, 188000000),
+    (239000000, 233000000), (244000000, 242000000), (247000000, 244000000), (248000000, 244000000), (255000000, 170000000), (256000000, 242000000), (256000000, 244000000), (257000000, 242000000),
+    (257000000, 244000000), (267000000, 23000000), (270000000, 99000000), (270000000, 107000000), (275000000, 203000000), (276000000, 273000000), (276000000, 274000000), (276000000, 275000000),
+    (276000000, 277000000), (277000260, 108000000), (277000340, 37000000), (277000340, 42000000), (277000340, 43000000), (277000340, 45000000), (277000380, 108000000), (277000380, 109000000),
+    (277000440, 37000000), (277000460, 10000000), (277000460, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20913
+
+-- VD 642.11.1: RÈGLEMENT relatif à l'imposition d'après la dépense prévue par l'article 15 de la loi du 4 juillet 2000 sur les impôts directs cantonaux
+namespace T21183
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21183
+
+-- VD 642.11.2: RÈGLEMENT sur la déduction des frais relatifs aux immeubles privés
+namespace T21209
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21209
+
+-- VD 642.11.3: RÈGLEMENT sur l'imposition de la famille
+namespace T18618
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18618
+
+-- VD 642.11.3.0: RÈGLEMENT remplaçant provisoirement le règlement du 11 décembre 2000 sur l'imposition de la famille
+namespace T24377
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24377
+
+-- VD 642.11.4: RÈGLEMENT sur la déduction en matière d'assurances et d'intérêts de capitaux d'épargne
+namespace T20705
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20705
+
+-- VD 642.11.5: RÈGLEMENT sur le passage de la taxation bisannuelle praenumerando à la taxation annuelle postnumerando des personnes morales
+namespace T23223
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23223
+
+-- VD 642.11.6: RÈGLEMENT concernant la perception des contributions
+namespace T23120
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 2000000), (6000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23120
+
+-- VD 642.11.7: RÈGLEMENT relatif à la perception échelonnée des impôts des personnes physiques
+namespace T19872
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 17000000), (21000000, 6000000), (23000000, 6000000), (26000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19872
+
+-- VD 642.11.8: RÈGLEMENT relatif à la perception échelonnée des impôts des personnes morales
+namespace T22464
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 14000220, 15000000, 16000000, 16000220, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22464
+
+-- VD 642.11.9.1: RÈGLEMENT sur la détermination de la valeur locative
+namespace T19035
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19035
+
+-- VD 642.11.9.5: RÈGLEMENT sur l'imposition complémentaire des immeubles appartenant aux sociétés et fondations
+namespace T19099
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19099
+
+-- VD 642.11.9.6: RÈGLEMENT relatif à la liquidation des sociétés immobilières
+namespace T20568
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20568
+
+-- VD 642.11.9.7: RÈGLEMENT sur le dépôt de la déclaration d'impôt des personnes physiques et des personnes morales, en particulier par voie électronique
+namespace T24276
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24276
+
+-- VD 642.11.9.8: RÈGLEMENT sur la transmission électronique de documents par l'autorité fiscale aux contribuables
+namespace T34516
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 1000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34516
+
+-- VD 642.12: LOI sur la réduction de l'impôt cantonal sur le revenu des personnes physiques
+namespace T34517
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34517
+
+-- VD 642.21: LOI sur l'estimation fiscale des immeubles
+namespace T21673
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(21000000, 12000000), (21000000, 13000000), (21000000, 15000000), (22000000, 11000000), (22000000, 19000000), (23000000, 20000000), (24000000, 12000000), (24000000, 13000000),
+    (24000000, 15000000), (24000000, 23000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21673
+
+-- VD 642.21.1: RÈGLEMENT sur l'estimation fiscale des immeubles
+namespace T21269
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 8000000), (15000000, 9000000), (21000000, 7000000), (21000000, 8000000), (21000000, 9000000), (22000000, 8000000), (22000000, 9000000), (22000000, 21000000),
+    (27000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21269
+
+-- VD 642.22.1: RÈGLEMENT sur l'estimation des titres non cotés et des titres non régulièrement cotés en bourse ou hors bourse pour l'impôt sur la fortune
+namespace T33723
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33723
+
+-- VD 648.11: LOI concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations
+namespace T20265
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 25000220, 26000000, 27000000, 28000000, 29000000, 29000220, 29000240, 30000000, 31000000, 32000000, 33000000,
+    33000220, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000,
+    45000000, 46000000, 47000000, 48000000, 48000220, 49000000, 49000220, 50000000, 51000000, 52000000, 53000000, 54000000,
+    55000000, 56000000, 57000000, 58000000, 58000220, 58000240, 59000000, 60000000, 61000000, 62000000, 62000220, 62000240,
+    63000000, 64000000, 65000000, 66000000, 67000000, 67000220, 67000240, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 79000220, 79000240, 79000260, 80000000, 81000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 62000000), (7000000, 15000000), (17000000, 11000000), (19000000, 32000000), (26000000, 9000000), (29000240, 29000220), (42000000, 41000000), (43000000, 18000000),
+    (43000000, 72000000), (45000000, 60000000), (67000240, 50000000), (67000240, 52000000), (67000240, 60000000), (67000240, 67000220), (70000000, 68000000), (71000000, 68000000),
+    (71000000, 70000000), (72000000, 68000000), (72000000, 70000000), (79000260, 18000000), (79000260, 40000000), (79000260, 43000000), (79000260, 60000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20265
+
+-- VD 648.21: LOI sur la dation en paiement d'impôts sur les successions et donations
+namespace T21436
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 11000000), (12000000, 11000000), (19000000, 18000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21436
+
+-- VD 648.21.1: RÈGLEMENT d'application de la loi du 27 septembre 2005 sur la dation en paiement d'impôts sur les successions et donations
+namespace T24236
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 1000000), (3000000, 7000000), (5000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24236
+
+-- VD 650.11: LOI sur les impôts communaux
+namespace T20541
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000101, 4000000, 4000220, 4000240, 4000260, 4000280, 4000300, 5000000, 6000000,
+    7000000, 8000000, 9000000, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000,
+    18000220, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000,
+    30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 36000220, 37000000, 38000000, 38000220, 39000000,
+    40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 47000220, 48000000, 49000000, 50000000,
+    51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 58000220, 59000000, 60000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 27000000), (4000000, 3000101), (9000000, 10000000), (9000000, 15000000), (14000000, 10000000), (14000000, 11000000), (17000000, 10000000), (17000000, 11000000),
+    (17000000, 13000000), (17000000, 15000000), (22000000, 5000000), (22000000, 6000000), (22000000, 9000000), (22000000, 14000000), (22000000, 15000000), (22000000, 17000000),
+    (22000000, 18000000), (23000000, 5000000), (28000000, 16000000), (28000000, 17000000), (28000000, 18000000), (29000000, 5000000), (35000000, 33000000), (35000000, 34000000),
+    (43000000, 45000000), (45000000, 5000000), (45000000, 44000000), (48000000, 34000000), (49000000, 48000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20541
+
+-- VD 652.11: LOI sur le droit de timbre
+namespace T21592
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21592
+
+-- VD 652.31.1: RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens
+namespace T19058
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19058
+
+-- VD 658.51: LOI d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir
+namespace T18498
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18498
+
+-- VD 670.911: DÉCRET sur la ratification par le Canton de Vaud de l'Accord du 11 avril 1983 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers
+namespace T20406
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20406
+
+-- VD 700.11: LOI sur l'aménagement du territoire et les constructions
+namespace T19170
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 73000220, 73000240, 74000000, 75000000, 76000000, 76000220, 77000000, 78000000, 79000000, 80000000, 81000000,
+    81000220, 82000000, 83000000, 84000000, 85000000, 85000220, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000,
+    92000000, 93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000,
+    103000220, 104000000, 104000220, 105000000, 106000000, 107000000, 107000220, 108000000, 109000000, 110000000, 111000000, 112000000,
+    113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000, 121000000, 122000000, 123000000, 124000000,
+    125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000, 132000000, 133000000, 134000000, 135000000, 136000000,
+    136000220, 136000240, 136000260, 136000280, 136000300, 137000000, 138000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 22000000), (11000000, 33000000), (11000000, 45000000), (41000000, 37000000), (41000000, 38000000), (42000000, 36000000), (42000000, 37000000), (48000000, 47000000),
+    (59000000, 58000000), (63000000, 60000000), (63000000, 62000000), (65000000, 64000000), (66000000, 35000000), (68000000, 64000000), (72000000, 71000000), (82000000, 80000000),
+    (85000220, 109000000), (96000000, 95000000), (103000000, 69000220), (104000220, 103000000), (109000000, 106000000), (110000000, 120000000), (110000000, 123000000), (113000000, 120000000),
+    (119000000, 108000000), (119000000, 110000000), (119000000, 113000000), (119000000, 116000000), (121000000, 120000000), (122000000, 109000000), (123000000, 114000000), (123000000, 116000000),
+    (124000000, 120000000), (133000000, 45000000), (134000000, 48000000), (134000000, 51000000), (134000000, 81000000), (134000000, 120000000), (135000000, 134000000), (136000000, 48000000),
+    (136000220, 109000000), (136000220, 114000000), (136000220, 120000000), (136000300, 71000000), (136000300, 72000000), (136000300, 73000000), (136000300, 73000220), (136000300, 73000240)]
+theorem dangling_refs : dangling arts refs = [(103000000, 69000220)] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19170
+
+-- VD 700.11.1: RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions
+namespace T19108
+open SwissLaw
+
+def arts : List Nat := [20000000, 21000000, 22000000, 23000000, 24000000, 24000220, 25000000, 26000000, 26000220, 26000240, 27000000, 28000000,
+    29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000,
+    40000220, 40000240, 40000260, 40000280, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 52000220, 52000240, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000,
+    59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 68000220, 68000240,
+    68000260, 69000000, 70000000, 70000220, 71000000, 72000000, 72000220, 72000240, 72000260, 72000280, 73000000, 73000220,
+    74000000, 74000220, 74000240, 74000260, 74000280, 74000300, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000,
+    81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 88000220, 88000240, 88000260, 89000000,
+    90000000, 91000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19108
+
+-- VD 700.11.2: RÈGLEMENT sur l'aménagement du territoire
+namespace T24371
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 43000220, 43000240, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 15000000), (9000000, 19000000), (9000000, 20000000), (9000000, 22000000), (9000000, 24000000), (9000000, 26000000), (22000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24371
+
+-- VD 701.412: DÉCRET portant adoption du Plan directeur cantonal
+namespace T19122
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19122
+
+-- VD 701.412.1: DÉCRET portant adoption de la première adaptation du Plan directeur cantonal
+namespace T24273
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24273
+
+-- VD 701.412.3: DÉCRET portant adoption de la troisième adaptation du Plan directeur cantonal
+namespace T24341
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24341
+
+-- VD 701.412.4: DÉCRET portant adoption de la quatrième adaptation du Plan directeur cantonal
+namespace T24361
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24361
+
+-- VD 701.43: LOI sur le plan de protection de Lavaux
+namespace T22303
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 4000240, 4000260, 4000280, 5000000, 5000220, 6000000, 7000000,
+    8000000, 9000000, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000,
+    20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000,
+    32000000, 33000000, 34000000, 34000220, 35000000, 36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 14000000), (4000260, 4000280)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22303
+
+-- VD 705.41: LOI sur la profession d'architecte
+namespace T22690
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 5000240, 5000260, 5000280, 5000300, 6000000, 7000000,
+    8000000, 9000000, 10000000, 10000220, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 16000220, 17000000,
+    18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 28000220,
+    29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(17000000, 5000280)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22690
+
+-- VD 710.01: LOI sur l'expropriation
+namespace T22481
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000, 108000000,
+    109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000, 119000000, 120000000,
+    121000000, 122000000, 123000000, 124000000, 124000220, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000, 131000000,
+    132000000, 133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 139000000, 140000000, 141000000, 142000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 88000000), (10000000, 92000000), (10000000, 95000000), (31000000, 29000000), (51000000, 50000000), (52000000, 31000000), (54000000, 52000000), (62000000, 50000000),
+    (74000000, 94000000), (76000000, 48000000), (79000000, 77000000), (80000000, 78000000), (82000000, 80000000), (91000000, 80000000), (93000000, 30000000), (95000000, 79000000),
+    (95000000, 86000000), (97000000, 20000000), (97000000, 21000000), (97000000, 23000000), (97000000, 33000000), (97000000, 78000000), (97000000, 98000000), (104000000, 102000000),
+    (108000000, 94000000), (108000000, 95000000), (120000000, 118000000), (121000000, 77000000), (121000000, 89000000), (128000000, 63000000), (128000000, 65000000), (133000000, 122000000),
+    (139000000, 31000000), (139000000, 36000000), (139000000, 138000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22481
+
+-- VD 721.01: LOI sur la police des eaux dépendant du domaine public
+namespace T19706
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 2000240, 2000260, 2000280, 2000300, 2000320, 2000340, 2000360, 3000000, 4000000,
+    5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000, 12000220, 12000240, 12000260, 12000280,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 30000220, 30000240, 30000260, 31000000, 32000000, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 43000101, 44000000,
+    45000000, 46000000, 47000000, 47000220, 47000240, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 53000220,
+    54000000, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000280, 12000000), (2000300, 12000000), (2000320, 2000220), (2000360, 30000000), (2000360, 31000000), (5000000, 12000000), (6000000, 30000000), (6000000, 31000000),
+    (18000000, 33000000), (21000000, 30000000), (21000000, 31000000), (26000000, 30000000), (26000000, 31000000), (36000000, 33000000), (37000000, 33000000), (37000000, 36000000),
+    (40000000, 35000000), (47000220, 30000000), (47000220, 31000000), (47000240, 30000000), (47000240, 31000000), (47000240, 33000000), (47000240, 34000000), (49000000, 30000000),
+    (49000000, 30000260), (49000000, 33000000), (49000000, 34000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19706
+
+-- VD 721.01.1: RÈGLEMENT sur la police des eaux dépendant du domaine public
+namespace T18791
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 15000220, 16000000, 16000220, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18791
+
+-- VD 721.03: LOI réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal
+namespace T18605
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18605
+
+-- VD 721.09: LOI sur le marchepied le long des lacs et sur les plans riverains
+namespace T19460
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    24000220, 25000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 1000000), (12000000, 1000000), (21000000, 6000000), (22000000, 1000000), (22000000, 9000000), (22000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19460
+
+-- VD 721.09.1: RÈGLEMENT d'application de la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans riverains
+namespace T19365
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 14000101, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000), (6000000, 2000000), (6000000, 3000000), (6000000, 4000000), (7000000, 2000000), (7000000, 3000000), (7000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19365
+
+-- VD 721.31: LOI sur la distribution de l'eau
+namespace T21914
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 7000240, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 18000000, 19000000, 19000220, 20000000,
+    20000220, 21000000, 21000220, 22000000, 23000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 2000000), (18000000, 19000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21914
+
+-- VD 721.31.1: RÈGLEMENT sur l'approbation des plans directeurs et des installations de distribution d'eau et sur l'approvisionnement en eau potable en temps de crise
+namespace T19156
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 5000000), (9000000, 6000000), (10000000, 5000000), (10000000, 9000000), (17000000, 2000000), (17000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19156
+
+-- VD 725.01: LOI sur les routes
+namespace T23631
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000]
+def repealed : List Nat := []
+def refs : List Ref := [(17000000, 10000000), (17000000, 13000000), (23000000, 6000000), (58000000, 56000000), (58000000, 57000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23631
+
+-- VD 725.01.1: RÈGLEMENT d'application de la loi du 10 décembre 1991 sur les routes
+namespace T19161
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19161
+
+-- VD 725.01.2: RÈGLEMENT sur la classification des routes cantonales
+namespace T20433
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20433
+
+-- VD 725.01.3: RÈGLEMENT sur la hiérarchie des routes cantonales
+namespace T19998
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19998
+
+-- VD 726.01: LOI sur les marchés publics
+namespace T21509
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21509
+
+-- VD 726.01.1: RÈGLEMENT d'application de la loi du 14 juin 2022 sur les marchés publics
+namespace T18506
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18506
+
+-- VD 730.01: LOI sur l'énergie
+namespace T23848
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 14000220, 14000240, 15000000, 16000000, 16000220, 16000240, 16000260, 16000280, 16000300, 16000320,
+    16000340, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000,
+    28000000, 28000220, 28000240, 28000260, 28000280, 28000300, 29000000, 30000000, 30000220, 30000240, 31000000, 32000000,
+    33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 39000220, 39000240, 40000000, 40000220, 40000240,
+    40000260, 40000280, 40000300, 40000320, 40000340, 40000360, 40000380, 40000400, 40000420, 40000440, 40000460, 41000000,
+    42000000, 42000220, 43000000]
+def repealed : List Nat := []
+def refs : List Ref := [(25000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23848
+
+-- VD 730.01.1: RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie
+namespace T18902
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 11000220,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 19000240, 19000260, 20000000,
+    21000000, 21000220, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 28000220, 28000240, 29000000,
+    29000220, 30000000, 31000000, 32000000, 33000000, 33000220, 34000000, 35000000, 35000220, 35000240, 35000260, 36000000,
+    37000000, 38000000, 39000000, 40000000, 40000220, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 46000220,
+    46000240, 47000000, 48000000, 48000220, 49000000, 49000220, 50000000, 50000220, 50000240, 50000260, 50000280, 50000300,
+    51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 57000220, 58000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000000, 19000260), (50000280, 50000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18902
+
+-- VD 730.01.4: RÈGLEMENT sur le certificat énergétique cantonal des bâtiments
+namespace T24354
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24354
+
+-- VD 730.01.5: RÈGLEMENT sur le Fonds pour l'énergie
+namespace T23954
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 14000220, 14000240, 14000260, 14000280, 14000300, 14000320, 14000340, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000300, 8000000), (14000300, 9000000), (14000300, 14000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23954
+
+-- VD 730.02: LOI sur les ressources naturelles du sous-sol
+namespace T24384
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 2000000), (3000000, 2000000), (8000000, 14000000), (8000000, 25000000), (15000000, 23000000), (17000000, 57000000), (18000000, 57000000), (18000000, 62000000),
+    (19000000, 2000000), (35000000, 55000000), (37000000, 55000000), (44000000, 2000000), (45000000, 2000000), (54000000, 55000000), (54000000, 56000000), (59000000, 57000000),
+    (67000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24384
+
+-- VD 730.02.1: RÈGLEMENT d'application de la loi du 11 décembre 2018 sur les ressources naturelles du sous-sol
+namespace T24395
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000), (11000000, 10000000), (13000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24395
+
+-- VD 730.05.1: RÈGLEMENT sur l'utilisation des pompes à chaleur
+namespace T19813
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19813
+
+-- VD 730.051: DÉCRET sur l'assainissement des chauffages et chauffe-eau électriques
+namespace T34933
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 10000000), (11000000, 10000000), (18000000, 4000000), (18000000, 10000000), (18000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34933
+
+-- VD 730.11: LOI sur le secteur électrique
+namespace T24223
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24223
+
+-- VD 730.11.1: RÈGLEMENT sur les zones de desserte et les concessions de distribution d'électricité
+namespace T24385
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 6000000), (2000000, 7000000), (2000000, 13000000), (2000000, 17000000), (2000000, 18000000), (7000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24385
+
+-- VD 730.115.5: RÈGLEMENT sur la Commission cantonale de surveillance du secteur électrique
+namespace T23964
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23964
+
+-- VD 730.115.6: RÈGLEMENT sur l'émolument cantonal lié à la distribution d'électricité
+namespace T23977
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23977
+
+-- VD 730.115.7: RÈGLEMENT sur l'indemnité communale liée à l'usage du sol pour la distribution d'électricité
+namespace T24164
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24164
+
+-- VD 730.40.5: RÈGLEMENT sur la procédure applicable aux conduites de gaz de 0 à 5 bar
+namespace T24367
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 4000000), (6000000, 4000000), (8000000, 6000000), (8000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24367
+
+-- VD 731.01: LOI sur l'utilisation des lacs et cours d'eau dépendant du domaine public
+namespace T20023
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 27000220, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 9000000), (11000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20023
+
+-- VD 731.01.1: RÈGLEMENT d'application de la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public et de la loi du 12 mai 1948 réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal
+namespace T18466
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000,
+    59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000,
+    71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000,
+    83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000,
+    95000000, 96000000, 97000000]
+def repealed : List Nat := []
+def refs : List Ref := [(42000000, 27000000), (43000000, 28000000), (63000000, 60000000), (81000000, 17000000), (81000000, 19000000), (84000000, 21000000), (84000000, 22000000), (89000000, 24000000),
+    (89000000, 28000000), (89000000, 31000000), (89000000, 33000000), (89000000, 35000000), (89000000, 37000000), (89000000, 40000000), (89000000, 42000000), (89000000, 43000000),
+    (89000000, 44000000), (89000000, 79000000), (89000000, 87000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18466
+
+-- VD 731.01.1.3: RÈGLEMENT sur la participation de l'Etat aux bénéfices des entreprises électriques sous forme d'un versement proportionnel à l'énergie électrique produite
+namespace T21601
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21601
+
+-- VD 732.11: LOI d'application de la loi fédérale sur la responsabilité civile en matière nucléaire du 18 mars 1983
+namespace T19918
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19918
+
+-- VD 740.21: LOI sur la mobilité et les transports publics
+namespace T22493
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 4000240, 4000260, 4000280, 4000300, 5000000, 6000000, 6000220,
+    7000000, 8000000, 9000000, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 16000220, 17000000,
+    18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000,
+    29000220, 29000240, 29000260, 29000340, 29000360, 30000000, 30000220, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 6000000), (14000000, 15000000), (16000000, 14000000), (16000000, 15000000), (19000000, 17000000), (19000000, 18000000), (29000260, 6000220), (29000260, 8000000),
+    (29000260, 9000000), (29000360, 6000220), (29000360, 9000000), (29000360, 10000000), (34000000, 14000000), (34000000, 15000000), (34000000, 18000000), (34000000, 20000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22493
+
+-- VD 740.21.1: RÈGLEMENT sur la répartition entre communes des contributions accordées aux transports publics
+namespace T19953
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19953
+
+-- VD 740.22.1: RÈGLEMENT sur les subventions d'investissement en faveur du transport ferroviaire de marchandises
+namespace T35409
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35409
+
+-- VD 740.24: RÈGLEMENT concernant l'interdiction de survol de périmètres déterminés par des aéronefs sans occupants de poids inférieur à 30kg
+namespace T24386
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24386
+
+-- VD 740.25: RÈGLEMENT sur le transport de personnes à titre professionnel
+namespace T24393
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24393
+
+-- VD 741.01: LOI sur la circulation routière
+namespace T20467
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 12000220, 12000240, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220,
+    21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 26000220, 27000000, 28000000, 28000220, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(25000000, 14000000), (25000000, 18000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20467
+
+-- VD 741.01.1: RÈGLEMENT d'application de la loi vaudoise sur la circulation routière
+namespace T19388
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19388
+
+-- VD 741.01.2: RÈGLEMENT sur la signalisation routière
+namespace T21189
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21189
+
+-- VD 741.11: LOI sur la taxe des véhicules automobiles et des bateaux
+namespace T21710
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21710
+
+-- VD 741.11.1: RÈGLEMENT d'application de la loi du 21 mars 2023 sur la taxe des véhicules automobiles et des bateaux
+namespace T19420
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19420
+
+-- VD 741.15.1: RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation
+namespace T19128
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 8000220, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19128
+
+-- VD 741.17.1: RÈGLEMENT pour la perception des redevances fédérales sur le trafic des poids lourds et l'utilisation des routes nationales
+namespace T20020
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20020
+
+-- VD 743.01.1: RÈGLEMENT fixant les émoluments concernant les installations de transport par câbles, skilifts et autres monte-pentes sans concession fédérale
+namespace T20769
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20769
+
+-- VD 743.05: LOI sur l'usage des véhicules à chenilles pendant l'hiver
+namespace T21068
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21068
+
+-- VD 747.051: DÉCRET accordant un crédit pour l'étude des plans d'extension du canal transhelvétique et créant un fonds pour l'acquisition des terrains
+namespace T21682
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21682
+
+-- VD 747.21: LOI concernant l'application, dans le Canton de Vaud, de la loi fédérale du 28 septembre 1923 sur le registre des bateaux
+namespace T20700
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20700
+
+-- VD 747.23.5: RÈGLEMENT concernant la navigation au moyen de planches tirées par des cerfs-volants (kitesurf)
+namespace T24167
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24167
+
+-- VD 800.01: LOI sur la santé publique
+namespace T20836
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 6000220, 7000000, 8000000, 9000000,
+    10000000, 11000000, 11000220, 12000000, 13000000, 13000220, 13000240, 13000260, 13000280, 13000300, 13000320, 13000340,
+    13000360, 14000000, 15000000, 15000220, 15000240, 15000260, 15000280, 15000300, 15000320, 15000340, 15000360, 16000000,
+    17000000, 17000220, 18000000, 18000220, 19000000, 20000000, 20000220, 21000000, 22000000, 23000000, 23000220, 23000240,
+    23000260, 23000280, 23000300, 24000000, 25000000, 25000220, 25000240, 25000260, 25000280, 26000000, 27000000, 27000220,
+    27000240, 27000260, 27000280, 28000000, 29000000, 29000220, 30000000, 31000000, 32000000, 32000220, 33000000, 33000220,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 40000220, 40000240, 40000260, 41000000, 42000000,
+    43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000,
+    55000000, 55000220, 55000240, 56000000, 56000220, 56000240, 56000260, 57000000, 58000000, 59000000, 60000000, 61000000,
+    62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 70000220, 70000240, 70000260,
+    70000280, 70000300, 70000320, 71000000, 71000220, 72000000, 72000220, 73000000, 73000220, 73000240, 74000000, 75000000,
+    75000220, 76000000, 76000220, 77000000, 78000000, 78000220, 79000000, 80000000, 80000220, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 91000220, 91000240, 92000000, 93000000,
+    94000000, 95000000, 96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000,
+    106000000, 107000000, 108000000, 109000000, 109000220, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000,
+    116000240, 117000000, 117000220, 118000000, 119000000, 120000000, 121000000, 122000000, 122000220, 122000240, 122000260, 122000280,
+    122000300, 122000320, 122000340, 122000360, 122000380, 122000400, 123000000, 123000220, 123000240, 124000000, 124000220, 124000240,
+    125000000, 125000220, 126000000, 127000000, 128000000, 129000000, 129000220, 130000000, 130000220, 130000240, 130000260, 131000000,
+    132000000, 133000000, 134000000, 135000000, 136000000, 137000000, 138000000, 138000220, 139000000, 140000000, 141000000, 142000000,
+    143000000, 143000220, 143000240, 143000260, 143000280, 143000300, 143000320, 143000340, 143000360, 143000380, 143000400, 144000000,
+    145000000, 146000000, 147000000, 148000000, 149000000, 149000220, 149000240, 150000000, 151000000, 151000220, 151000240, 151000260,
+    152000000, 153000000, 153000220, 154000000, 155000000, 155000220, 156000000, 157000000, 158000000, 159000000, 160000000, 161000000,
+    162000000, 163000000, 164000000, 165000000, 166000000, 166000220, 167000000, 168000000, 169000000, 169000220, 169000240, 169000260,
+    170000000, 171000000, 172000000, 173000000, 174000000, 175000000, 176000000, 177000000, 178000000, 179000000, 180000000, 181000000,
+    182000000, 183000000, 183000220, 184000000, 185000000, 186000000, 187000000, 188000000, 189000000, 190000000, 191000000, 191000220,
+    191000240, 192000000, 192000220, 193000000, 194000000, 194000220, 195000000, 196000000, 197000000, 198000000, 199000000, 199000220,
+    199000240, 200000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000260, 15000240), (15000260, 15000280), (17000000, 16000000), (25000220, 25000000), (26000000, 73000000), (30000000, 31000000), (70000220, 82000000), (70000220, 150000000),
+    (73000220, 191000000), (76000220, 76000000), (79000000, 184000000), (84000000, 184000000), (91000240, 91000220), (97000000, 76000000), (97000000, 96000000), (97000000, 144000000),
+    (97000000, 152000000), (99000000, 98000000), (105000000, 76000000), (105000000, 96000000), (105000000, 144000000), (105000000, 152000000), (109000000, 145000000), (109000000, 151000000),
+    (117000000, 169000000), (118000000, 85000000), (137000000, 197000000), (143000220, 74000000), (143000260, 82000000), (143000260, 150000000), (143000300, 87000000), (143000380, 127000000),
+    (143000400, 130000260), (151000220, 184000000), (152000000, 145000000), (152000000, 151000260), (155000000, 144000000), (155000000, 152000000), (189000000, 35000000), (191000220, 5000220),
+    (191000240, 191000000), (191000240, 191000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20836
+
+-- VD 800.01.5: RÈGLEMENT sur le fonds pour le développement de la prévention et de la promotion de la santé
+namespace T19809
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000), (6000000, 2000000), (6000000, 11000000), (7000000, 1000000), (7000000, 2000000), (7000000, 10000000), (8000000, 2000000), (8000000, 9000000),
+    (10000000, 2000000), (11000000, 2000000), (12000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19809
+
+-- VD 800.02: LOI sur l'interdiction de fumer dans les lieux publics
+namespace T24219
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24219
+
+-- VD 800.02.1: RÈGLEMENT d'application de la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics
+namespace T24221
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24221
+
+-- VD 800.031: DÉCRET instituant un programme cantonal de développement des soins palliatifs
+namespace T18350
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18350
+
+-- VD 800.032: DÉCRET sur la régulation des équipements médico-techniques lourds
+namespace T24339
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 9000000), (7000000, 3000000), (9000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24339
+
+-- VD 800.033: DÉCRET sur le développement d'outils et de processus favorisant la continuité et la coordination des soins
+namespace T24359
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220, 11000000,
+    12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24359
+
+-- VD 800.034: DÉCRET approuvant la Convention intercantonale en matière de santé numérique
+namespace T34608
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 2000000), (14000000, 2000000), (15000000, 2000000), (16000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34608
+
+-- VD 801.11: LOI sur l'Association vaudoise d'aide et de soins à domicile
+namespace T18592
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 20000240, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 15000000), (11000000, 2000000), (11000000, 23000000), (18000000, 23000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18592
+
+-- VD 801.11.1: RÈGLEMENT d'application de la loi du 6 octobre 2009 sur l'Association vaudoise d'aide et de soins à domicile
+namespace T22678
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22678
+
+-- VD 801.15.1: RÈGLEMENT sur les organisations d'aide et de soins à domicile
+namespace T19501
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19501
+
+-- VD 810.01: LOI sur la planification et le financement des établissements sanitaires d'intérêt public
+namespace T20738
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 3000220, 3000240, 4000000, 4000220, 4000240, 4000260, 4000280, 4000300,
+    4000320, 4000340, 4000360, 5000000, 6000000, 6000220, 6000240, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    23000220, 24000000, 25000000, 25000220, 25000240, 25000260, 25000280, 25000300, 26000000, 26000220, 26000240, 26000260,
+    26000280, 26000300, 26000320, 26000340, 26000360, 26000380, 26000400, 27000000, 28000000, 29000000, 29000240, 30000000,
+    31000000, 32000000, 32000220, 32000240, 32000260, 32000280, 32000300, 32000320, 33000000, 34000000, 35000000, 35000220,
+    35000240, 36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000340, 4000260), (4000340, 32000220), (26000380, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20738
+
+-- VD 810.01.3: RÈGLEMENT précisant les conditions à remplir par les établissements sanitaires privés pour être reconnus d'intérêt public au sens de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public
+namespace T24228
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 8000000, 9000000, 10000000, 11000000,
+    11000220, 11000240, 12000000, 13000000, 14000000, 15000000, 16000000, 16000220, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000220, 4000000), (11000220, 6000000), (17000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24228
+
+-- VD 810.01.5: RÈGLEMENT sur les investissements des établissements hospitaliers figurant sur la liste vaudoise
+namespace T20183
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20183
+
+-- VD 810.01.6: RÈGLEMENT sur les conditions de travail applicables au personnel exerçant dans des établissements sanitaires reconnus d'intérêt public
+namespace T24303
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000), (5000000, 1000000), (6000000, 1000000), (8000000, 1000000), (8000000, 3000000), (8000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24303
+
+-- VD 810.02: LOI sur les réseaux de soins
+namespace T24173
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 6000000), (12000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24173
+
+-- VD 810.03.1: RÈGLEMENT sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud
+namespace T22167
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    60000220, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 75000220, 75000240, 76000000, 77000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 17000000), (10000000, 18000000), (10000000, 20000000), (50000000, 44000000), (50000000, 48000000), (52000000, 43000000), (52000000, 47000000), (75000000, 43000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22167
+
+-- VD 810.04: LOI sur le financement résiduel des soins de longue durée en EMS
+namespace T24286
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24286
+
+-- VD 810.05.1: RÈGLEMENT fixant les normes relatives à la comptabilité, au système d'information, à la révision du reporting annuel et au système de contrôle interne des hôpitaux reconnus d'intérêt public
+namespace T18433
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 7000000), (11000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18433
+
+-- VD 810.11: LOI sur les Hospices cantonaux
+namespace T20061
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 3000260, 3000280, 3000300, 3000320, 3000340, 3000360, 3000380,
+    3000400, 3000420, 4000000, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 13000220, 13000240, 13000260, 13000280, 14000000, 14000220, 14000240, 14000260, 15000000, 16000000,
+    16000220, 16000240, 16000260, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 7000220), (3000340, 3000360), (14000260, 14000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20061
+
+-- VD 810.11.1: RÈGLEMENT d'application de la loi du 16 novembre 1993 sur les Hospices cantonaux
+namespace T19410
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 37000220, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 56000220, 57000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 8000000), (14000000, 39000000), (23000000, 21000000), (23000000, 24000000), (26000000, 9000000), (31000000, 28000000), (39000000, 38000000), (41000000, 40000000),
+    (45000000, 40000000), (46000000, 40000000), (56000220, 37000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19410
+
+-- VD 810.112: DÉCRET ratifiant la composition du Conseil stratégique du CHUV
+namespace T34545
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34545
+
+-- VD 810.131: DÉCRET ratifiant une convention entre la Confédération et l'Etat de Vaud relative à un échange de terrain et autorisant la poursuite des études pour la création d'une cité hospitalière et accordant un crédit en vue du financement de ces opérations
+namespace T19841
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19841
+
+-- VD 810.211: DÉCRET sur la Policlinique médicale universitaire et dispensaire central de Lausanne
+namespace T20410
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20410
+
+-- VD 810.211.1: RÈGLEMENT d'application du décret du 13 mai 1957 sur la Policlinique médicale universitaire et dispensaire central de Lausanne
+namespace T21765
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21765
+
+-- VD 810.251: DÉCRET ratifiant la convention du 5 janvier 1953 passée entre l'Etat de Vaud et l'Asile des aveugles
+namespace T22078
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22078
+
+-- VD 810.31.1: RÈGLEMENT fixant les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des établissements médico-sociaux, des lits de type C des hôpitaux et des centres de traitement et de réadaptation, reconnus d'intérêt public, ainsi que des homes non médicalisés
+namespace T18585
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18585
+
+-- VD 810.31.5: RÈGLEMENT sur la participation de l'Etat aux charges d'investissement immobilières ainsi que sur l'intégration des charges d'entretien et mobilières aux tarifs des établissements médico-sociaux reconnus d'intérêt public
+namespace T32877
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 4000000), (8000000, 14000000), (10000000, 13000000), (11000000, 10000000), (14000000, 9000000), (14000000, 19000000), (15000000, 7000000), (16000000, 18000000),
+    (17000000, 18000000), (19000000, 20000000), (23000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32877
+
+-- VD 810.311: DÉCRET autorisant l'accès de la Policlinique médicale universitaire et dispensaire central de Lausanne (Unisanté) au Registre cantonal des personnes dans le cadre de la gestion du Registre vaudois des tumeurs et des programmes vaudois de dépistage du cancer
+namespace T34216
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34216
+
+-- VD 810.321: DÉCRET instituant un établissement de charité publique destiné à recevoir des vieillards pauvres, infirmes ou dont la maladie est déclarée incurable (Asile Cottier-Boys)
+namespace T20775
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20775
+
+-- VD 810.321.1: RÈGLEMENT organisant l'Asile Cottier-Boys
+namespace T23677
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23677
+
+-- VD 810.322: DÉCRET instituant une «Fondation Major Davel»
+namespace T20236
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20236
+
+-- VD 810.322.1: RÈGLEMENT organisant l'Asile Cottier-Boys, section «Major Davel»
+namespace T18860
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18860
+
+-- VD 810.35.1: DÉCRET transférant l'entier du patrimoine de l'EMS Soerensen d'un fonds hors bilan de l'Etat dans la comptabilité du CHUV
+namespace T21063
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21063
+
+-- VD 810.41.1: RÈGLEMENT sur les centres de consultation en matière de grossesse
+namespace T18785
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18785
+
+-- VD 810.81.1: RÈGLEMENT sur les urgences préhospitalières et le transport des patients
+namespace T21286
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 9000000), (2000000, 10000000), (4000000, 6000000), (5000000, 15000000), (6000000, 2000000), (6000000, 9000000), (7000000, 3000000), (7000000, 4000000),
+    (7000000, 5000000), (10000000, 9000000), (15000000, 13000000), (17000000, 13000000), (30000000, 2000000), (31000000, 2000000), (45000000, 17000000), (45000000, 44000000),
+    (48000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21286
+
+-- VD 810.94.1: RÈGLEMENT d’application de la Convention intercantonale du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement
+namespace T24243
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000101, 8000000, 9000000, 10000000, 10000101,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000]
+def repealed : List Nat := []
+def refs : List Ref := [(23000000, 4000000), (23000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24243
+
+-- VD 811.01.1: RÈGLEMENT sur l'exercice des professions de la santé
+namespace T19904
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 49000220, 49000240, 49000260, 49000280, 49000300, 49000320, 49000340, 50000000, 51000000, 52000000,
+    53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000,
+    65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 73000220, 74000000, 75000000]
+def repealed : List Nat := []
+def refs : List Ref := [(20000000, 9000000), (37000000, 28000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19904
+
+-- VD 811.03.1: RÈGLEMENT sur le Bureau cantonal de la médiation et la Commission d'examen des plaintes des patients et des résidents
+namespace T22272
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 20000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22272
+
+-- VD 811.05.1: RÈGLEMENT instituant une commission spécialisée pour le classement des fonctions sanitaires
+namespace T22087
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22087
+
+-- VD 811.12.1: RÈGLEMENT sur le fonds du programme cantonal de lutte contre la pénurie de personnel dans le domaine de la santé et des soins infirmiers
+namespace T35104
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 1000000), (5000000, 8000000), (5000000, 11000000), (6000000, 1000000), (6000000, 7000000), (11000000, 1000000), (11000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35104
+
+-- VD 811.121: DÉCRET sur le Plan stratégique et les mesures du programme cantonal de lutte contre la pénurie de personnel dans le domaine de la santé et des soins infirmiers, InvestPro
+namespace T34833
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000), (8000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34833
+
+-- VD 811.13.1: RÈGLEMENT sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV
+namespace T21031
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 15000000), (24000000, 23000000), (25000000, 21000000), (25000000, 28000000), (31000000, 72000000), (33000000, 21000000), (34000000, 35000000), (34000000, 36000000),
+    (39000000, 40000000), (39000000, 49000000), (40000000, 41000000), (40000000, 51000000), (45000000, 47000000), (47000000, 41000000), (47000000, 51000000), (48000000, 14000000),
+    (49000000, 10000000), (49000000, 14000000), (49000000, 53000000), (52000000, 47000000), (55000000, 10000000), (56000000, 10000000), (57000000, 19000000), (57000000, 20000000),
+    (59000000, 16000000), (61000000, 41000000), (61000000, 45000000), (64000000, 25000000), (64000000, 55000000), (64000000, 63000000), (66000000, 28000000), (66000000, 64000000),
+    (72000000, 31000000), (72000000, 67000000), (78000000, 46000000), (78000000, 47000000), (78000000, 48000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21031
+
+-- VD 811.41.1: RÈGLEMENT sur les laboratoires d'analyses vétérinaires et sur les cliniques vétérinaires
+namespace T23603
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23603
+
+-- VD 812.05.1: RÈGLEMENT concernant les laboratoires d'analyses pour la médecine humaine
+namespace T18844
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 3000000), (2000000, 17000000), (2000000, 19000000), (11000000, 10000000), (18000000, 10000000), (18000000, 11000000), (18000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18844
+
+-- VD 812.07.1: RÈGLEMENT sur la remise des médicaments vétérinaires
+namespace T19695
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 5000000), (8000000, 4000000), (12000000, 7000000), (15000000, 12000000), (23000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19695
+
+-- VD 813.11.1: RÈGLEMENT d'application de la loi fédérale du 15 décembre 2000 sur les produits chimiques
+namespace T21982
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21982
+
+-- VD 813.12: DÉCRET chargeant le Conseil d'Etat d'élaborer et de mettre en oeuvre un plan d'action visant à réduire l'utilisation du glyphosate
+namespace T24391
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24391
+
+-- VD 814.01.1: RÈGLEMENT d'application de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement
+namespace T19934
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19934
+
+-- VD 814.01.1.1: RÈGLEMENT sur le contrôle obligatoire des installations de distribution de carburant
+namespace T21028
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21028
+
+-- VD 814.03.1: RÈGLEMENT d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement
+namespace T22458
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 3000000), (2000000, 4000000), (11000000, 12000000), (14000000, 12000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22458
+
+-- VD 814.05.1: RÈGLEMENT sur le contrôle obligatoire des installations de chauffage à combustion
+namespace T22454
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 7000240, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 15000000), (6000000, 15000000), (17000220, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22454
+
+-- VD 814.11: LOI sur la gestion des déchets
+namespace T22411
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 30000220, 31000000, 31000220, 31000240, 32000000, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 39000220, 39000240, 40000000, 41000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 15000000), (12000000, 15000000), (15000000, 14000000), (16000000, 18000000), (26000000, 25000000), (28000000, 24000000), (38000000, 37000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22411
+
+-- VD 814.11.1: RÈGLEMENT d'application de la loi du 5 septembre 2006 sur la gestion des déchets
+namespace T19141
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19141
+
+-- VD 814.31: LOI sur la protection des eaux contre la pollution
+namespace T21716
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 40000220, 41000000, 41000220, 41000240, 41000260, 42000000, 43000000,
+    44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000,
+    56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 62000220, 63000000, 64000000, 65000000, 66000000,
+    67000000, 68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 77000220,
+    78000000, 79000000, 80000000, 188000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21716
+
+-- VD 814.31.1: RÈGLEMENT d'application de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution
+namespace T20817
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000101, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000,
+    55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20817
+
+-- VD 814.31.1.2: RÈGLEMENT sur l'entretien des installations particulières d'épuration des eaux usées ménagères et des installations de prétraitement industrielles
+namespace T19198
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 5000000), (6000000, 2000000), (6000000, 10000000), (15000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19198
+
+-- VD 814.31.4: RÈGLEMENT en matière d'organisation et de gestion en cas d'évènements ABC
+namespace T21953
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21953
+
+-- VD 814.31.5: RÈGLEMENT sur les subventions en matière de lutte contre les micropolluants
+namespace T24352
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24352
+
+-- VD 814.315: DÉCRET sur la protection des eaux contre la pollution et modifiant l'article 59, alinéa 2, de la loi du 17 septembre 1974
+namespace T18802
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18802
+
+-- VD 814.68: LOI sur l'assainissement des sites pollués
+namespace T24003
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 18000220, 18000240, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 27000220, 27000240, 27000260, 27000280, 28000000, 29000000, 30000000,
+    31000000, 32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000), (12000000, 11000000), (14000000, 11000000), (17000000, 10000000), (17000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24003
+
+-- VD 817.01: LOI relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels
+namespace T20047
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20047
+
+-- VD 817.11.1: RÈGLEMENT fixant les émoluments perçus par les organes de contrôle des denrées alimentaires
+namespace T18767
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18767
+
+-- VD 817.21.1: RÈGLEMENT sur l'abattage d'animaux et le contrôle des viandes
+namespace T23111
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23111
+
+-- VD 817.31.1: RÈGLEMENT sur le commerce et le contrôle des champignons
+namespace T18926
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 3000000), (6000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18926
+
+-- VD 818.155.1: RÈGLEMENT sur la lutte contre la tuberculose dans le Canton de Vaud
+namespace T22875
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22875
+
+-- VD 818.21.1: RÈGLEMENT sur la lutte contre l'alcoolisme
+namespace T21839
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21839
+
+-- VD 818.21.2: RÈGLEMENT sur le fonds pour la prévention et la lutte contre les addictions et le fonds de la dîme de l'alcool
+namespace T18754
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 1000000), (7000000, 2000000), (7000000, 12000000), (9000000, 2000000), (9000000, 10000000), (11000000, 2000000), (13000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18754
+
+-- VD 818.21.4: RÈGLEMENT sur le Groupe d'experts en matière d'addictions
+namespace T24212
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24212
+
+-- VD 818.21.5: RÈGLEMENT sur la Commission de promotion de la santé et de lutte contre les addictions
+namespace T24213
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 5000000), (7000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24213
+
+-- VD 818.211: DÉCRET sur les essais pilotes de remise contrôlée de cannabis au sens de l'article 8a de la loi fédérale sur les stupéfiants et les substances psychotropes (LStup)
+namespace T34609
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34609
+
+-- VD 818.31.1: RÈGLEMENT sur le contrôle de la qualité hygiénique de l'eau des plages
+namespace T21525
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21525
+
+-- VD 818.41.1: RÈGLEMENT sur les décès, les sépultures et les pompes funèbres
+namespace T20169
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 9000000), (11000000, 3000000), (11000000, 7000000), (11000000, 9000000), (12000000, 3000000), (12000000, 7000000), (12000000, 9000000), (18000000, 14000000),
+    (19000000, 15000000), (19000000, 16000000), (19000000, 17000000), (26000000, 7000000), (26000000, 9000000), (27000000, 37000000), (29000000, 49000000), (29000000, 50000000),
+    (45000000, 58000000), (53000000, 63000000), (63000000, 71000000), (71000000, 10000000), (71000000, 70000000), (71000000, 73000000), (72000000, 70000000), (74000000, 71000000),
+    (79000000, 51000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20169
+
+-- VD 818.51: LOI sur le subventionnement d'usines de destruction de cadavres d'animaux et déchets carnés
+namespace T18413
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18413
+
+-- VD 818.55.1: RÈGLEMENT fixant le tarif des indemnités dues pour l'équarrissage des animaux, l'enfouissement et la destruction des déchets carnés
+namespace T19991
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19991
+
+-- VD 819.31.1: RÈGLEMENT de prévention des accidents dus aux chantiers
+namespace T21862
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21862
+
+-- VD 821.01: LOI sur la prévention et le règlement des conflits collectifs
+namespace T23743
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(34000000, 5000000), (35000000, 32000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23743
+
+-- VD 821.01.1: RÈGLEMENT d'application de la loi du 28 octobre 2003 sur la prévention et le règlement des conflits collectifs
+namespace T20594
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20594
+
+-- VD 822.01.1: RÈGLEMENT sur le logement du personnel par les employeurs
+namespace T23694
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23694
+
+-- VD 822.05.1: RÈGLEMENT concernant la construction, l'aménagement et l'exploitation des baraques de chantiers
+namespace T18512
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18512
+
+-- VD 822.11: LOI sur l'emploi
+namespace T20296
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 19000240, 19000260, 19000280,
+    19000300, 19000320, 19000340, 19000360, 19000380, 19000400, 19000420, 19000440, 19000460, 19000480, 19000500, 19000520,
+    19000540, 19000560, 19000580, 20000000, 21000000, 22000000, 23000000, 23000220, 23000240, 23000260, 24000000, 25000000,
+    26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000,
+    38000000, 39000000, 39000220, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 83000220,
+    84000000, 85000000, 86000000, 87000000, 88000000]
+def repealed : List Nat := []
+def refs : List Ref := [(19000480, 19000540), (19000480, 19000560), (23000260, 23000240)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20296
+
+-- VD 822.11.1: RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi
+namespace T19551
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 5000240, 5000260, 6000000, 6000220, 6000240, 6000260,
+    6000280, 6000300, 6000320, 6000340, 6000360, 6000380, 7000000, 8000000, 9000000, 10000000, 10000220, 10000240,
+    10000260, 10000280, 10000300, 10000320, 10000340, 10000360, 10000380, 10000400, 10000420, 10000440, 10000460, 11000000,
+    12000000, 12000220, 12000240, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000,
+    22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 28000220, 28000240, 29000000, 30000000, 31000000,
+    32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000,
+    44000000, 45000000, 46000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000240, 6000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19551
+
+-- VD 823.11: LOI sur la constitution de réserves de crise par l'économie privée
+namespace T22785
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22785
+
+-- VD 823.15: LOI sur la constitution de réserves de crise bénéficiant d'allégements fiscaux
+namespace T19033
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := [(8000000, 7000000), (12000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19033
+
+-- VD 831.01: LOI instituant l'office de l'assurance-invalidité pour le Canton de Vaud
+namespace T18341
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18341
+
+-- VD 831.01.1: RÈGLEMENT d'application de la loi du 14 septembre 1993 instituant l'office de l'assurance-invalidité pour le Canton de Vaud
+namespace T20666
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20666
+
+-- VD 831.11: LOI sur l'organisation de la Caisse cantonale de compensation
+namespace T23147
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23147
+
+-- VD 831.11.1: RÈGLEMENT d'application de la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation
+namespace T18431
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18431
+
+-- VD 831.15.1: RÈGLEMENT sur les agences d'assurances sociales
+namespace T18748
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 30000000, 31000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 5000000), (8000000, 5000000), (20000000, 18000000), (21000000, 12000000), (24000000, 6000000), (24000000, 7000000), (27000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18748
+
+-- VD 831.21: LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
+namespace T18532
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 9000240,
+    10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18532
+
+-- VD 831.21.1: RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité et sur le remboursement des frais de maladie et d'invalidité en matière de prestations complémentaires
+namespace T21494
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21494
+
+-- VD 831.41: LOI sur les Retraites Populaires
+namespace T23231
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 11000220,
+    11000240, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23231
+
+-- VD 831.41.2: RÈGLEMENT d'organisation des Retraites Populaires
+namespace T18366
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18366
+
+-- VD 831.451: DÉCRET reconnaissant comme institution de prévoyance de droit public la Caisse intercommunale de pensions (CIP)
+namespace T20155
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 6000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20155
+
+-- VD 831.471: DÉCRET accordant la personnalité morale à la Caisse de pensions du personnel communal de Lausanne
+namespace T19394
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19394
+
+-- VD 832.01: LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie
+namespace T23389
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 4000220, 5000000, 6000000, 6000220, 6000240, 7000000, 8000000,
+    9000000, 10000000, 11000000, 12000000, 13000000, 14000000, 14000220, 14000240, 15000000, 16000000, 17000000, 17000220,
+    17000240, 17000260, 18000000, 18000220, 19000000, 20000000, 21000000, 21000220, 21000240, 22000000, 23000000, 23000220,
+    23000240, 23000260, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 32000000,
+    32000220, 32000240, 33000000, 34000000, 35000000]
+def repealed : List Nat := []
+def refs : List Ref := [(17000000, 11000000), (17000000, 12000000), (17000240, 11000000), (17000240, 13000000), (17000240, 17000220), (17000240, 18000220), (17000260, 11000000), (17000260, 12000000),
+    (17000260, 13000000), (19000000, 17000000), (19000000, 18000220), (35000000, 34000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23389
+
+-- VD 832.01.1: RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie
+namespace T19046
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 15000220, 15000240, 15000260, 15000280, 15000300, 16000000, 16000220, 17000000, 18000000,
+    19000000, 20000000, 21000000, 22000000, 23000000, 23000220, 24000000, 24000220, 25000000, 25000220, 26000000, 27000000,
+    28000000, 29000000, 30000000, 31000000, 32000000, 32000220, 32000240, 32000260, 32000280, 32000300, 33000000, 33000220,
+    33000240, 34000000, 35000000]
+def repealed : List Nat := []
+def refs : List Ref := [(15000260, 15000240), (33000240, 25000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19046
+
+-- VD 832.071: DÉCRET relatif à l'application dans le Canton de Vaud de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie
+namespace T18661
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18661
+
+-- VD 832.81.1: RÈGLEMENT d'introduction de la loi fédérale du 20 mars 1981 sur l'assurance-accidents
+namespace T22518
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22518
+
+-- VD 836.01: LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille
+namespace T20447
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 7000220, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220,
+    22000000, 23000000, 23000220, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 29000240, 30000000,
+    31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 41000220,
+    41000240, 41000260, 42000000, 43000000, 44000000, 45000000, 46000000, 46000220, 47000000, 48000000, 49000000, 50000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000), (10000000, 3000000), (25000000, 16000000), (29000220, 25000000), (46000220, 46000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20447
+
+-- VD 836.01.1: RÈGLEMENT concernant la loi d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille
+namespace T21967
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 18000000, 19000000, 20000000, 21000000, 21000220,
+    22000000, 23000000, 24000000, 25000000, 25000220, 25000240, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000,
+    32000000, 32000220, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(29000000, 25000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21967
+
+-- VD 836.11: LOI réglant le paiement des allocations familiales et encourageant d'autres mesures de prévoyance sociale dans l'agriculture et la viticulture (Charte sociale agricole)
+namespace T20261
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 12000240, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 16000000), (4000000, 12000220), (5000000, 8000000), (5000000, 9000000), (5000000, 13000000), (17000000, 4000000), (17000000, 12000220), (17000000, 19000000),
+    (17000000, 20000000), (28000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20261
+
+-- VD 836.15.1: RÈGLEMENT concernant les tâches supplémentaires de la Caisse cantonale AVS, relatives à la Caisse générale d'allocations familiales en faveur des employés, ouvriers et fonctionnaires et à la Fédération rurale vaudoise de mutualité et d'assurances sociales, ainsi qu'au régime fédéral des allocations familiales aux travailleurs agricoles et aux petits paysans
+namespace T19377
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19377
+
+-- VD 840.11: LOI sur le logement
+namespace T23610
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 30000000, 31000000, 32000000, 32000220,
+    33000000, 33000220, 34000000, 35000000, 36000000, 37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 13000000), (14000000, 23000000), (15000000, 13000000), (31000000, 27000000), (31000000, 28000000), (31000000, 29000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23610
+
+-- VD 840.11.1: RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975
+namespace T19647
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(24000000, 19000000), (24000000, 20000000), (32000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19647
+
+-- VD 840.11.2: RÈGLEMENT sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics
+namespace T18551
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 12000000), (28000000, 21000000), (36000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18551
+
+-- VD 840.11.2.5: RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés
+namespace T24152
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 13000000), (24000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24152
+
+-- VD 840.11.3: RÈGLEMENT sur l'aide individuelle au logement
+namespace T19826
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 3000000), (15000000, 3000000), (18000000, 19000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19826
+
+-- VD 840.11.5: RÈGLEMENT sur les prêts et les cautionnements pour les logements
+namespace T20659
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20659
+
+-- VD 840.11.6: RÈGLEMENT sur l'aide financière accordée à la Coopérative vaudoise de cautionnement hypothécaire favorisant l'accession à la propriété du logement
+namespace T24185
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24185
+
+-- VD 840.15: LOI sur la préservation et la promotion du parc locatif
+namespace T18711
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 14000000), (2000000, 21000000), (8000000, 6000000), (8000000, 7000000), (9000000, 8000000), (11000000, 6000000), (11000000, 14000000), (14000000, 2000000),
+    (15000000, 2000000), (15000000, 14000000), (16000000, 13000000), (17000000, 14000000), (19000000, 4000000), (21000000, 2000000), (22000000, 20000000), (32000000, 31000000),
+    (33000000, 32000000), (34000000, 31000000), (34000000, 32000000), (34000000, 33000000), (34000000, 35000000), (36000000, 32000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18711
+
+-- VD 840.15.1: RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif
+namespace T20109
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 34000240, 34000260,
+    34000280, 34000300, 34000320, 34000340, 34000360, 35000000]
+def repealed : List Nat := []
+def refs : List Ref := [(29000000, 28000000), (34000280, 34000240), (34000360, 31000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20109
+
+-- VD 840.151: DÉCRET sur la création d'un fonds permettant l'exercice du droit de préemption de l'Etat au sens de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif
+namespace T34832
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34832
+
+-- VD 850.01: LOI sur l'organisation et le financement de la politique sociale
+namespace T22343
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 17000240, 18000000, 19000000, 19000220, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000), (3000000, 10000000), (6000000, 5000000), (14000000, 2000000), (16000000, 2000000), (16000000, 15000000), (17000000, 15000000), (17000220, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22343
+
+-- VD 850.01.1: RÈGLEMENT d'application de la loi sur l'organisation et le financement de la politique sociale
+namespace T19853
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220,
+    11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000220, 9000000), (10000220, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19853
+
+-- VD 850.03: LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises
+namespace T24295
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 2000000), (1000000, 4000000), (1000000, 5000000), (1000000, 6000000), (1000000, 8000000), (1000000, 9000000), (1000000, 10000000), (1000000, 11000000),
+    (4000000, 2000000), (7000000, 6000000), (7000220, 6000000), (8000000, 6000000), (9000000, 6000000), (13000000, 12000000), (14000000, 12000000), (17000000, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24295
+
+-- VD 850.03.1: RÈGLEMENT d'application de la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises
+namespace T24296
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 8000000), (11000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24296
+
+-- VD 850.051: LOI sur l'action sociale vaudoise
+namespace T21037
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 32000000, 33000000, 34000000,
+    34000220, 35000000, 36000000, 37000000, 38000000, 39000000, 39000220, 39000240, 39000260, 39000280, 39000300, 40000000,
+    41000000, 42000000, 43000000, 43000220, 44000000, 45000000, 45000220, 46000000, 46000220, 46000240, 47000000, 48000000,
+    49000000, 50000000, 50000220, 51000000, 52000000, 53000000, 53000220, 53000240, 54000000, 55000000, 56000000, 57000000,
+    58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000,
+    70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000,
+    82000000, 83000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 8000000), (41000000, 46000000), (41000000, 46000220), (80000000, 41000000), (80000000, 44000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21037
+
+-- VD 850.051.1: RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise
+namespace T22130
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 3000260, 3000280, 3000300, 3000320, 3000340, 3000360, 4000000,
+    5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220, 11000000, 12000000, 13000000, 14000000, 15000000,
+    16000000, 17000000, 17000220, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220, 22000240, 22000260, 22000280,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 31000240, 32000000,
+    33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 40000220, 41000000, 42000000, 43000000,
+    44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000,
+    56000000, 56000220, 57000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000240, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22130
+
+-- VD 850.051.3: RÈGLEMENT instituant un Fonds de lutte contre la précarité
+namespace T22873
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 8000000), (15000000, 14000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22873
+
+-- VD 850.051.4: RÈGLEMENT concernant le Fonds Cossy
+namespace T35532
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 4000000), (3000000, 2000000), (3000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35532
+
+-- VD 850.053: LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont
+namespace T24269
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 1000240, 1000260, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000,
+    10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 15000220, 15000240, 15000260, 15000280, 16000000, 17000000,
+    18000000, 19000000, 20000000, 20000220, 20000240, 20000260, 20000280, 21000000, 22000000, 22000220, 22000240, 23000000,
+    24000000, 25000000, 26000000, 27000000, 27000220, 27000240, 27000260, 27000280, 28000000, 28000220, 29000000, 30000000,
+    30000220, 30000240, 30000260, 30000280, 31000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 3000000), (15000260, 15000220), (15000280, 27000000), (21000000, 22000240)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24269
+
+-- VD 850.053.1: RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont
+namespace T24271
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 8000220, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 14000220, 15000000, 16000000, 17000000, 17000220, 17000240, 18000000, 19000000, 20000000,
+    21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000,
+    33000000, 34000000, 35000000, 35000220, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 41000220, 41000240,
+    41000260, 41000280, 41000300, 41000320, 41000340, 42000000, 42000220, 43000000, 44000000, 44000220, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 53000220, 53000240, 53000260, 53000280, 53000300,
+    53000320, 54000000, 54000220, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := [(49000000, 48000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24271
+
+-- VD 850.11: LOI d'aide aux personnes recourant à l'action médico-sociale
+namespace T22652
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 4000220, 5000000, 6000000, 6000220, 6000240, 6000260, 6000280,
+    6000300, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000, 12000220, 13000000, 13000220, 14000000, 15000000,
+    16000000, 16000220, 16000240, 17000000, 18000000, 19000000, 20000000, 20000220, 21000000, 21000220, 22000000, 23000000,
+    24000000, 25000000, 26000000, 26000220, 27000000, 28000000, 28000220, 29000000, 29000220, 30000000, 31000000, 32000000,
+    33000000, 34000000, 35000000, 36000000, 36000220, 37000000, 37000220, 38000000, 38000220, 39000000, 40000000, 40000220,
+    40000240, 41000000, 42000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 10000000), (6000240, 6000220), (6000240, 30000000), (22000000, 23000000), (28000000, 26000000), (28000000, 26000220), (28000000, 29000000), (29000220, 25000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22652
+
+-- VD 850.11.1: RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale
+namespace T18372
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 15000220, 16000000, 17000000, 18000000, 18000220, 18000240, 18000260, 19000000,
+    19000220, 19000240, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 28000220,
+    29000000, 29000220, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000,
+    39000220, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000,
+    51000000, 52000000]
+def repealed : List Nat := []
+def refs : List Ref := [(24000000, 23000000), (34000000, 31000000), (34000000, 33000000), (39000000, 35000000), (39000220, 39000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18372
+
+-- VD 850.36: LOI sur le recouvrement et les avances sur pensions alimentaires
+namespace T18944
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 8000000, 9000000, 9000220, 9000240,
+    10000000, 10000220, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 16000220, 16000240, 17000000, 18000000,
+    19000000, 19000220, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18944
+
+-- VD 850.36.1: RÈGLEMENT d'application de la loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires
+namespace T23590
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23590
+
+-- VD 850.41: LOI sur la protection des mineurs
+namespace T22756
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 6000220, 7000000, 8000000, 9000000, 10000000,
+    11000000, 11000220, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000,
+    22000000, 23000000, 24000000, 24000220, 24000240, 25000000, 25000220, 25000240, 25000260, 26000000, 26000220, 27000000,
+    27000220, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000,
+    39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000,
+    50000220, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 56000220, 57000000, 58000000, 58000220, 58000240,
+    58000260, 58000280, 58000300, 58000320, 58000340, 58000360, 58000380, 58000400, 58000420, 58000440, 59000000, 59000220,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 17000000), (1000000, 47000000), (14000000, 19000000), (14000000, 21000000), (14000000, 25000000), (24000240, 21000000), (24000240, 22000000), (24000240, 24000000),
+    (25000260, 25000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22756
+
+-- VD 850.41.1: RÈGLEMENT d'application de la loi du 4 mai 2004 sur la protection des mineurs
+namespace T18521
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000, 72000000,
+    73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000,
+    85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000, 96000000,
+    97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000]
+def repealed : List Nat := []
+def refs : List Ref := [(30000000, 29000000), (31000000, 29000000), (41000000, 35000000), (63000000, 64000000), (71000000, 69000000), (88000000, 85000000), (88000000, 86000000), (92000000, 84000000),
+    (101000000, 99000000), (101000000, 100000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18521
+
+-- VD 850.41.5: RÈGLEMENT sur le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée
+namespace T22225
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 3000000), (7000000, 6000000), (9000000, 6000000), (11000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22225
+
+-- VD 850.42.1: RÈGLEMENT sur le fonds d'encouragement des mineurs
+namespace T23371
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23371
+
+-- VD 850.43: LOI sur la promotion et le soutien aux activités de jeunesse
+namespace T24240
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000]
+def repealed : List Nat := []
+def refs : List Ref := [(31000000, 24000000), (31000000, 29000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24240
+
+-- VD 850.513: DÉCRET ratifiant la convention entre l'Etat de Vaud et la commune de Lausanne pour la construction et l'exploitation d'un hôpital destiné aux malades contagieux
+namespace T21226
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21226
+
+-- VD 850.517: DÉCRET organisant l'administration de la Fondation Bourgeois
+namespace T19154
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19154
+
+-- VD 850.61: LOI sur les mesures d'aide et d'intégration pour personnes handicapées
+namespace T24160
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 6000220, 6000240, 6000260, 6000280, 6000300,
+    6000320, 6000340, 6000360, 6000380, 6000400, 6000420, 6000440, 6000460, 6000480, 7000000, 7000220, 7000240,
+    7000260, 7000280, 7000300, 8000000, 9000000, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000,
+    17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 24000220, 24000240, 24000260, 24000280,
+    24000300, 24000320, 24000340, 25000000, 25000220, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000,
+    32000220, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 39000220, 40000000, 41000000, 42000000,
+    42000220, 42000240, 43000000, 43000220, 43000240, 43000260, 44000000, 44000220, 45000000, 46000000, 47000000, 48000000,
+    48000220, 49000000, 50000000, 51000000, 52000000, 53000000, 53000220, 53000240, 53000260, 54000000, 55000000, 55000220,
+    55000240, 55000260, 56000000, 57000000, 58000000, 58000220, 58000240, 59000000, 60000000, 60000220, 61000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000360, 6000340), (6000380, 6000340), (6000460, 6000380), (6000460, 6000440), (9000000, 24000000), (10000000, 24000000), (11000000, 24000000), (37000000, 32000220),
+    (49000000, 48000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24160
+
+-- VD 850.61.1: RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées
+namespace T24161
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 31000240, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 53000220, 54000000, 55000000]
+def repealed : List Nat := []
+def refs : List Ref := [(16000000, 17000000), (32000000, 33000000), (35000000, 37000000), (53000220, 44000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24161
+
+-- VD 900.01: LOI sur l'organisation professionnelle
+namespace T21529
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 2000000), (5000000, 3000000), (5000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21529
+
+-- VD 900.05: LOI sur l'appui au développement économique
+namespace T21738
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 24000220, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 4000000), (16000000, 4000000), (18000000, 23000000), (18000000, 24000000), (19000000, 18000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21738
+
+-- VD 900.05.1: RÈGLEMENT d'application de la loi du 12 juin 2007 sur l'appui au développement économique pour les subventions aux projets régionaux
+namespace T21264
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000,
+    26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000]
+def repealed : List Nat := []
+def refs : List Ref := [(37000000, 18000000)]
+theorem dangling_refs : dangling arts refs = [(37000000, 18000000)] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21264
+
+-- VD 900.05.2: RÈGLEMENT d'application de la loi du 12 juin 2007 sur l'appui au développement économique pour les aides indirectes pour les prestations de services et les subventions aux projets d'entreprises
+namespace T22571
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22571
+
+-- VD 900.051: DÉCRET sur le fonds de soutien à l'industrie vaudoise
+namespace T34681
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34681
+
+-- VD 900.051.1: RÈGLEMENT sur l'emploi du fonds de soutien à l'industrie vaudoise
+namespace T34914
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 3000000), (6000000, 8000000), (17000000, 9000000), (17000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34914
+
+-- VD 900.056: DÉCRET accordant au Conseil d'Etat un crédit de CHF 105 millions pour la création de fonds dédiés à l'innovation, à l'immunothérapie oncologique et à l'économie durable
+namespace T33183
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 4000000), (10000000, 9000000), (14000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33183
+
+-- VD 900.056.1: RÈGLEMENT sur le fonds de soutien à l'innovation
+namespace T33463
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 12000000), (4000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33463
+
+-- VD 900.057.1: RÈGLEMENT sur le fonds de soutien à l'économie durable
+namespace T33724
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 11000000), (4000000, 15000000), (4000000, 16000000), (4000000, 17000000), (4000000, 18000000), (16000000, 13000000), (17000000, 13000000), (18000000, 13000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33724
+
+-- VD 910.03: LOI sur l'agriculture vaudoise
+namespace T24253
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 29000220, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 11000000), (24000000, 26000000), (24000000, 37000000), (24000000, 38000000), (24000000, 84000000), (39000000, 38000000), (49000000, 48000000), (72000000, 38000000),
+    (81000000, 82000000), (81000000, 83000000), (83000000, 35000000), (85000000, 83000000), (89000000, 84000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24253
+
+-- VD 910.03.1: RÈGLEMENT d'application de la loi sur l'agriculture vaudoise
+namespace T24257
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000]
+def repealed : List Nat := []
+def refs : List Ref := [(46000000, 38000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24257
+
+-- VD 910.11.1: RÈGLEMENT sur la promotion de l'économie agricole
+namespace T18729
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 39000220, 39000240, 39000260, 39000280, 39000300, 39000320, 39000340, 39000360, 40000000,
+    41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000,
+    53000000, 54000000, 55000000, 56000000, 56000220, 57000000]
+def repealed : List Nat := []
+def refs : List Ref := [(39000300, 39000280), (56000220, 39000340)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18729
+
+-- VD 910.11.5: RÈGLEMENT fixant des conditions à l'octroi de soutiens financiers à la production porcine vaudoise
+namespace T24369
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 2000000), (10000000, 5000000), (10000000, 6000000), (10000000, 9000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24369
+
+-- VD 910.11.6: RÈGLEMENT fixant les conditions à l'octroi d'un soutien financier cantonal à une production laitière différenciée
+namespace T32724
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32724
+
+-- VD 910.21.1: RÈGLEMENT sur l'agroécologie
+namespace T21753
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000]
+def repealed : List Nat := []
+def refs : List Ref := [(19000220, 2000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21753
+
+-- VD 913.11: LOI sur les améliorations foncières
+namespace T22093
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 3000240, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 19000220, 20000000, 21000000,
+    22000000, 23000000, 24000000, 25000000, 26000000, 26000220, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000,
+    33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000,
+    45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000,
+    57000000, 58000000, 58000220, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000,
+    68000000, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000,
+    80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 85000220, 85000240, 85000260, 85000280, 85000300, 85000320,
+    85000340, 85000360, 85000380, 85000400, 85000420, 85000440, 85000460, 85000480, 85000500, 85000520, 85000540, 86000000,
+    87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 93000220, 94000000, 95000000, 96000000, 97000000,
+    98000000, 98000240, 98000260, 98000280, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000,
+    107000000, 108000000, 109000000, 110000000, 111000000, 112000000, 113000000, 114000000, 115000000, 116000000, 117000000, 118000000,
+    119000000, 120000000, 121000000, 122000000, 123000000, 124000000, 125000000, 126000000, 127000000, 128000000, 129000000, 130000000]
+def repealed : List Nat := []
+def refs : List Ref := [(35000000, 54000000), (35000000, 73000000), (52000000, 94000000), (75000000, 59000000), (85000300, 85000260), (85000400, 27000000), (85000400, 85000420), (85000480, 85000500),
+    (85000480, 93000000), (85000500, 85000520), (93000220, 63000000), (95000000, 27000000), (95000000, 28000000), (96000000, 44000000), (96000000, 95000000), (98000000, 63000000),
+    (98000000, 95000000), (98000260, 86000000), (117000000, 54000000), (120000000, 75000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22093
+
+-- VD 913.11.1: RÈGLEMENT d'application de la loi du 29 novembre 1961 sur les améliorations foncières
+namespace T22710
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 2000240, 2000260, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000,
+    10000000, 11000000, 11000220, 11000240, 11000260, 11000280, 11000300, 12000000, 13000000, 14000000, 15000000, 16000000,
+    17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000,
+    29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000,
+    41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000,
+    53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 59000220, 60000000, 61000000]
+def repealed : List Nat := []
+def refs : List Ref := [(38000000, 11000000), (38000000, 34000000), (40000000, 34000000), (53000000, 7000000), (53000000, 54000000), (53000000, 55000000), (53000000, 56000000), (54000000, 5000000),
+    (57000000, 52000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22710
+
+-- VD 913.11.2: RÈGLEMENT fixant les mesures financières en faveur des améliorations foncières
+namespace T18629
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18629
+
+-- VD 914.01.3: RÈGLEMENT sur le crédit agricole
+namespace T24255
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 40000220, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24255
+
+-- VD 916.125: LOI sur la viticulture
+namespace T20194
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 7000220, 7000240, 7000260, 7000280, 8000000,
+    9000000, 9000220, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000,
+    20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 25000220, 26000000, 26000220, 27000000, 28000000, 29000000,
+    30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 36000220, 37000000, 38000000, 39000000, 39000220,
+    40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000,
+    52000000, 53000000, 54000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 16000000), (25000220, 25000000), (25000220, 30000000), (26000220, 26000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20194
+
+-- VD 916.125.1: RÈGLEMENT sur la limitation de la production et le contrôle officiel de la vendange
+namespace T21824
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 21000240, 21000260,
+    21000280, 21000300, 21000320, 21000340, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000,
+    30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000,
+    42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 48000220, 49000000, 50000000, 51000000, 52000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 2000000), (20000000, 18000000), (21000340, 3000000), (43000000, 20000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21824
+
+-- VD 916.125.2: RÈGLEMENT sur les vins vaudois
+namespace T18379
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 12000240, 12000260, 13000000, 13000220, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000,
+    21000000, 21000220, 21000240, 21000260, 21000280, 21000300, 22000000, 23000000, 23000220, 23000240, 24000000, 25000000,
+    26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000,
+    37000220, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 47000220,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 58000220,
+    58000240, 58000260, 58000280, 58000300, 58000320, 58000340, 58000360, 58000380, 58000400, 59000000, 60000000, 60000220,
+    61000000, 62000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 14000000), (1000000, 21000000), (4000000, 14000000), (4000000, 21000000), (4000000, 21000280), (4000000, 32000000), (13000000, 1000000), (13000000, 4000000),
+    (13000000, 14000000), (13000000, 21000000), (13000000, 24000000), (13000000, 25000000), (24000000, 14000000), (24000000, 18000000), (25000000, 18000000), (26000000, 14000000),
+    (26000000, 21000000), (26000000, 24000000), (26000000, 25000000), (36000000, 33000000), (36000000, 34000000), (36000000, 35000000), (38000000, 33000000), (38000000, 36000000),
+    (39000000, 33000000), (39000000, 37000000), (42000000, 33000000), (42000000, 36000000), (44000000, 33000000), (44000000, 37000000), (44000000, 45000000), (44000000, 51000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18379
+
+-- VD 916.125.2.1: RÈGLEMENT fixant les émoluments perçus par le Service de la viticulture et la Commission de dégustation des vins d'appellation d'origine contrôlée
+namespace T22965
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22965
+
+-- VD 916.125.9: RÈGLEMENT sur le blocage – financement des vins vaudois
+namespace T24346
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(6000000, 3000000), (8000000, 5000000), (8000000, 6000000), (9000000, 4000000), (9000000, 8000000), (10000000, 6000000), (13000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24346
+
+-- VD 916.131.1: RÈGLEMENT sur la protection des végétaux
+namespace T24245
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24245
+
+-- VD 916.311: LOI sur la procédure à suivre en matière de garantie dans le commerce du bétail
+namespace T21216
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21216
+
+-- VD 916.38.1: RÈGLEMENT fixant le tarif des indemnités dues aux inspecteurs des ruchers
+namespace T20372
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20372
+
+-- VD 916.41: LOI d'application de la législation fédérale sur les épizooties
+namespace T18345
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 27000220, 27000240, 27000260, 27000280, 27000300, 27000320, 27000340, 27000360, 27000380,
+    28000000, 29000000, 30000000, 30000220, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000, 37000000, 38000000,
+    39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000,
+    51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000,
+    63000000, 64000000, 65000000, 66000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000000, 21000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18345
+
+-- VD 916.41.1: RÈGLEMENT d'exécution de la loi d'application de la législation fédérale sur les épizooties
+namespace T19816
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 35000220,
+    35000240, 35000260, 35000280, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000,
+    45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000,
+    57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000,
+    69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000,
+    81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000,
+    93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 99000000, 100000000]
+def repealed : List Nat := []
+def refs : List Ref := [(35000220, 35000000), (35000220, 35000240), (35000220, 35000260), (35000220, 35000280), (49000000, 47000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19816
+
+-- VD 916.41.2: RÈGLEMENT sur les équipes d'intervention en cas d'épizootie hautement contagieuse
+namespace T23178
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23178
+
+-- VD 916.41.3: RÈGLEMENT fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les épizooties et d'autres missions officielles
+namespace T18419
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18419
+
+-- VD 916.41.5: RÈGLEMENT fixant le tarif des indemnités dues aux experts taxateurs
+namespace T22697
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22697
+
+-- VD 916.42: LOI d'application de l'ordonnance fédérale sur l'aide aux services de santé animale
+namespace T34392
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T34392
+
+-- VD 921.01: LOI forestière
+namespace T22601
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 69000240, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 99000220, 99000240, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22601
+
+-- VD 921.01.1: RÈGLEMENT d'application de la loi forestière du 8 mai 2012
+namespace T19980
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 63000220, 64000000, 65000000, 66000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19980
+
+-- VD 921.151: DÉCRET en vue de l'adhésion du Canton de Vaud à la Fondation de l'Ecole forestière intercantonale à Lyss
+namespace T22976
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22976
+
+-- VD 922.03: LOI sur la faune
+namespace T21690
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 56000220, 56000240, 56000260,
+    56000280, 56000300, 56000320, 56000340, 56000360, 56000380, 56000400, 56000420, 56000440, 56000460, 57000000, 58000000,
+    59000000, 60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000,
+    71000000, 72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 77000220, 77000240, 78000000, 79000000, 80000000,
+    81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 11000000), (32000000, 31000000), (56000280, 56000260), (56000380, 56000400), (67000000, 68000000), (67000000, 73000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21690
+
+-- VD 922.03.1: RÈGLEMENT d'exécution de la loi du 28 février 1989 sur la faune
+namespace T19316
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 2000240, 2000260, 2000280, 2000300, 3000000, 4000000, 5000000, 5000220, 5000240,
+    5000260, 6000000, 7000000, 7000220, 7000240, 8000000, 9000000, 10000000, 11000000, 12000000, 13000000, 14000000,
+    14000220, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 21000220, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 45000220, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 69000000, 70000000, 71000000,
+    72000000, 73000000, 74000000, 75000000, 76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000,
+    84000000, 85000000, 86000000, 87000000, 88000000, 89000000, 90000000, 91000000, 92000000, 93000000, 94000000, 95000000,
+    96000000, 97000000, 98000000, 99000000, 100000000, 101000000, 102000000, 103000000, 104000000, 105000000, 106000000, 107000000,
+    108000000, 109000000, 110000000, 110000220, 110000240, 111000000, 112000000, 112000220, 113000000, 114000000, 115000000, 116000000,
+    116000220, 116000240, 116000260, 117000000, 118000000, 119000000, 120000000]
+def repealed : List Nat := []
+def refs : List Ref := [(23000000, 31000000), (47000000, 5000000), (57000000, 14000000), (74000000, 75000000), (74000000, 76000000), (74000000, 77000000), (74000000, 78000000), (74000000, 79000000),
+    (74000000, 80000000), (110000240, 109000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19316
+
+-- VD 922.05: LOI d'application de la législation fédérale sur la protection des animaux
+namespace T24343
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24343
+
+-- VD 922.05.1.1: RÈGLEMENT sur le séquestre et la mise en fourrière d'animaux
+namespace T22864
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000220, 3000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22864
+
+-- VD 923.01: LOI sur la pêche
+namespace T19924
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 57000220, 57000240,
+    57000260, 57000280, 57000300, 57000320, 57000340, 58000000, 59000000, 60000000, 61000000, 62000000, 63000000, 64000000,
+    65000000, 66000000, 67000000, 68000000, 68000220, 68000240, 69000000, 70000000, 71000000, 72000000, 73000000, 74000000,
+    75000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 47000000), (1000000, 51000000), (1000000, 52000000), (1000000, 68000000), (13000000, 12000000), (23000000, 49000000), (32000000, 31000000), (46000000, 34000000),
+    (46000000, 45000000), (57000000, 3000000), (57000260, 56000240)]
+theorem dangling_refs : dangling arts refs = [(57000260, 56000240)] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19924
+
+-- VD 923.01.1: RÈGLEMENT d'application de la loi du 29 novembre 1978 sur la pêche
+namespace T21850
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 15000220, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21850
+
+-- VD 923.93.1: RÈGLEMENT d'application de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le lac Léman
+namespace T18526
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220, 11000000,
+    12000000, 12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 32000101, 33000000,
+    34000000, 35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000,
+    46000000, 47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 8000000), (1000000, 12000000), (19000000, 47000000), (26000000, 23000000), (27000000, 26000000), (44000000, 42000000), (46000000, 23000000), (46000000, 35000000),
+    (54000000, 42000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18526
+
+-- VD 923.95.1: RÈGLEMENT d'exécution du concordat intercantonal du 7 octobre 1999 sur la pêche dans le lac Léman
+namespace T22980
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000]
+def repealed : List Nat := []
+def refs : List Ref := [(16000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22980
+
+-- VD 930.01: LOI sur l'exercice des activités économiques
+namespace T20623
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 7000220, 7000240, 7000260, 8000000,
+    9000000, 9000220, 9000240, 9000260, 9000280, 10000000, 11000000, 12000000, 12000220, 13000000, 14000000, 15000000,
+    16000000, 17000000, 18000000, 18000220, 18000240, 19000000, 20000000, 20000220, 21000000, 21000220, 21000240, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 52000000, 53000000, 54000000,
+    55000000, 56000000, 57000000, 58000000, 59000000, 60000000, 61000000, 62000000, 62000220, 62000240, 62000260, 62000280,
+    62000300, 62000320, 62000340, 62000360, 63000000, 64000000, 65000000, 66000000, 66000220, 66000240, 66000260, 66000280,
+    66000300, 66000320, 66000340, 66000360, 66000380, 66000400, 66000420, 66000440, 66000460, 66000480, 67000000, 68000000,
+    69000000, 70000000, 71000000, 72000000, 73000000, 74000000, 74000220, 74000240, 74000260, 74000280, 74000300, 75000000,
+    76000000, 77000000, 78000000, 79000000, 80000000, 81000000, 82000000, 83000000, 84000000, 85000000, 86000000, 87000000,
+    88000000, 88000220, 88000240, 88000260, 88000280, 88000300, 88000320, 88000340, 89000000, 90000000, 91000000, 92000000,
+    93000000, 94000000, 95000000, 96000000, 97000000, 98000000, 98000220, 98000240, 98000260, 99000000, 100000000, 101000000,
+    101000220, 102000000, 103000000]
+def repealed : List Nat := []
+def refs : List Ref := [(2000000, 4000000), (2000000, 4000220), (5000000, 4000000), (12000220, 18000000), (62000220, 12000220), (62000260, 12000220), (70000000, 61000000), (70000000, 62000000),
+    (73000000, 66000220), (74000240, 4000220), (74000300, 74000260), (74000300, 74000280), (79000000, 81000000), (82000000, 79000000), (82000000, 81000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20623
+
+-- VD 930.01.1: RÈGLEMENT d'application de la loi du 31 mai 2005 sur l'exercice des activités économiques
+namespace T21316
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 34000220, 35000000,
+    35000220, 36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000,
+    47000000, 48000000, 49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 56000000, 57000000, 58000000,
+    58000220, 58000240, 58000260, 58000280, 58000300, 59000000, 59000220, 60000000]
+def repealed : List Nat := []
+def refs : List Ref := [(51000000, 54000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21316
+
+-- VD 930.01.3: RÈGLEMENT sur le Registre cantonal des entreprises
+namespace T24382
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 6000000), (9000000, 8000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24382
+
+-- VD 931.15: LOI sur les carrières
+namespace T32167
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 34000220, 35000000,
+    36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 7000000), (13000000, 12000000), (18000000, 17000000), (18000000, 20000000), (18000000, 21000000), (25000000, 22000000), (25000000, 24000000), (29000000, 26000000),
+    (29000000, 28000000), (34000000, 6000000), (34000000, 13000000), (34000000, 14000000), (34000000, 18000000), (34000000, 34000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32167
+
+-- VD 931.15.1: RÈGLEMENT d'application de la loi du 24 mai 1988 sur les carrières
+namespace T19940
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000,
+    49000000, 50000000, 51000000, 52000000, 53000000, 54000000, 55000000, 55000220, 56000000]
+def repealed : List Nat := []
+def refs : List Ref := [(54000000, 30000000), (55000220, 41000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19940
+
+-- VD 931.151_2015: DÉCRET portant adoption du Plan directeur des carrières
+namespace T19091
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19091
+
+-- VD 931.151_2019: DÉCRET portant adoption du Plan directeur cantonal des carrières
+namespace T32199
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32199
+
+-- VD 935.21.2: RÈGLEMENT pour les colonnes de secours
+namespace T19289
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(9000000, 7000000), (12000000, 7000000), (12000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19289
+
+-- VD 935.25.1: RÈGLEMENT sur les sports de neige, de montagne et de randonnée
+namespace T20323
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 10000000), (15000000, 11000000), (15000000, 12000000), (20000000, 10000000), (20000000, 18000000), (23000000, 19000000), (23000000, 21000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20323
+
+-- VD 935.27: LOI sur les entreprises de sécurité
+namespace T32169
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 12000240, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    22000220, 22000240, 23000000, 24000000, 25000000, 26000000, 27000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32169
+
+-- VD 935.27.1: RÈGLEMENT sur les entreprises de sécurité
+namespace T19617
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := [(18000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19617
+
+-- VD 935.28: LOI sur le transport de sécurité de biens ou de valeurs
+namespace T33838
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33838
+
+-- VD 935.31: LOI sur les auberges et les débits de boissons
+namespace T32165
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000,
+    48000000, 49000000, 50000000, 51000000, 52000000, 52000220, 53000000, 53000220, 53000240, 53000260, 53000280, 53000300,
+    53000320, 53000340, 53000360, 53000380, 54000000, 55000000, 55000220, 56000000, 57000000, 58000000, 58000220, 58000240,
+    58000260, 58000280, 59000000, 59000220, 60000000, 60000220, 60000240, 61000000, 62000000, 62000220, 63000000, 64000000,
+    65000000, 66000000, 67000000, 68000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 5000220), (7000000, 6000000), (11000000, 23000000), (12000000, 23000000), (19000000, 23000000), (23000000, 26000000), (27000000, 48000000), (27000000, 51000000),
+    (30000000, 37000000), (30000000, 41000000), (30000000, 45000000), (30000000, 47000000), (30000000, 50000000), (30000000, 53000000), (30000000, 55000220), (30000000, 59000000),
+    (30000000, 60000240), (30000000, 62000000), (30000000, 62000220), (62000000, 4000000), (64000000, 4000000), (64000000, 36000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32165
+
+-- VD 935.31.1: RÈGLEMENT d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons
+namespace T23539
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 10000000, 10000220,
+    10000240, 10000260, 10000280, 11000000, 11000220, 11000240, 12000000, 13000000, 13000220, 14000000, 15000000, 16000000,
+    16000220, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000,
+    28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 33000220, 34000000, 35000000, 36000000, 37000000, 38000000,
+    39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 48000220, 49000000,
+    50000000, 51000000, 52000000, 53000000, 54000000, 54000220, 55000000, 55000220, 56000000, 57000000, 58000000, 59000000,
+    60000000, 61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 67000220, 67000240, 67000260, 67000280,
+    67000300, 67000320, 67000340, 68000000, 69000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 3000000), (13000000, 35000000), (21000000, 41000000), (21000000, 44000000), (32000000, 10000280), (33000220, 29000000), (33000220, 31000000), (33000220, 32000000),
+    (33000220, 33000000), (33000220, 39000000), (59000000, 57000000), (67000000, 60000220)]
+theorem dangling_refs : dangling arts refs = [(67000000, 60000220)] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23539
+
+-- VD 935.31.2: RÈGLEMENT de l'examen professionnel en vue de l'obtention du certificat cantonal d'aptitudes et du diplôme pour licence
+namespace T19402
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 11000220,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000, 37000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 15000000), (14000000, 15000000), (15000000, 11000220), (28000000, 35000000), (32000000, 11000000), (32000000, 14000000), (35000000, 15000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19402
+
+-- VD 935.31.3: RÈGLEMENT sur la délégation des compétences aux communes en matière d'auberges et de débits de boissons et sur le registre des licences
+namespace T18654
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T18654
+
+-- VD 935.31.5: RÈGLEMENT sur la taxe, les émoluments et les contributions à percevoir en application de la loi du 26 mars 2002 sur les auberges et les débits de boissons
+namespace T19144
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 6000220, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19144
+
+-- VD 935.51: LOI d'application de la loi fédérale du 29 septembre 2017 sur les jeux d'argent
+namespace T33604
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 6000000), (18000000, 17000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33604
+
+-- VD 935.51.1: RÈGLEMENT sur les jeux de petite envergure
+namespace T33538
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T33538
+
+-- VD 935.51.3: RÈGLEMENT sur l'organisation de tournois de poker qualifiés comme jeux d'adresse
+namespace T24193
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24193
+
+-- VD 935.51_2001: LOI d'application de la loi fédérale du 18 décembre 1998 sur les jeux de hasard et les maisons de jeu
+namespace T19911
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19911
+
+-- VD 935.53.2: RÈGLEMENT sur la répartition du bénéfice net résiduel des loteries et paris sportifs de grande envergure
+namespace T24232
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 35000220,
+    36000000, 37000000, 38000000, 39000000, 40000000, 41000000, 42000000]
+def repealed : List Nat := []
+def refs : List Ref := [(5000000, 33000000), (5000000, 38000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24232
+
+-- VD 935.61: LOI sur les campings et caravanings résidentiels
+namespace T32158
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000]
+def repealed : List Nat := []
+def refs : List Ref := [(31000000, 3000000), (31000000, 7000000), (32000000, 5000000), (38000000, 9000000), (38000000, 14000000), (38000000, 16000000), (39000000, 17000000), (39000000, 20000000),
+    (40000000, 21000000), (40000000, 25000000), (43000000, 10000000), (43000000, 14000000), (43000000, 16000000), (43000000, 26000000), (43000000, 30000000), (43000000, 38000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32158
+
+-- VD 935.61.1: RÈGLEMENT d'application de la loi du 11 septembre 1978 sur les campings et caravanings résidentiels
+namespace T23702
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T23702
+
+-- VD 941.21: LOI d'application de la législation fédérale sur la métrologie
+namespace T32162
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32162
+
+-- VD 941.23.1: RÈGLEMENT sur les débours perçus en matière de métrologie
+namespace T22435
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000]
+def repealed : List Nat := []
+def refs : List Ref := [(3000000, 4000000), (3000000, 15000000), (5000000, 4000000), (5000000, 5000000), (19000000, 2000000), (19000000, 4000000), (19000000, 16000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22435
+
+-- VD 943.05: LOI sur l'exercice de la prostitution
+namespace T32160
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 6000000, 7000000, 8000000, 9000000, 9000220, 9000240,
+    9000260, 9000280, 9000300, 9000320, 9000340, 9000360, 10000000, 11000000, 12000000, 13000000, 14000000, 15000000,
+    16000000, 16000220, 16000240, 16000260, 17000000, 17000220, 18000000, 19000000, 20000000, 21000000, 22000000, 22000220,
+    23000000, 23000220, 24000000, 25000000, 26000000, 27000000, 27000220]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 18000000), (4000000, 21000000), (4000000, 23000000), (9000260, 4000000), (10000000, 5000000), (10000000, 9000000), (11000000, 15000000), (11000000, 16000000),
+    (16000220, 16000000), (17000000, 15000000), (17000000, 16000000), (22000220, 4000000), (22000220, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32160
+
+-- VD 943.05.1: RÈGLEMENT d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution
+namespace T22242
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(24000000, 27000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22242
+
+-- VD 943.11: LOI sur les procédés de réclame
+namespace T32163
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 5000220, 5000240, 6000000, 7000000, 8000000, 9000000, 10000000,
+    11000000, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 30000220, 31000000, 32000000]
+def repealed : List Nat := []
+def refs : List Ref := [(30000220, 5000220)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32163
+
+-- VD 943.11.1: RÈGLEMENT d'application de la loi du 6 décembre 1988 sur les procédés de réclame
+namespace T21201
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 2000220, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 34000220,
+    34000240, 35000000, 36000000, 36000220, 37000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21201
+
+-- VD 951.01: LOI organisant la Banque Cantonale Vaudoise
+namespace T19858
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    12000220, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 20000220, 21000000, 22000000,
+    23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 31000220, 32000000, 32000220,
+    33000000]
+def repealed : List Nat := []
+def refs : List Ref := [(10000000, 12000000), (19000000, 17000000), (26000000, 25000000), (31000000, 25000000), (31000000, 28000000), (31000000, 30000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19858
+
+-- VD 962.41.6: RÈGLEMENT sur le Fonds d'encouragement à la prévention des dommages provoqués par les éléments naturels
+namespace T24388
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000]
+def repealed : List Nat := []
+def refs : List Ref := [(12000000, 11000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24388
+
+-- VD 963.11: LOI sur la prévention des incendies et des dangers résultant des éléments naturels
+namespace T32157
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 17000220, 17000240, 17000260, 17000280, 17000300, 17000320, 17000340,
+    18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32157
+
+-- VD 963.11.1: RÈGLEMENT d'application de la loi du 27 mai 1970 sur la prévention des incendies et des dangers résultant des éléments naturels
+namespace T22369
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 4000220, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000,
+    36000000]
+def repealed : List Nat := []
+def refs : List Ref := [(14000000, 2000000), (19000000, 14000000), (20000000, 14000000), (28000000, 26000000), (33000000, 31000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22369
+
+-- VD 963.11.2: RÈGLEMENT concernant les prescriptions sur la prévention des incendies
+namespace T19126
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19126
+
+-- VD 963.15: LOI sur le service de défense contre l'incendie et de secours
+namespace T32164
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 3000220, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 15000220, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    22000220, 22000240, 22000260, 22000280, 23000000, 24000000, 25000000]
+def repealed : List Nat := []
+def refs : List Ref := [(22000220, 15000220), (22000280, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32164
+
+-- VD 963.15.1: RÈGLEMENT d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours
+namespace T21260
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000000, 10000000), (32000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T21260
+
+-- VD 963.15.3: RÈGLEMENT sur l'organisation du secours routier par les sapeurs-pompiers
+namespace T24272
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 2000000), (4000000, 4000000), (6000000, 5000000), (7000000, 5000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24272
+
+-- VD 963.15.4: RÈGLEMENT en matière de prévention, d'organisation et de gestion de la lutte contre les incendies de forêt
+namespace T35105
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(7000000, 10000000), (11000000, 7000000), (15000000, 7000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T35105
+
+-- VD 963.41: LOI concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels
+namespace T32161
+open SwissLaw
+
+def arts : List Nat := [1000000, 1000220, 2000000, 3000000, 3000220, 3000240, 3000260, 3000280, 3000300, 3000320, 4000000, 5000000,
+    6000000, 6000220, 7000000, 7000220, 8000000, 8000220, 9000000, 9000220, 10000000, 10000101, 11000000, 11000220,
+    11000240, 12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000,
+    22000220, 22000240, 23000000, 24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 30000220, 31000000,
+    32000000, 33000000, 33000220, 33000240, 33000260, 34000000, 35000000, 35000220, 36000000, 37000000, 38000000, 39000000,
+    40000000, 41000000, 42000000, 43000000, 44000000, 45000000, 46000000, 47000000, 48000000, 49000000, 50000000, 51000000,
+    52000000, 53000000, 53000220, 53000240, 53000260, 54000000, 55000000, 56000000, 57000000, 58000000, 59000000, 60000000,
+    61000000, 62000000, 63000000, 64000000, 65000000, 66000000, 67000000, 68000000, 68000220, 69000000, 70000000, 71000000,
+    72000000, 73000000, 73000220, 73000240, 73000260, 73000280, 73000300, 74000000, 75000000, 76000000, 76000220, 77000000,
+    78000000, 79000000]
+def repealed : List Nat := []
+def refs : List Ref := [(11000220, 8000000), (11000220, 9000000), (12000000, 6000000), (16000000, 6000000), (16000000, 9000220), (32000000, 71000000), (41000000, 42000000), (50000000, 4000000),
+    (50000000, 51000000), (51000000, 11000220), (51000000, 11000240), (51000000, 12000000), (51000000, 13000000), (51000000, 50000000), (51000000, 70000000), (69000000, 67000000),
+    (70000000, 51000000), (70000000, 69000000), (73000220, 73000280)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T32161
+
+-- VD 963.41.1: RÈGLEMENT d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels
+namespace T20188
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 33000000, 34000000, 35000000, 36000000,
+    37000000, 38000000, 39000000, 40000000, 41000000, 42000000, 43000000]
+def repealed : List Nat := []
+def refs : List Ref := []
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T20188
+
+-- VD 963.41.2: RÈGLEMENT sur la participation aux frais du service de défense contre l'incendie et de secours
+namespace T22217
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000, 11000000, 12000000,
+    13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000, 24000000,
+    25000000, 26000000, 27000000, 28000000, 28000220, 29000000]
+def repealed : List Nat := []
+def refs : List Ref := [(4000000, 1000000), (4000000, 2000000), (12000000, 5000000), (19000000, 2000000), (24000000, 22000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T22217
+
+-- VD 963.41.4: RÈGLEMENT sur le Fonds de secours en cas de tremblements de terre
+namespace T19020
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 10000000]
+def repealed : List Nat := []
+def refs : List Ref := [(1000000, 4000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T19020
+
+-- VD 963.41.5: RÈGLEMENT sur la participation aux frais de prévention contre l'incendie et les éléments naturels
+namespace T24310
+open SwissLaw
+
+def arts : List Nat := [1000000, 2000000, 3000000, 4000000, 5000000, 6000000, 7000000, 8000000, 9000000, 9000220, 10000000, 11000000,
+    12000000, 13000000, 14000000, 15000000, 16000000, 17000000, 18000000, 19000000, 20000000, 21000000, 22000000, 23000000,
+    24000000, 25000000, 26000000, 27000000, 28000000, 29000000, 30000000, 31000000, 32000000, 32000220, 33000000, 34000000,
+    35000000, 36000000, 37000000, 38000000, 39000000]
+def repealed : List Nat := []
+def refs : List Ref := [(13000000, 9000000), (18000000, 17000000), (23000000, 22000000), (28000000, 30000000)]
+theorem dangling_refs : dangling arts refs = [] := by decide +kernel
+theorem refs_to_repealed : toRepealed repealed refs = [] := by decide +kernel
+end T24310
+
+end SwissLaw.Cantons.VD
